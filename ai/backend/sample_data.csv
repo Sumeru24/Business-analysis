@@ -1,0 +1,2849 @@
+order_id,date,customer_id,region,category,product,quantity,unit_price,revenue
+O10016,2024-01-01,C1192,South,Apparel,Cotton T-Shirt,4,122.0,488.0
+O10025,2024-01-01,C1033,East,Sports,Cycling Helmet,3,58.48,175.44
+O10073,2024-01-01,C1023,South,Beauty,Face Mask Pack,1,66.2,66.2
+O10082,2024-01-01,C1203,North,Electronics,USB-C Hub,1,252.9,252.9
+O10000,2024-01-02,C1137,North,Apparel,Denim Jacket,3,62.49,187.47
+O10019,2024-01-02,C1020,South,Sports,Yoga Mat,6,101.23,607.38
+O10027,2024-01-02,C1053,South,Sports,Smart Jump Rope,2,175.33,350.66
+O10043,2024-01-02,C1107,West,Apparel,Wool Sweater,6,41.74,250.44
+O10001,2024-01-03,C1058,East,Beauty,Vitamin C Serum,5,37.65,188.25
+O10010,2024-01-03,C1136,South,Home,LED Lamp,2,209.39,418.78
+O10062,2024-01-03,C1030,Central,Beauty,Face Mask Pack,1,74.51,74.51
+O10015,2024-01-05,C1071,West,Electronics,Headphones Pro,4,243.9,975.6
+O10021,2024-01-05,C1076,West,Sports,Smart Jump Rope,5,56.62,283.1
+O10026,2024-01-05,C1213,East,Apparel,Wool Sweater,5,85.11,425.55
+O10046,2024-01-05,C1046,North,Apparel,Yoga Pants,5,64.25,321.25
+O10060,2024-01-05,C1192,West,Home,Air Purifier,6,214.86,1289.16
+O10066,2024-01-05,C1211,South,Apparel,Running Shoes,6,115.49,692.94
+O10004,2024-01-07,C1101,West,Apparel,Cotton T-Shirt,3,23.27,69.81
+O10024,2024-01-07,C1052,East,Home,Air Purifier,2,168.48,336.96
+O10059,2024-01-07,C1092,South,Apparel,Wool Sweater,3,137.08,411.24
+O10072,2024-01-07,C1033,East,Beauty,Face Mask Pack,1,59.28,59.28
+O10030,2024-01-08,C1168,South,Beauty,Vitamin C Serum,4,33.03,132.12
+O10022,2024-01-09,C1089,North,Home,Air Purifier,1,219.22,219.22
+O10041,2024-01-09,C1215,East,Sports,Smart Jump Rope,4,91.75,367.0
+O10068,2024-01-09,C1058,Central,Home,Bedding Bundle,5,27.97,139.85
+O10075,2024-01-09,C1218,West,Beauty,Perfume 50ml,2,80.1,160.2
+O10018,2024-01-10,C1014,Central,Home,Cookware Set,6,131.15,786.9
+O10007,2024-01-11,C1111,South,Home,Bedding Bundle,1,196.96,196.96
+O10032,2024-01-11,C1130,North,Home,Ceramic Mug Set,5,41.68,208.4
+O10005,2024-01-13,C1035,Central,Apparel,Running Shoes,2,85.17,170.34
+O10006,2024-01-13,C1119,Central,Beauty,Vitamin C Serum,1,63.8,63.8
+O10017,2024-01-13,C1200,West,Apparel,Wool Sweater,4,123.08,492.32
+O10045,2024-01-13,C1215,West,Sports,Dumbbell Pair,4,126.1,504.4
+O10014,2024-01-14,C1186,North,Sports,Cycling Helmet,2,84.42,168.84
+O10057,2024-01-14,C1140,East,Home,Ceramic Mug Set,4,136.31,545.24
+O10070,2024-01-14,C1073,West,Beauty,Face Mask Pack,1,16.58,16.58
+O10074,2024-01-14,C1120,South,Electronics,USB-C Hub,1,221.36,221.36
+O10036,2024-01-15,C1054,Central,Beauty,Perfume 50ml,1,57.75,57.75
+O10067,2024-01-15,C1179,West,Electronics,Headphones Pro,2,261.94,523.88
+O10069,2024-01-15,C1046,Central,Sports,Yoga Mat,6,99.19,595.14
+O10013,2024-01-16,C1033,Central,Electronics,Headphones Pro,2,58.87,117.74
+O10056,2024-01-16,C1004,North,Apparel,Cotton T-Shirt,2,76.07,152.14
+O10076,2024-01-16,C1114,Central,Home,Bedding Bundle,3,79.71,239.13
+O10003,2024-01-18,C1083,North,Sports,Dumbbell Pair,5,119.52,597.6
+O10012,2024-01-18,C1056,North,Beauty,Hair Dryer,4,13.25,53.0
+O10040,2024-01-18,C1193,West,Beauty,Vitamin C Serum,5,73.72,368.6
+O10009,2024-01-20,C1004,North,Sports,Dumbbell Pair,2,166.31,332.62
+O10020,2024-01-20,C1020,West,Electronics,4K Webcam,1,229.06,229.06
+O10054,2024-01-20,C1086,North,Home,LED Lamp,2,196.33,392.66
+O10023,2024-01-21,C1170,Central,Apparel,Running Shoes,3,119.22,357.66
+O10048,2024-01-21,C1007,South,Beauty,Vitamin C Serum,6,61.31,367.86
+O10081,2024-01-21,C1073,South,Beauty,Hair Dryer,6,10.94,65.64
+O10002,2024-01-22,C1174,North,Electronics,Smart Watch,1,146.44,146.44
+O10051,2024-01-22,C1030,Central,Beauty,Lipstick Trio,1,65.17,65.17
+O10064,2024-01-22,C1061,South,Sports,Smart Jump Rope,1,47.45,47.45
+O10049,2024-01-23,C1094,South,Apparel,Cotton T-Shirt,5,30.78,153.9
+O10065,2024-01-23,C1116,North,Sports,Yoga Mat,2,50.89,101.78
+O10077,2024-01-23,C1098,South,Beauty,Hair Dryer,3,34.39,103.17
+O10033,2024-01-24,C1188,South,Beauty,Perfume 50ml,2,83.9,167.8
+O10011,2024-01-25,C1051,East,Apparel,Wool Sweater,5,80.96,404.8
+O10037,2024-01-25,C1079,South,Beauty,Lipstick Trio,6,35.49,212.94
+O10039,2024-01-25,C1045,Central,Beauty,Face Mask Pack,2,78.56,157.12
+O10053,2024-01-25,C1111,Central,Beauty,Lipstick Trio,4,58.5,234.0
+O10029,2024-01-26,C1040,North,Beauty,Vitamin C Serum,2,73.78,147.56
+O10031,2024-01-27,C1007,North,Beauty,Hair Dryer,3,60.6,181.8
+O10047,2024-01-27,C1213,North,Home,Cookware Set,3,172.25,516.75
+O10052,2024-01-27,C1110,East,Electronics,Bluetooth Speaker,5,159.95,799.75
+O10071,2024-01-27,C1168,Central,Sports,Yoga Mat,4,157.3,629.2
+O10078,2024-01-27,C1038,West,Beauty,Vitamin C Serum,3,39.66,118.98
+O10008,2024-01-28,C1215,Central,Beauty,Vitamin C Serum,6,22.65,135.9
+O10028,2024-01-28,C1204,South,Electronics,Bluetooth Speaker,5,287.56,1437.8
+O10061,2024-01-28,C1210,North,Electronics,Headphones Pro,5,119.62,598.1
+O10063,2024-01-28,C1109,East,Beauty,Perfume 50ml,5,44.94,224.7
+O10080,2024-01-28,C1172,Central,Beauty,Lipstick Trio,1,64.8,64.8
+O10034,2024-01-29,C1079,West,Home,Cookware Set,1,144.63,144.63
+O10035,2024-01-29,C1145,East,Home,Cookware Set,6,104.09,624.54
+O10038,2024-01-29,C1049,West,Apparel,Denim Jacket,1,137.99,137.99
+O10042,2024-01-29,C1035,South,Sports,Cycling Helmet,6,68.42,410.52
+O10055,2024-01-29,C1002,Central,Beauty,Hair Dryer,2,30.93,61.86
+O10050,2024-01-30,C1173,West,Sports,Smart Jump Rope,6,109.22,655.32
+O10079,2024-01-30,C1184,South,Electronics,Smart Watch,5,310.3,1551.5
+O10044,2024-01-31,C1137,Central,Sports,Yoga Mat,5,155.38,776.9
+O10058,2024-01-31,C1047,South,Home,Cookware Set,3,164.26,492.78
+O10101,2024-02-01,C1122,West,Sports,Dumbbell Pair,5,88.95,444.75
+O10113,2024-02-01,C1110,South,Electronics,Headphones Pro,2,124.4,248.8
+O10115,2024-02-01,C1043,Central,Beauty,Vitamin C Serum,3,42.25,126.75
+O10148,2024-02-01,C1127,Central,Beauty,Vitamin C Serum,5,30.85,154.25
+O10121,2024-02-02,C1207,Central,Electronics,Headphones Pro,5,206.34,1031.7
+O10092,2024-02-04,C1120,North,Electronics,USB-C Hub,3,228.39,685.17
+O10107,2024-02-04,C1142,East,Home,Bedding Bundle,3,62.55,187.65
+O10132,2024-02-04,C1195,South,Home,Air Purifier,6,206.86,1241.16
+O10144,2024-02-04,C1169,East,Home,Air Purifier,6,219.02,1314.12
+O10151,2024-02-04,C1202,South,Home,LED Lamp,2,147.54,295.08
+O10089,2024-02-05,C1093,Central,Electronics,4K Webcam,3,245.06,735.18
+O10102,2024-02-05,C1162,Central,Beauty,Vitamin C Serum,4,34.41,137.64
+O10109,2024-02-05,C1102,North,Home,Air Purifier,2,204.31,408.62
+O10125,2024-02-05,C1021,East,Home,Air Purifier,5,82.05,410.25
+O10146,2024-02-05,C1173,West,Electronics,Headphones Pro,6,218.5,1311.0
+O10147,2024-02-05,C1094,East,Electronics,Smart Watch,1,106.08,106.08
+O10083,2024-02-06,C1097,Central,Home,LED Lamp,3,102.41,307.23
+O10097,2024-02-08,C1201,Central,Electronics,USB-C Hub,1,225.58,225.58
+O10127,2024-02-08,C1039,North,Sports,Trail Backpack,1,93.69,93.69
+O10136,2024-02-08,C1203,Central,Apparel,Yoga Pants,6,67.91,407.46
+O10095,2024-02-09,C1094,South,Beauty,Perfume 50ml,6,76.36,458.16
+O10093,2024-02-10,C1029,South,Sports,Smart Jump Rope,3,164.78,494.34
+O10112,2024-02-10,C1101,Central,Apparel,Yoga Pants,1,28.86,28.86
+O10123,2024-02-10,C1198,East,Apparel,Cotton T-Shirt,2,138.87,277.74
+O10090,2024-02-11,C1119,North,Sports,Trail Backpack,2,137.42,274.84
+O10104,2024-02-11,C1170,East,Apparel,Wool Sweater,4,66.73,266.92
+O10122,2024-02-11,C1021,Central,Apparel,Running Shoes,5,33.86,169.3
+O10094,2024-02-12,C1190,Central,Electronics,Headphones Pro,3,318.86,956.58
+O10096,2024-02-12,C1070,South,Beauty,Face Mask Pack,2,52.65,105.3
+O10100,2024-02-12,C1027,West,Apparel,Running Shoes,1,67.62,67.62
+O10133,2024-02-12,C1106,North,Home,Cookware Set,5,209.28,1046.4
+O10139,2024-02-12,C1088,South,Sports,Yoga Mat,4,137.55,550.2
+O10145,2024-02-12,C1111,East,Home,Cookware Set,5,108.78,543.9
+O10150,2024-02-12,C1140,Central,Beauty,Lipstick Trio,6,77.33,463.98
+O10106,2024-02-14,C1184,North,Electronics,4K Webcam,5,197.27,986.35
+O10129,2024-02-14,C1184,South,Apparel,Denim Jacket,2,111.39,222.78
+O10085,2024-02-15,C1050,West,Apparel,Cotton T-Shirt,4,138.46,553.84
+O10120,2024-02-15,C1094,East,Beauty,Face Mask Pack,6,49.6,297.6
+O10153,2024-02-15,C1132,East,Beauty,Perfume 50ml,4,87.74,350.96
+O10111,2024-02-16,C1106,East,Electronics,Headphones Pro,2,84.07,168.14
+O10143,2024-02-16,C1204,Central,Home,Cookware Set,4,97.33,389.32
+O10149,2024-02-16,C1034,North,Beauty,Perfume 50ml,1,89.7,89.7
+O10138,2024-02-17,C1201,Central,Sports,Trail Backpack,2,72.58,145.16
+O10135,2024-02-20,C1065,South,Apparel,Cotton T-Shirt,3,74.06,719.35
+O10088,2024-02-21,C1079,West,Sports,Trail Backpack,6,28.32,169.92
+O10119,2024-02-21,C1112,North,Sports,Cycling Helmet,6,157.19,943.14
+O10108,2024-02-22,C1006,Central,Electronics,Bluetooth Speaker,5,103.32,516.6
+O10126,2024-02-22,C1023,West,Sports,Cycling Helmet,6,136.11,816.66
+O10103,2024-02-23,C1167,Central,Sports,Trail Backpack,4,28.66,114.64
+O10137,2024-02-23,C1109,North,Beauty,Vitamin C Serum,1,59.82,59.82
+O10105,2024-02-24,C1033,Central,Home,Ceramic Mug Set,6,186.35,1118.1
+O10110,2024-02-24,C1145,Central,Apparel,Cotton T-Shirt,1,41.89,41.89
+O10117,2024-02-24,C1165,South,Home,Ceramic Mug Set,1,121.99,121.99
+O10124,2024-02-24,C1154,South,Sports,Yoga Mat,6,59.74,358.44
+O10118,2024-02-25,C1118,Central,Apparel,Cotton T-Shirt,2,36.69,73.38
+O10128,2024-02-25,C1152,West,Home,Air Purifier,5,196.74,983.7
+O10084,2024-02-26,C1073,Central,Apparel,Wool Sweater,5,72.64,363.2
+O10087,2024-02-26,C1162,South,Sports,Yoga Mat,5,50.66,253.3
+O10091,2024-02-26,C1067,Central,Apparel,Denim Jacket,6,137.49,824.94
+O10099,2024-02-26,C1082,North,Apparel,Yoga Pants,3,28.74,86.22
+O10130,2024-02-26,C1213,South,Beauty,Perfume 50ml,3,27.61,82.83
+O10086,2024-02-27,C1070,North,Beauty,Vitamin C Serum,2,65.34,130.68
+O10131,2024-02-27,C1154,South,Home,Bedding Bundle,4,96.37,385.48
+O10134,2024-02-27,C1085,South,Beauty,Perfume 50ml,3,10.31,30.93
+O10140,2024-02-27,C1118,West,Electronics,4K Webcam,6,251.87,1511.22
+O10114,2024-02-28,C1111,North,Apparel,Wool Sweater,5,77.53,387.65
+O10116,2024-02-28,C1086,South,Beauty,Hair Dryer,1,40.84,40.84
+O10142,2024-02-28,C1069,North,Beauty,Perfume 50ml,4,37.27,149.08
+O10098,2024-02-29,C1070,South,Apparel,Cotton T-Shirt,5,41.99,209.95
+O10141,2024-02-29,C1079,Central,Apparel,Denim Jacket,1,132.95,132.95
+O10152,2024-02-29,C1079,West,Apparel,Wool Sweater,1,86.53,86.53
+O10193,2024-03-02,C1172,North,Electronics,USB-C Hub,5,254.49,1272.45
+O10155,2024-03-03,C1162,Central,Apparel,Denim Jacket,3,43.18,129.54
+O10199,2024-03-03,C1194,Central,Electronics,4K Webcam,6,272.23,1633.38
+O10219,2024-03-03,C1070,West,Apparel,Yoga Pants,5,62.59,312.95
+O10226,2024-03-03,C1063,East,Beauty,Perfume 50ml,1,52.03,52.03
+O10160,2024-03-04,C1098,Central,Apparel,Running Shoes,5,54.89,274.45
+O10183,2024-03-04,C1040,West,Home,LED Lamp,5,150.74,753.7
+O10156,2024-03-05,C1159,Central,Home,Ceramic Mug Set,6,120.51,723.06
+O10184,2024-03-05,C1116,Central,Sports,Trail Backpack,6,48.81,292.86
+O10203,2024-03-05,C1058,West,Sports,Dumbbell Pair,6,82.15,492.9
+O10171,2024-03-06,C1136,East,Electronics,Smart Watch,5,98.06,490.3
+O10181,2024-03-06,C1163,West,Beauty,Hair Dryer,6,54.56,327.36
+O10172,2024-03-07,C1071,Central,Sports,Trail Backpack,6,114.49,686.94
+O10180,2024-03-07,C1084,South,Home,Cookware Set,6,207.71,1246.26
+O10200,2024-03-07,C1030,West,Sports,Dumbbell Pair,4,47.58,190.32
+O10202,2024-03-07,C1105,North,Home,Bedding Bundle,4,164.48,657.92
+O10182,2024-03-08,C1114,East,Beauty,Perfume 50ml,3,19.53,243.19
+O10185,2024-03-08,C1152,North,Home,Cookware Set,6,127.5,765.0
+O10188,2024-03-09,C1190,South,Sports,Cycling Helmet,4,15.66,62.64
+O10179,2024-03-10,C1027,East,Electronics,USB-C Hub,4,92.17,368.68
+O10194,2024-03-10,C1187,Central,Apparel,Cotton T-Shirt,4,82.47,329.88
+O10207,2024-03-10,C1172,West,Beauty,Face Mask Pack,1,51.41,279.64
+O10230,2024-03-10,C1181,North,Beauty,Lipstick Trio,5,65.13,325.65
+O10166,2024-03-11,C1081,South,Electronics,Smart Watch,6,133.25,799.5
+O10198,2024-03-11,C1115,East,Beauty,Vitamin C Serum,5,39.85,199.25
+O10163,2024-03-12,C1013,Central,Home,Bedding Bundle,1,196.49,196.49
+O10192,2024-03-12,C1048,North,Electronics,Bluetooth Speaker,4,228.58,914.32
+O10196,2024-03-12,C1171,West,Electronics,4K Webcam,5,286.32,1431.6
+O10216,2024-03-13,C1027,North,Home,Ceramic Mug Set,6,96.0,576.0
+O10218,2024-03-13,C1185,Central,Electronics,Bluetooth Speaker,5,66.06,330.3
+O10170,2024-03-14,C1156,West,Electronics,4K Webcam,6,70.77,424.62
+O10176,2024-03-14,C1120,North,Sports,Smart Jump Rope,2,20.82,41.64
+O10210,2024-03-14,C1084,Central,Beauty,Face Mask Pack,4,22.05,88.2
+O10187,2024-03-15,C1116,South,Apparel,Running Shoes,5,100.04,500.2
+O10206,2024-03-15,C1158,Central,Electronics,Headphones Pro,4,78.5,314.0
+O10220,2024-03-15,C1077,North,Home,Cookware Set,1,164.18,164.18
+O10228,2024-03-15,C1150,Central,Home,Ceramic Mug Set,5,157.53,787.65
+O10162,2024-03-16,C1215,West,Electronics,Headphones Pro,4,181.52,726.08
+O10225,2024-03-16,C1136,Central,Home,Ceramic Mug Set,3,177.82,533.46
+O10161,2024-03-17,C1078,West,Beauty,Lipstick Trio,2,23.57,47.14
+O10165,2024-03-17,C1010,North,Electronics,USB-C Hub,3,262.57,787.71
+O10186,2024-03-17,C1137,South,Sports,Cycling Helmet,5,104.01,520.05
+O10195,2024-03-17,C1076,East,Home,Bedding Bundle,5,67.38,336.9
+O10173,2024-03-18,C1203,East,Home,Ceramic Mug Set,3,158.05,474.15
+O10175,2024-03-18,C1035,North,Electronics,Bluetooth Speaker,4,223.67,894.68
+O10201,2024-03-18,C1078,East,Apparel,Yoga Pants,6,129.39,776.34
+O10217,2024-03-18,C1026,North,Electronics,Bluetooth Speaker,4,140.78,563.12
+O10223,2024-03-18,C1196,Central,Home,Cookware Set,3,42.78,128.34
+O10231,2024-03-18,C1143,West,Electronics,Bluetooth Speaker,6,70.62,423.72
+O10167,2024-03-19,C1208,North,Beauty,Perfume 50ml,6,49.8,298.8
+O10164,2024-03-20,C1030,South,Sports,Dumbbell Pair,3,58.99,176.97
+O10214,2024-03-20,C1198,East,Sports,Trail Backpack,1,115.13,115.13
+O10157,2024-03-21,C1146,West,Home,Bedding Bundle,1,29.09,29.09
+O10168,2024-03-21,C1121,East,Home,LED Lamp,6,81.54,489.24
+O10177,2024-03-21,C1073,East,Apparel,Cotton T-Shirt,5,34.74,173.7
+O10221,2024-03-21,C1034,East,Beauty,Hair Dryer,5,43.31,216.55
+O10215,2024-03-22,C1197,Central,Electronics,Bluetooth Speaker,4,177.37,709.48
+O10159,2024-03-23,C1088,West,Electronics,Headphones Pro,2,163.09,326.18
+O10212,2024-03-23,C1019,East,Sports,Yoga Mat,2,138.38,276.76
+O10222,2024-03-23,C1147,South,Home,Bedding Bundle,6,212.91,1277.46
+O10191,2024-03-24,C1213,North,Electronics,4K Webcam,2,222.99,445.98
+O10204,2024-03-24,C1125,West,Sports,Dumbbell Pair,4,94.09,376.36
+O10213,2024-03-24,C1176,North,Apparel,Yoga Pants,2,121.18,242.36
+O10229,2024-03-24,C1079,East,Apparel,Running Shoes,1,51.93,51.93
+O10158,2024-03-26,C1076,West,Sports,Yoga Mat,4,53.14,212.56
+O10174,2024-03-26,C1010,East,Home,Air Purifier,5,216.03,1080.15
+O10208,2024-03-26,C1095,West,Apparel,Cotton T-Shirt,1,45.12,45.12
+O10224,2024-03-26,C1127,South,Electronics,USB-C Hub,6,98.7,592.2
+O10227,2024-03-26,C1002,North,Apparel,Yoga Pants,1,95.63,95.63
+O10233,2024-03-26,C1047,East,Beauty,Vitamin C Serum,6,73.27,439.62
+O10154,2024-03-27,C1039,East,Apparel,Yoga Pants,6,110.97,665.82
+O10169,2024-03-27,C1210,South,Sports,Smart Jump Rope,2,116.12,232.24
+O10190,2024-03-28,C1096,West,Apparel,Denim Jacket,6,95.74,574.44
+O10197,2024-03-28,C1219,South,Sports,Trail Backpack,6,91.55,549.3
+O10209,2024-03-28,C1008,North,Beauty,Perfume 50ml,2,77.53,155.06
+O10232,2024-03-29,C1151,West,Beauty,Lipstick Trio,4,40.44,161.76
+O10178,2024-03-30,C1214,South,Home,Air Purifier,1,167.74,167.74
+O10189,2024-03-30,C1073,West,Sports,Yoga Mat,1,162.23,162.23
+O10211,2024-03-30,C1071,Central,Electronics,4K Webcam,1,104.33,104.33
+O10205,2024-03-31,C1008,North,Apparel,Running Shoes,2,83.32,166.64
+O10258,2024-04-02,C1202,West,Sports,Dumbbell Pair,4,56.05,224.2
+O10278,2024-04-02,C1012,South,Electronics,Smart Watch,6,164.16,984.96
+O10235,2024-04-03,C1080,North,Home,LED Lamp,4,161.2,644.8
+O10263,2024-04-03,C1147,North,Apparel,Running Shoes,6,111.43,668.58
+O10274,2024-04-03,C1175,East,Beauty,Vitamin C Serum,5,45.99,229.95
+O10280,2024-04-03,C1035,West,Electronics,4K Webcam,5,212.75,1063.75
+O10264,2024-04-04,C1172,North,Beauty,Face Mask Pack,5,38.15,190.75
+O10273,2024-04-04,C1119,East,Home,Cookware Set,3,47.22,141.66
+O10290,2024-04-04,C1036,East,Beauty,Perfume 50ml,1,58.13,58.13
+O10265,2024-04-05,C1219,North,Apparel,Yoga Pants,1,122.87,122.87
+O10304,2024-04-05,C1149,North,Sports,Cycling Helmet,1,81.63,81.63
+O10279,2024-04-06,C1114,South,Sports,Cycling Helmet,6,48.07,288.42
+O10289,2024-04-06,C1179,Central,Sports,Trail Backpack,2,61.48,122.96
+O10294,2024-04-06,C1140,North,Electronics,Headphones Pro,3,45.62,136.86
+O10242,2024-04-07,C1206,North,Apparel,Yoga Pants,6,103.84,623.04
+O10286,2024-04-07,C1087,South,Electronics,Headphones Pro,1,105.13,105.13
+O10256,2024-04-08,C1028,South,Sports,Smart Jump Rope,5,145.35,726.75
+O10296,2024-04-08,C1100,Central,Apparel,Denim Jacket,4,105.25,421.0
+O10312,2024-04-08,C1068,West,Home,Air Purifier,4,175.97,703.88
+O10243,2024-04-09,C1131,North,Sports,Trail Backpack,5,60.61,303.05
+O10277,2024-04-09,C1019,North,Apparel,Denim Jacket,2,61.53,123.06
+O10298,2024-04-09,C1139,West,Apparel,Running Shoes,1,29.44,29.44
+O10299,2024-04-09,C1038,North,Apparel,Running Shoes,4,70.72,282.88
+O10313,2024-04-09,C1078,East,Sports,Yoga Mat,6,13.42,80.52
+O10252,2024-04-10,C1198,South,Apparel,Wool Sweater,1,26.17,26.17
+O10247,2024-04-11,C1033,Central,Electronics,4K Webcam,4,100.99,403.96
+O10237,2024-04-12,C1124,South,Apparel,Yoga Pants,2,32.54,65.08
+O10266,2024-04-12,C1172,North,Sports,Cycling Helmet,2,25.09,50.18
+O10281,2024-04-12,C1200,West,Apparel,Yoga Pants,2,115.27,230.54
+O10287,2024-04-12,C1095,West,Home,Air Purifier,1,48.33,48.33
+O10311,2024-04-12,C1066,North,Electronics,Smart Watch,3,176.86,530.58
+O10234,2024-04-13,C1150,North,Home,Ceramic Mug Set,4,117.9,471.6
+O10236,2024-04-13,C1124,Central,Apparel,Running Shoes,1,101.68,101.68
+O10272,2024-04-13,C1188,East,Sports,Yoga Mat,4,167.58,670.32
+O10292,2024-04-13,C1107,South,Electronics,Bluetooth Speaker,2,109.87,219.74
+O10303,2024-04-13,C1219,East,Apparel,Denim Jacket,5,128.85,644.25
+O10254,2024-04-14,C1035,South,Beauty,Lipstick Trio,1,67.86,67.86
+O10295,2024-04-14,C1025,East,Home,Bedding Bundle,5,106.26,531.3
+O10302,2024-04-14,C1174,West,Apparel,Cotton T-Shirt,4,138.05,552.2
+O10246,2024-04-15,C1178,East,Home,Cookware Set,4,174.83,699.32
+O10238,2024-04-16,C1144,North,Apparel,Wool Sweater,5,76.87,384.35
+O10285,2024-04-16,C1044,West,Electronics,Bluetooth Speaker,5,197.81,989.05
+O10288,2024-04-16,C1044,Central,Sports,Yoga Mat,3,145.03,435.09
+O10297,2024-04-16,C1006,South,Sports,Cycling Helmet,2,117.02,234.04
+O10275,2024-04-17,C1076,East,Sports,Yoga Mat,2,71.76,143.52
+O10300,2024-04-17,C1137,West,Electronics,Bluetooth Speaker,5,155.92,779.6
+O10301,2024-04-17,C1173,Central,Sports,Dumbbell Pair,4,107.96,431.84
+O10309,2024-04-17,C1007,South,Home,Air Purifier,5,161.91,809.55
+O10259,2024-04-18,C1071,North,Sports,Trail Backpack,6,119.61,717.66
+O10268,2024-04-19,C1197,South,Beauty,Vitamin C Serum,3,59.06,177.18
+O10314,2024-04-19,C1130,East,Beauty,Face Mask Pack,3,50.69,152.07
+O10261,2024-04-20,C1079,South,Home,Cookware Set,6,68.9,413.4
+O10271,2024-04-21,C1019,Central,Sports,Cycling Helmet,6,96.91,581.46
+O10291,2024-04-21,C1085,West,Electronics,Smart Watch,3,315.07,945.21
+O10305,2024-04-21,C1155,West,Electronics,4K Webcam,1,260.01,260.01
+O10244,2024-04-23,C1063,West,Apparel,Wool Sweater,1,123.38,123.38
+O10251,2024-04-23,C1030,West,Electronics,Headphones Pro,2,173.51,347.02
+O10270,2024-04-23,C1011,South,Home,Air Purifier,2,118.41,236.82
+O10307,2024-04-23,C1058,South,Beauty,Hair Dryer,3,30.99,92.97
+O10240,2024-04-24,C1055,West,Sports,Yoga Mat,3,18.99,56.97
+O10253,2024-04-24,C1105,Central,Apparel,Cotton T-Shirt,5,91.29,456.45
+O10239,2024-04-25,C1130,North,Apparel,Running Shoes,1,82.2,82.2
+O10245,2024-04-25,C1131,East,Beauty,Lipstick Trio,5,14.19,70.95
+O10250,2024-04-25,C1167,North,Home,Air Purifier,3,30.36,91.08
+O10260,2024-04-25,C1174,North,Home,Air Purifier,5,51.08,255.4
+O10293,2024-04-25,C1041,West,Beauty,Face Mask Pack,4,72.68,290.72
+O10276,2024-04-26,C1003,North,Apparel,Cotton T-Shirt,4,84.49,337.96
+O10282,2024-04-26,C1014,West,Home,Bedding Bundle,5,25.21,126.05
+O10284,2024-04-26,C1091,Central,Apparel,Yoga Pants,4,119.9,479.6
+O10262,2024-04-27,C1042,East,Electronics,Headphones Pro,6,78.42,470.52
+O10283,2024-04-27,C1188,North,Sports,Trail Backpack,5,56.78,283.9
+O10308,2024-04-27,C1124,Central,Home,Cookware Set,3,149.11,447.33
+O10310,2024-04-27,C1101,North,Apparel,Denim Jacket,1,72.06,72.06
+O10241,2024-04-28,C1198,South,Electronics,Smart Watch,3,284.95,854.85
+O10255,2024-04-28,C1077,South,Home,Air Purifier,2,141.52,283.04
+O10257,2024-04-28,C1107,East,Beauty,Perfume 50ml,1,84.58,84.58
+O10267,2024-04-28,C1022,Central,Apparel,Denim Jacket,5,134.26,671.3
+O10249,2024-04-29,C1167,East,Electronics,USB-C Hub,2,318.79,637.58
+O10269,2024-04-29,C1194,West,Sports,Dumbbell Pair,2,153.05,1225.95
+O10306,2024-04-29,C1060,North,Electronics,Smart Watch,3,152.83,458.49
+O10248,2024-04-30,C1112,West,Beauty,Hair Dryer,6,76.61,459.66
+O10324,2024-05-01,C1160,South,Electronics,4K Webcam,2,244.58,489.16
+O10366,2024-05-01,C1158,North,Home,Cookware Set,4,83.28,333.12
+O10377,2024-05-01,C1217,Central,Apparel,Yoga Pants,6,31.74,190.44
+O10397,2024-05-01,C1168,Central,Sports,Trail Backpack,6,95.05,570.3
+O10328,2024-05-02,C1106,West,Beauty,Hair Dryer,5,16.87,84.35
+O10389,2024-05-02,C1109,South,Sports,Smart Jump Rope,1,74.22,74.22
+O10396,2024-05-02,C1102,Central,Electronics,Smart Watch,4,299.24,1196.96
+O10408,2024-05-02,C1100,South,Home,Cookware Set,2,125.15,250.3
+O10413,2024-05-02,C1065,West,Sports,Trail Backpack,4,128.01,512.04
+O10399,2024-05-03,C1140,East,Electronics,Bluetooth Speaker,4,138.88,555.52
+O10344,2024-05-04,C1056,North,Beauty,Hair Dryer,5,37.79,188.95
+O10348,2024-05-04,C1153,Central,Sports,Cycling Helmet,5,148.96,744.8
+O10409,2024-05-04,C1156,East,Beauty,Vitamin C Serum,6,63.28,379.68
+O10332,2024-05-05,C1199,Central,Beauty,Hair Dryer,2,76.49,152.98
+O10384,2024-05-05,C1066,South,Electronics,Smart Watch,1,75.81,75.81
+O10390,2024-05-05,C1196,South,Beauty,Face Mask Pack,3,65.13,195.39
+O10331,2024-05-06,C1127,South,Apparel,Yoga Pants,2,118.94,237.88
+O10345,2024-05-06,C1210,West,Home,LED Lamp,6,124.4,746.4
+O10353,2024-05-06,C1174,East,Electronics,4K Webcam,1,47.08,47.08
+O10393,2024-05-06,C1142,West,Home,Bedding Bundle,3,60.74,182.22
+O10395,2024-05-06,C1162,North,Electronics,Smart Watch,5,152.16,760.8
+O10404,2024-05-06,C1090,South,Electronics,Bluetooth Speaker,2,120.44,240.88
+O10346,2024-05-07,C1027,West,Electronics,Bluetooth Speaker,5,94.86,474.3
+O10382,2024-05-07,C1040,East,Beauty,Perfume 50ml,1,14.32,14.32
+O10383,2024-05-07,C1165,West,Sports,Yoga Mat,6,92.44,554.64
+O10410,2024-05-07,C1192,East,Apparel,Yoga Pants,3,73.92,221.76
+O10341,2024-05-08,C1113,Central,Home,Ceramic Mug Set,3,64.54,193.62
+O10356,2024-05-08,C1180,East,Sports,Yoga Mat,1,86.43,86.43
+O10322,2024-05-09,C1198,South,Home,Ceramic Mug Set,1,55.36,55.36
+O10392,2024-05-09,C1108,Central,Beauty,Lipstick Trio,6,42.94,257.64
+O10401,2024-05-09,C1208,Central,Beauty,Perfume 50ml,1,17.59,17.59
+O10407,2024-05-09,C1195,Central,Sports,Yoga Mat,4,108.52,434.08
+O10318,2024-05-10,C1032,East,Sports,Cycling Helmet,6,105.79,634.74
+O10325,2024-05-10,C1116,Central,Apparel,Running Shoes,3,62.94,188.82
+O10330,2024-05-10,C1027,West,Home,Bedding Bundle,5,199.72,998.6
+O10315,2024-05-11,C1066,East,Sports,Smart Jump Rope,5,58.45,292.25
+O10343,2024-05-11,C1013,South,Electronics,4K Webcam,5,218.51,1092.55
+O10349,2024-05-11,C1115,South,Home,Bedding Bundle,4,158.5,634.0
+O10358,2024-05-11,C1039,North,Electronics,USB-C Hub,1,159.98,159.98
+O10363,2024-05-11,C1024,South,Electronics,4K Webcam,3,184.01,552.03
+O10327,2024-05-12,C1202,North,Electronics,Smart Watch,2,243.61,487.22
+O10339,2024-05-12,C1164,West,Apparel,Running Shoes,5,102.57,512.85
+O10360,2024-05-12,C1054,East,Sports,Dumbbell Pair,2,79.77,159.54
+O10379,2024-05-12,C1116,North,Apparel,Wool Sweater,2,61.18,122.36
+O10398,2024-05-12,C1000,South,Home,Ceramic Mug Set,1,159.69,159.69
+O10362,2024-05-13,C1185,East,Sports,Smart Jump Rope,2,170.76,341.52
+O10381,2024-05-13,C1088,West,Home,Bedding Bundle,6,70.32,421.92
+O10400,2024-05-13,C1066,South,Sports,Smart Jump Rope,3,88.4,265.2
+O10319,2024-05-14,C1084,East,Sports,Dumbbell Pair,6,158.4,950.4
+O10321,2024-05-14,C1117,South,Electronics,USB-C Hub,5,123.54,617.7
+O10323,2024-05-14,C1098,North,Sports,Dumbbell Pair,4,84.14,336.56
+O10329,2024-05-14,C1169,Central,Beauty,Vitamin C Serum,5,64.23,321.15
+O10342,2024-05-14,C1140,North,Beauty,Vitamin C Serum,4,61.58,246.32
+O10403,2024-05-14,C1132,Central,Electronics,Bluetooth Speaker,1,147.15,147.15
+O10402,2024-05-15,C1007,West,Home,Cookware Set,4,171.49,685.96
+O10347,2024-05-16,C1141,West,Electronics,4K Webcam,1,256.2,1334.45
+O10412,2024-05-16,C1217,Central,Beauty,Face Mask Pack,2,74.06,148.12
+O10338,2024-05-17,C1147,Central,Beauty,Vitamin C Serum,4,9.01,36.04
+O10365,2024-05-18,C1210,South,Electronics,Smart Watch,1,168.58,168.58
+O10369,2024-05-18,C1021,East,Home,LED Lamp,1,44.65,44.65
+O10374,2024-05-18,C1165,Central,Home,Ceramic Mug Set,6,112.57,675.42
+O10380,2024-05-18,C1096,West,Electronics,Bluetooth Speaker,1,237.05,237.05
+O10359,2024-05-19,C1018,East,Apparel,Running Shoes,5,131.55,657.75
+O10391,2024-05-19,C1133,North,Electronics,Bluetooth Speaker,5,285.49,1427.45
+O10320,2024-05-20,C1049,Central,Home,Bedding Bundle,3,30.74,92.22
+O10354,2024-05-20,C1189,Central,Apparel,Cotton T-Shirt,6,40.5,243.0
+O10367,2024-05-20,C1195,West,Sports,Yoga Mat,6,127.23,763.38
+O10386,2024-05-20,C1067,South,Beauty,Face Mask Pack,2,55.78,111.56
+O10361,2024-05-21,C1114,South,Home,LED Lamp,3,126.1,1894.08
+O10376,2024-05-21,C1093,West,Sports,Cycling Helmet,5,102.67,513.35
+O10316,2024-05-22,C1035,North,Apparel,Denim Jacket,5,127.46,637.3
+O10334,2024-05-22,C1084,East,Home,LED Lamp,4,171.64,686.56
+O10357,2024-05-22,C1044,Central,Sports,Smart Jump Rope,6,41.81,250.86
+O10372,2024-05-22,C1149,South,Apparel,Denim Jacket,1,23.73,23.73
+O10350,2024-05-23,C1141,South,Apparel,Wool Sweater,5,108.55,542.75
+O10373,2024-05-23,C1111,East,Sports,Smart Jump Rope,3,143.99,431.97
+O10371,2024-05-24,C1084,East,Sports,Yoga Mat,5,28.5,142.5
+O10378,2024-05-24,C1091,North,Apparel,Yoga Pants,2,37.39,74.78
+O10394,2024-05-24,C1200,South,Home,LED Lamp,5,167.16,835.8
+O10405,2024-05-24,C1067,South,Sports,Trail Backpack,2,45.54,91.08
+O10411,2024-05-24,C1060,Central,Home,Cookware Set,3,215.85,647.55
+O10326,2024-05-25,C1207,West,Sports,Smart Jump Rope,3,94.35,283.05
+O10388,2024-05-25,C1123,South,Apparel,Yoga Pants,1,127.7,127.7
+O10317,2024-05-27,C1185,South,Beauty,Hair Dryer,3,55.81,167.43
+O10333,2024-05-27,C1010,East,Electronics,Headphones Pro,3,220.41,661.23
+O10352,2024-05-27,C1216,West,Electronics,Bluetooth Speaker,5,174.5,872.5
+O10364,2024-05-27,C1137,West,Sports,Smart Jump Rope,1,127.15,127.15
+O10370,2024-05-27,C1029,South,Apparel,Running Shoes,2,95.74,191.48
+O10336,2024-05-28,C1106,Central,Beauty,Face Mask Pack,6,67.57,405.42
+O10340,2024-05-28,C1192,West,Apparel,Yoga Pants,5,95.42,477.1
+O10368,2024-05-28,C1162,South,Beauty,Face Mask Pack,6,69.23,415.38
+O10387,2024-05-28,C1175,West,Home,Cookware Set,5,97.09,485.45
+O10337,2024-05-29,C1033,West,Beauty,Perfume 50ml,6,58.13,348.78
+O10375,2024-05-29,C1007,Central,Electronics,Bluetooth Speaker,2,289.56,2618.51
+O10355,2024-05-30,C1106,East,Apparel,Yoga Pants,4,113.04,452.16
+O10335,2024-05-31,C1213,West,Beauty,Perfume 50ml,3,23.0,69.0
+O10351,2024-05-31,C1138,East,Apparel,Denim Jacket,5,100.83,504.15
+O10385,2024-05-31,C1114,Central,Sports,Cycling Helmet,5,149.98,749.9
+O10406,2024-05-31,C1157,North,Apparel,Denim Jacket,2,59.5,119.0
+O10414,2024-06-01,C1089,Central,Electronics,USB-C Hub,6,133.7,802.2
+O10423,2024-06-01,C1194,South,Beauty,Perfume 50ml,2,29.3,58.6
+O10448,2024-06-01,C1056,South,Beauty,Vitamin C Serum,6,19.08,114.48
+O10482,2024-06-01,C1140,East,Sports,Cycling Helmet,2,113.0,226.0
+O10493,2024-06-01,C1175,East,Beauty,Face Mask Pack,6,63.61,381.66
+O10496,2024-06-01,C1128,South,Sports,Trail Backpack,2,86.55,173.1
+O10500,2024-06-01,C1143,Central,Home,LED Lamp,5,43.53,217.65
+O10440,2024-06-02,C1033,South,Sports,Dumbbell Pair,5,122.69,613.45
+O10474,2024-06-02,C1115,West,Home,Cookware Set,5,127.23,636.15
+O10475,2024-06-02,C1112,West,Electronics,Smart Watch,5,190.6,953.0
+O10512,2024-06-02,C1140,North,Beauty,Hair Dryer,1,77.51,77.51
+O10454,2024-06-03,C1190,North,Beauty,Perfume 50ml,5,40.33,201.65
+O10502,2024-06-03,C1045,Central,Home,Bedding Bundle,4,200.66,802.64
+O10503,2024-06-03,C1193,West,Sports,Cycling Helmet,5,147.96,739.8
+O10449,2024-06-04,C1091,South,Home,Air Purifier,6,122.25,733.5
+O10452,2024-06-04,C1058,Central,Beauty,Vitamin C Serum,1,43.61,43.61
+O10478,2024-06-04,C1180,West,Apparel,Wool Sweater,1,101.46,101.46
+O10489,2024-06-04,C1053,Central,Apparel,Yoga Pants,2,137.41,274.82
+O10465,2024-06-05,C1100,South,Electronics,Bluetooth Speaker,4,289.31,1157.24
+O10466,2024-06-05,C1079,Central,Electronics,USB-C Hub,5,308.97,1544.85
+O10467,2024-06-05,C1180,Central,Home,Cookware Set,5,136.21,681.05
+O10492,2024-06-05,C1137,East,Apparel,Running Shoes,3,74.89,224.67
+O10515,2024-06-05,C1164,West,Apparel,Denim Jacket,1,16.96,16.96
+O10437,2024-06-06,C1082,West,Apparel,Running Shoes,1,69.69,69.69
+O10471,2024-06-06,C1125,West,Home,Air Purifier,6,189.23,1135.38
+O10436,2024-06-07,C1096,East,Beauty,Lipstick Trio,3,74.05,222.15
+O10486,2024-06-07,C1156,North,Sports,Yoga Mat,3,81.51,244.53
+O10453,2024-06-08,C1172,West,Electronics,USB-C Hub,1,125.34,125.34
+O10472,2024-06-08,C1051,South,Apparel,Denim Jacket,2,66.07,132.14
+O10501,2024-06-08,C1079,Central,Electronics,Smart Watch,5,138.09,690.45
+O10427,2024-06-09,C1125,South,Home,Cookware Set,2,77.92,155.84
+O10430,2024-06-09,C1212,North,Electronics,Smart Watch,1,114.62,114.62
+O10443,2024-06-09,C1187,North,Home,Bedding Bundle,6,93.81,562.86
+O10464,2024-06-10,C1128,East,Sports,Trail Backpack,3,71.7,215.1
+O10480,2024-06-10,C1196,West,Home,Bedding Bundle,6,48.92,293.52
+O10490,2024-06-10,C1017,East,Beauty,Face Mask Pack,1,8.93,8.93
+O10509,2024-06-10,C1017,Central,Electronics,4K Webcam,4,72.01,288.04
+O10416,2024-06-11,C1156,Central,Electronics,USB-C Hub,5,120.23,601.15
+O10433,2024-06-11,C1149,North,Home,Ceramic Mug Set,3,63.56,1026.46
+O10446,2024-06-11,C1083,East,Sports,Cycling Helmet,5,71.19,355.95
+O10508,2024-06-11,C1060,South,Beauty,Vitamin C Serum,3,88.38,265.14
+O10511,2024-06-11,C1203,East,Apparel,Denim Jacket,4,63.75,255.0
+O10457,2024-06-12,C1205,West,Beauty,Face Mask Pack,3,9.98,29.94
+O10495,2024-06-12,C1077,South,Electronics,Bluetooth Speaker,6,280.19,1681.14
+O10514,2024-06-12,C1039,East,Beauty,Face Mask Pack,5,53.54,267.7
+O10439,2024-06-13,C1174,West,Electronics,4K Webcam,3,257.28,771.84
+O10473,2024-06-13,C1155,West,Electronics,Smart Watch,4,282.8,1131.2
+O10485,2024-06-13,C1194,West,Apparel,Wool Sweater,6,131.43,788.58
+O10445,2024-06-14,C1042,South,Sports,Smart Jump Rope,4,130.03,520.12
+O10420,2024-06-15,C1033,Central,Home,Bedding Bundle,2,97.97,195.94
+O10429,2024-06-15,C1008,East,Electronics,Smart Watch,1,178.2,178.2
+O10438,2024-06-15,C1097,South,Home,Bedding Bundle,5,109.88,2699.79
+O10459,2024-06-15,C1084,South,Apparel,Yoga Pants,2,117.52,235.04
+O10461,2024-06-15,C1002,North,Sports,Smart Jump Rope,1,57.58,57.58
+O10476,2024-06-15,C1115,North,Home,LED Lamp,4,203.81,815.24
+O10477,2024-06-15,C1116,Central,Sports,Yoga Mat,2,81.48,162.96
+O10481,2024-06-16,C1139,North,Home,Ceramic Mug Set,1,20.71,20.71
+O10415,2024-06-17,C1188,West,Apparel,Yoga Pants,5,82.3,411.5
+O10419,2024-06-17,C1021,North,Apparel,Wool Sweater,1,132.1,132.1
+O10441,2024-06-17,C1151,East,Electronics,Smart Watch,1,175.9,175.9
+O10444,2024-06-17,C1145,South,Home,Air Purifier,2,165.03,330.06
+O10488,2024-06-17,C1127,West,Sports,Trail Backpack,3,106.52,319.56
+O10421,2024-06-18,C1140,West,Apparel,Cotton T-Shirt,1,122.55,122.55
+O10432,2024-06-18,C1064,West,Beauty,Face Mask Pack,6,67.72,406.32
+O10455,2024-06-18,C1101,Central,Sports,Cycling Helmet,3,34.66,103.98
+O10479,2024-06-18,C1196,South,Home,Air Purifier,5,215.04,1075.2
+O10450,2024-06-19,C1187,North,Apparel,Running Shoes,3,46.23,138.69
+O10494,2024-06-19,C1047,Central,Home,Air Purifier,2,216.72,433.44
+O10506,2024-06-19,C1026,West,Electronics,Headphones Pro,4,71.61,286.44
+O10510,2024-06-19,C1162,North,Electronics,4K Webcam,4,131.67,526.68
+O10470,2024-06-20,C1175,North,Electronics,Smart Watch,2,47.34,94.68
+O10491,2024-06-20,C1213,South,Home,Bedding Bundle,5,157.17,785.85
+O10507,2024-06-20,C1040,West,Electronics,Bluetooth Speaker,5,221.85,1109.25
+O10417,2024-06-21,C1113,East,Beauty,Vitamin C Serum,1,31.89,31.89
+O10422,2024-06-21,C1079,East,Apparel,Yoga Pants,2,72.07,144.14
+O10451,2024-06-21,C1187,Central,Home,Cookware Set,2,160.57,321.14
+O10462,2024-06-21,C1097,Central,Beauty,Hair Dryer,6,9.56,57.36
+O10513,2024-06-21,C1097,West,Electronics,4K Webcam,3,70.72,212.16
+O10426,2024-06-22,C1166,Central,Apparel,Running Shoes,1,44.95,44.95
+O10456,2024-06-22,C1022,North,Apparel,Yoga Pants,5,80.53,402.65
+O10483,2024-06-22,C1154,East,Sports,Smart Jump Rope,2,155.44,310.88
+O10428,2024-06-23,C1002,South,Home,Air Purifier,2,57.19,114.38
+O10435,2024-06-23,C1027,South,Electronics,4K Webcam,3,300.64,901.92
+O10460,2024-06-23,C1004,West,Sports,Dumbbell Pair,2,178.71,357.42
+O10484,2024-06-23,C1201,Central,Home,Air Purifier,1,52.27,52.27
+O10504,2024-06-23,C1120,South,Sports,Dumbbell Pair,1,126.99,126.99
+O10418,2024-06-24,C1020,South,Sports,Smart Jump Rope,4,123.22,492.88
+O10425,2024-06-24,C1212,West,Apparel,Cotton T-Shirt,5,66.47,332.35
+O10447,2024-06-24,C1115,West,Beauty,Face Mask Pack,6,38.76,232.56
+O10468,2024-06-24,C1081,South,Apparel,Wool Sweater,2,85.61,171.22
+O10469,2024-06-24,C1199,South,Electronics,Bluetooth Speaker,4,309.13,1236.52
+O10424,2024-06-25,C1074,Central,Home,LED Lamp,4,118.39,473.56
+O10431,2024-06-25,C1170,South,Electronics,Smart Watch,4,255.94,1023.76
+O10434,2024-06-25,C1040,West,Beauty,Lipstick Trio,1,64.45,64.45
+O10487,2024-06-26,C1073,West,Electronics,4K Webcam,6,314.22,1885.32
+O10497,2024-06-27,C1132,South,Apparel,Running Shoes,4,80.45,321.8
+O10458,2024-06-28,C1189,North,Sports,Dumbbell Pair,4,139.3,557.2
+O10498,2024-06-28,C1022,East,Apparel,Cotton T-Shirt,4,123.1,492.4
+O10505,2024-06-28,C1116,West,Apparel,Denim Jacket,5,60.43,302.15
+O10442,2024-06-29,C1119,North,Electronics,Bluetooth Speaker,2,209.67,419.34
+O10499,2024-06-29,C1051,South,Beauty,Vitamin C Serum,1,55.36,55.36
+O10463,2024-06-30,C1010,South,Electronics,Bluetooth Speaker,4,282.7,1130.8
+O10529,2024-07-01,C1003,West,Apparel,Yoga Pants,2,99.71,199.42
+O10574,2024-07-01,C1139,Central,Home,Air Purifier,1,49.08,49.08
+O10600,2024-07-01,C1125,North,Home,Cookware Set,2,180.49,360.98
+O10606,2024-07-01,C1008,West,Apparel,Running Shoes,6,78.1,468.6
+O10517,2024-07-02,C1180,East,Sports,Cycling Helmet,6,73.65,441.9
+O10548,2024-07-02,C1183,West,Apparel,Denim Jacket,2,80.39,160.78
+O10565,2024-07-02,C1088,West,Sports,Dumbbell Pair,6,83.05,498.3
+O10572,2024-07-02,C1147,South,Home,Ceramic Mug Set,2,153.27,306.54
+O10586,2024-07-02,C1107,East,Electronics,Bluetooth Speaker,2,202.86,405.72
+O10593,2024-07-02,C1064,North,Electronics,Headphones Pro,4,252.05,1008.2
+O10545,2024-07-03,C1036,West,Sports,Smart Jump Rope,2,41.14,82.28
+O10552,2024-07-03,C1184,West,Electronics,Headphones Pro,6,54.69,328.14
+O10592,2024-07-03,C1195,North,Electronics,Smart Watch,2,279.91,559.82
+O10611,2024-07-03,C1016,East,Beauty,Hair Dryer,3,27.24,81.72
+O10614,2024-07-03,C1137,South,Home,Ceramic Mug Set,5,60.35,301.75
+O10622,2024-07-03,C1076,North,Sports,Dumbbell Pair,6,156.41,938.46
+O10585,2024-07-04,C1187,Central,Home,Bedding Bundle,4,145.6,582.4
+O10587,2024-07-04,C1042,Central,Electronics,Bluetooth Speaker,3,188.29,564.87
+O10590,2024-07-04,C1004,West,Sports,Smart Jump Rope,5,165.89,829.45
+O10601,2024-07-04,C1043,North,Beauty,Face Mask Pack,5,40.85,204.25
+O10620,2024-07-04,C1007,South,Apparel,Wool Sweater,3,95.76,287.28
+O10623,2024-07-04,C1128,North,Beauty,Hair Dryer,6,67.39,404.34
+O10524,2024-07-05,C1192,West,Beauty,Lipstick Trio,5,19.9,99.5
+O10550,2024-07-05,C1121,West,Sports,Smart Jump Rope,2,30.93,61.86
+O10621,2024-07-05,C1202,East,Home,Cookware Set,4,149.38,597.52
+O10560,2024-07-06,C1219,Central,Beauty,Lipstick Trio,2,9.31,18.62
+O10571,2024-07-06,C1041,Central,Apparel,Wool Sweater,3,111.22,333.66
+O10617,2024-07-06,C1160,Central,Beauty,Perfume 50ml,3,45.16,135.48
+O10579,2024-07-07,C1113,West,Home,Cookware Set,3,81.62,244.86
+O10594,2024-07-07,C1089,North,Electronics,Bluetooth Speaker,6,42.88,257.28
+O10516,2024-07-08,C1154,North,Beauty,Perfume 50ml,4,75.25,301.0
+O10553,2024-07-08,C1188,West,Sports,Smart Jump Rope,3,30.5,91.5
+O10559,2024-07-08,C1192,North,Sports,Yoga Mat,4,88.01,352.04
+O10627,2024-07-08,C1098,East,Electronics,4K Webcam,1,275.61,275.61
+O10522,2024-07-09,C1157,East,Electronics,Bluetooth Speaker,6,214.81,1288.86
+O10528,2024-07-09,C1100,West,Sports,Trail Backpack,4,146.79,587.16
+O10567,2024-07-09,C1037,West,Apparel,Wool Sweater,1,127.24,127.24
+O10540,2024-07-10,C1213,West,Electronics,Smart Watch,1,241.53,241.53
+O10520,2024-07-11,C1204,East,Sports,Yoga Mat,3,108.43,325.29
+O10564,2024-07-11,C1029,West,Home,LED Lamp,2,132.15,264.3
+O10591,2024-07-11,C1077,North,Home,LED Lamp,6,197.95,1187.7
+O10624,2024-07-11,C1188,West,Sports,Smart Jump Rope,5,147.52,737.6
+O10523,2024-07-12,C1066,South,Home,LED Lamp,1,202.03,202.03
+O10537,2024-07-12,C1077,West,Sports,Dumbbell Pair,1,101.93,101.93
+O10573,2024-07-12,C1041,Central,Beauty,Hair Dryer,3,33.99,101.97
+O10588,2024-07-12,C1003,South,Home,LED Lamp,6,159.59,957.54
+O10609,2024-07-12,C1072,East,Beauty,Perfume 50ml,2,87.61,175.22
+O10626,2024-07-12,C1094,East,Electronics,Bluetooth Speaker,5,158.66,793.3
+O10526,2024-07-13,C1099,West,Electronics,Smart Watch,4,151.65,606.6
+O10563,2024-07-13,C1158,North,Sports,Trail Backpack,6,20.66,123.96
+O10578,2024-07-13,C1218,West,Sports,Cycling Helmet,2,124.02,248.04
+O10532,2024-07-14,C1170,East,Apparel,Running Shoes,3,132.02,396.06
+O10547,2024-07-14,C1202,West,Electronics,USB-C Hub,1,41.78,41.78
+O10581,2024-07-14,C1069,West,Home,Cookware Set,5,212.02,1060.1
+O10557,2024-07-15,C1186,West,Sports,Dumbbell Pair,1,91.55,91.55
+O10566,2024-07-15,C1204,North,Beauty,Perfume 50ml,5,75.68,378.4
+O10576,2024-07-15,C1083,North,Electronics,USB-C Hub,1,79.04,79.04
+O10536,2024-07-16,C1216,North,Home,Ceramic Mug Set,6,20.74,124.44
+O10568,2024-07-16,C1113,North,Apparel,Denim Jacket,5,17.84,89.2
+O10584,2024-07-16,C1017,Central,Electronics,Bluetooth Speaker,4,90.22,360.88
+O10598,2024-07-16,C1180,East,Apparel,Yoga Pants,2,110.18,220.36
+O10602,2024-07-16,C1182,Central,Home,Ceramic Mug Set,3,100.86,302.58
+O10549,2024-07-17,C1158,East,Sports,Yoga Mat,6,44.24,265.44
+O10589,2024-07-17,C1048,Central,Sports,Trail Backpack,3,48.6,145.8
+O10603,2024-07-17,C1196,West,Sports,Trail Backpack,6,177.9,1067.4
+O10562,2024-07-18,C1053,North,Electronics,USB-C Hub,6,133.21,799.26
+O10582,2024-07-18,C1210,East,Apparel,Yoga Pants,4,109.41,437.64
+O10608,2024-07-18,C1146,West,Beauty,Face Mask Pack,2,54.65,109.3
+O10618,2024-07-18,C1218,West,Apparel,Yoga Pants,4,135.26,541.04
+O10543,2024-07-19,C1209,North,Electronics,Smart Watch,6,53.99,323.94
+O10555,2024-07-19,C1034,North,Apparel,Wool Sweater,6,59.82,358.92
+O10569,2024-07-19,C1165,East,Home,Ceramic Mug Set,1,186.99,186.99
+O10580,2024-07-19,C1036,South,Beauty,Hair Dryer,2,81.51,163.02
+O10625,2024-07-19,C1136,East,Apparel,Wool Sweater,2,36.89,73.78
+O10530,2024-07-20,C1152,South,Electronics,4K Webcam,1,231.94,231.94
+O10534,2024-07-20,C1113,East,Beauty,Lipstick Trio,5,52.33,261.65
+O10551,2024-07-20,C1194,West,Apparel,Denim Jacket,6,21.75,130.5
+O10554,2024-07-20,C1099,East,Apparel,Wool Sweater,2,88.14,176.28
+O10519,2024-07-21,C1148,East,Electronics,4K Webcam,5,64.76,323.8
+O10521,2024-07-21,C1043,Central,Home,Ceramic Mug Set,1,80.81,80.81
+O10525,2024-07-21,C1209,North,Beauty,Lipstick Trio,6,68.22,409.32
+O10531,2024-07-21,C1047,North,Sports,Yoga Mat,6,140.33,841.98
+O10535,2024-07-21,C1009,West,Electronics,Headphones Pro,1,59.72,59.72
+O10538,2024-07-21,C1141,North,Electronics,Headphones Pro,3,189.7,569.1
+O10539,2024-07-21,C1048,South,Beauty,Lipstick Trio,3,37.46,112.38
+O10546,2024-07-21,C1199,South,Apparel,Running Shoes,5,45.46,227.3
+O10556,2024-07-21,C1043,Central,Beauty,Face Mask Pack,4,57.5,230.0
+O10561,2024-07-21,C1162,North,Sports,Yoga Mat,4,158.42,633.68
+O10541,2024-07-22,C1173,Central,Electronics,Headphones Pro,3,55.7,167.1
+O10613,2024-07-22,C1127,Central,Sports,Yoga Mat,3,28.81,86.43
+O10615,2024-07-23,C1024,Central,Home,LED Lamp,1,180.92,180.92
+O10544,2024-07-24,C1083,North,Electronics,USB-C Hub,5,263.77,1318.85
+O10595,2024-07-24,C1129,Central,Electronics,Smart Watch,6,303.72,1822.32
+O10518,2024-07-25,C1119,Central,Electronics,4K Webcam,4,309.29,1237.16
+O10596,2024-07-25,C1185,North,Electronics,Headphones Pro,5,253.71,1268.55
+O10605,2024-07-25,C1126,West,Apparel,Wool Sweater,5,34.09,170.45
+O10570,2024-07-26,C1202,East,Beauty,Perfume 50ml,6,32.93,197.58
+O10575,2024-07-26,C1113,East,Home,LED Lamp,4,170.83,683.32
+O10533,2024-07-27,C1112,North,Home,Ceramic Mug Set,1,97.72,97.72
+O10597,2024-07-27,C1097,West,Apparel,Yoga Pants,6,102.27,613.62
+O10599,2024-07-27,C1141,West,Sports,Yoga Mat,1,64.42,64.42
+O10604,2024-07-27,C1173,North,Electronics,Headphones Pro,3,177.02,531.06
+O10616,2024-07-27,C1205,East,Home,LED Lamp,1,105.42,105.42
+O10577,2024-07-28,C1171,North,Sports,Dumbbell Pair,5,26.04,130.2
+O10607,2024-07-28,C1180,South,Electronics,USB-C Hub,4,128.08,512.32
+O10619,2024-07-28,C1081,North,Sports,Yoga Mat,5,140.61,703.05
+O10558,2024-07-29,C1010,West,Apparel,Denim Jacket,3,42.8,762.77
+O10610,2024-07-29,C1097,North,Electronics,Headphones Pro,5,52.63,263.15
+O10612,2024-07-29,C1005,West,Electronics,Bluetooth Speaker,2,45.52,91.04
+O10542,2024-07-30,C1062,South,Apparel,Yoga Pants,2,19.61,39.22
+O10527,2024-07-31,C1010,North,Home,Ceramic Mug Set,5,205.44,1027.2
+O10583,2024-07-31,C1162,West,Sports,Trail Backpack,4,56.13,224.52
+O10659,2024-08-01,C1003,South,Apparel,Denim Jacket,1,90.51,90.51
+O10661,2024-08-01,C1166,South,Home,Air Purifier,2,183.19,366.38
+O10629,2024-08-02,C1020,West,Home,Ceramic Mug Set,2,195.89,391.78
+O10642,2024-08-02,C1127,East,Beauty,Hair Dryer,4,19.63,78.52
+O10703,2024-08-02,C1136,Central,Sports,Trail Backpack,6,97.74,586.44
+O10709,2024-08-02,C1180,Central,Apparel,Cotton T-Shirt,5,116.05,580.25
+O10718,2024-08-02,C1097,West,Apparel,Cotton T-Shirt,4,91.34,365.36
+O10635,2024-08-03,C1043,Central,Beauty,Lipstick Trio,3,43.17,129.51
+O10639,2024-08-03,C1015,North,Apparel,Running Shoes,6,41.53,249.18
+O10697,2024-08-03,C1104,South,Beauty,Hair Dryer,1,19.81,19.81
+O10652,2024-08-04,C1131,South,Home,Cookware Set,4,200.75,803.0
+O10656,2024-08-04,C1184,Central,Beauty,Hair Dryer,5,16.83,84.15
+O10699,2024-08-04,C1081,West,Electronics,Smart Watch,2,250.6,501.2
+O10687,2024-08-05,C1117,South,Beauty,Face Mask Pack,6,75.55,453.3
+O10701,2024-08-05,C1043,South,Sports,Dumbbell Pair,3,143.52,430.56
+O10668,2024-08-06,C1025,West,Beauty,Lipstick Trio,5,47.6,238.0
+O10669,2024-08-06,C1128,North,Beauty,Hair Dryer,2,80.23,160.46
+O10696,2024-08-06,C1135,East,Electronics,4K Webcam,5,129.72,648.6
+O10702,2024-08-06,C1123,East,Sports,Cycling Helmet,5,60.59,1757.27
+O10710,2024-08-06,C1168,Central,Apparel,Cotton T-Shirt,2,94.8,189.6
+O10636,2024-08-08,C1048,East,Electronics,Headphones Pro,6,187.23,1123.38
+O10711,2024-08-08,C1186,East,Sports,Smart Jump Rope,2,107.74,215.48
+O10716,2024-08-08,C1198,Central,Home,Ceramic Mug Set,1,186.5,186.5
+O10658,2024-08-09,C1207,South,Electronics,USB-C Hub,6,123.34,740.04
+O10681,2024-08-09,C1198,East,Sports,Trail Backpack,5,102.71,513.55
+O10708,2024-08-09,C1181,East,Apparel,Cotton T-Shirt,1,132.03,132.03
+O10633,2024-08-10,C1106,East,Home,Cookware Set,4,54.7,218.8
+O10689,2024-08-10,C1007,South,Electronics,Headphones Pro,3,200.09,600.27
+O10647,2024-08-11,C1174,North,Electronics,4K Webcam,5,90.56,452.8
+O10673,2024-08-11,C1031,South,Apparel,Running Shoes,6,78.24,469.44
+O10717,2024-08-11,C1177,North,Sports,Cycling Helmet,1,17.6,17.6
+O10666,2024-08-12,C1129,South,Beauty,Perfume 50ml,6,31.62,189.72
+O10674,2024-08-12,C1106,East,Beauty,Face Mask Pack,1,49.41,49.41
+O10679,2024-08-12,C1200,West,Apparel,Wool Sweater,4,125.95,503.8
+O10663,2024-08-13,C1002,North,Beauty,Face Mask Pack,4,32.18,128.72
+O10667,2024-08-13,C1213,East,Sports,Trail Backpack,5,133.46,667.3
+O10676,2024-08-13,C1042,West,Electronics,USB-C Hub,2,255.64,511.28
+O10684,2024-08-13,C1063,North,Sports,Dumbbell Pair,3,35.52,106.56
+O10686,2024-08-13,C1149,West,Apparel,Wool Sweater,2,61.16,122.32
+O10707,2024-08-13,C1091,West,Electronics,4K Webcam,1,289.92,289.92
+O10643,2024-08-14,C1080,West,Home,Cookware Set,3,185.92,557.76
+O10662,2024-08-14,C1042,South,Apparel,Wool Sweater,6,82.32,493.92
+O10685,2024-08-14,C1015,West,Home,Bedding Bundle,5,110.86,554.3
+O10704,2024-08-14,C1129,East,Electronics,Bluetooth Speaker,1,150.69,150.69
+O10712,2024-08-14,C1166,North,Apparel,Cotton T-Shirt,6,91.81,550.86
+O10675,2024-08-15,C1132,East,Apparel,Denim Jacket,5,43.52,217.6
+O10644,2024-08-16,C1180,West,Apparel,Yoga Pants,6,70.0,420.0
+O10654,2024-08-16,C1165,Central,Electronics,Headphones Pro,5,135.69,678.45
+O10664,2024-08-16,C1185,Central,Beauty,Face Mask Pack,4,31.84,127.36
+O10690,2024-08-16,C1017,North,Apparel,Yoga Pants,4,126.78,2354.36
+O10706,2024-08-16,C1137,North,Electronics,4K Webcam,4,41.2,164.8
+O10630,2024-08-17,C1107,Central,Beauty,Face Mask Pack,3,75.6,226.8
+O10680,2024-08-18,C1023,Central,Apparel,Running Shoes,1,56.81,56.81
+O10641,2024-08-19,C1043,Central,Sports,Smart Jump Rope,4,106.01,424.04
+O10694,2024-08-19,C1192,West,Sports,Yoga Mat,6,20.88,125.28
+O10650,2024-08-20,C1102,East,Apparel,Denim Jacket,1,50.37,50.37
+O10653,2024-08-20,C1161,West,Beauty,Face Mask Pack,4,70.03,280.12
+O10692,2024-08-20,C1059,West,Sports,Cycling Helmet,4,116.96,467.84
+O10705,2024-08-20,C1177,South,Home,LED Lamp,6,216.6,1299.6
+O10631,2024-08-21,C1102,South,Sports,Trail Backpack,4,86.49,345.96
+O10634,2024-08-21,C1058,North,Apparel,Wool Sweater,4,125.54,502.16
+O10638,2024-08-21,C1002,West,Apparel,Cotton T-Shirt,3,44.44,133.32
+O10665,2024-08-21,C1121,North,Beauty,Lipstick Trio,6,53.37,320.22
+O10672,2024-08-21,C1052,East,Electronics,4K Webcam,5,259.0,1295.0
+O10637,2024-08-22,C1046,West,Home,Cookware Set,4,140.02,560.08
+O10648,2024-08-23,C1116,East,Beauty,Hair Dryer,5,10.37,51.85
+O10677,2024-08-23,C1133,East,Electronics,USB-C Hub,1,224.85,224.85
+O10683,2024-08-23,C1160,Central,Home,Bedding Bundle,6,67.22,403.32
+O10693,2024-08-23,C1161,East,Home,Bedding Bundle,1,167.18,167.18
+O10640,2024-08-24,C1001,East,Home,Ceramic Mug Set,4,207.86,831.44
+O10649,2024-08-24,C1204,Central,Sports,Yoga Mat,3,134.9,404.7
+O10714,2024-08-24,C1176,West,Beauty,Perfume 50ml,4,80.17,320.68
+O10632,2024-08-25,C1152,West,Home,LED Lamp,5,123.27,616.35
+O10651,2024-08-25,C1039,North,Apparel,Denim Jacket,4,121.54,486.16
+O10682,2024-08-25,C1031,West,Beauty,Perfume 50ml,1,49.61,49.61
+O10657,2024-08-26,C1100,North,Home,LED Lamp,3,23.25,69.75
+O10670,2024-08-26,C1011,Central,Electronics,Bluetooth Speaker,4,71.91,287.64
+O10671,2024-08-26,C1215,North,Home,Ceramic Mug Set,6,40.83,244.98
+O10715,2024-08-26,C1204,East,Electronics,Smart Watch,2,86.05,172.1
+O10660,2024-08-27,C1092,West,Beauty,Face Mask Pack,6,67.52,405.12
+O10678,2024-08-27,C1135,Central,Beauty,Face Mask Pack,6,33.72,202.32
+O10691,2024-08-27,C1195,South,Beauty,Face Mask Pack,5,38.94,194.7
+O10695,2024-08-27,C1148,West,Sports,Yoga Mat,1,46.58,46.58
+O10645,2024-08-28,C1037,North,Beauty,Vitamin C Serum,4,47.79,191.16
+O10646,2024-08-29,C1054,Central,Home,Air Purifier,2,53.66,107.32
+O10655,2024-08-29,C1063,Central,Electronics,Bluetooth Speaker,4,162.46,649.84
+O10698,2024-08-29,C1096,North,Electronics,4K Webcam,3,90.81,272.43
+O10713,2024-08-29,C1012,East,Home,Cookware Set,4,113.32,453.28
+O10628,2024-08-30,C1023,South,Home,Air Purifier,5,97.69,488.45
+O10688,2024-08-30,C1154,West,Sports,Smart Jump Rope,1,105.92,105.92
+O10700,2024-08-31,C1025,South,Sports,Cycling Helmet,1,57.22,57.22
+O10731,2024-09-02,C1150,South,Apparel,Denim Jacket,5,61.78,308.9
+O10757,2024-09-02,C1207,Central,Apparel,Wool Sweater,3,104.3,312.9
+O10804,2024-09-02,C1131,East,Apparel,Wool Sweater,4,36.03,144.12
+O10741,2024-09-03,C1048,West,Beauty,Lipstick Trio,5,74.78,373.9
+O10780,2024-09-03,C1106,Central,Home,Ceramic Mug Set,6,217.41,1304.46
+O10823,2024-09-03,C1014,North,Home,Air Purifier,3,38.03,114.09
+O10720,2024-09-04,C1151,South,Electronics,Bluetooth Speaker,6,302.52,9329.53
+O10762,2024-09-04,C1202,Central,Sports,Trail Backpack,1,177.16,177.16
+O10794,2024-09-04,C1028,North,Beauty,Face Mask Pack,6,74.29,445.74
+O10806,2024-09-04,C1171,Central,Electronics,USB-C Hub,6,146.99,881.94
+O10721,2024-09-05,C1015,South,Sports,Dumbbell Pair,6,43.24,259.44
+O10722,2024-09-05,C1079,Central,Home,Bedding Bundle,4,91.55,366.2
+O10747,2024-09-05,C1122,North,Electronics,Bluetooth Speaker,5,43.09,215.45
+O10824,2024-09-05,C1131,Central,Home,Bedding Bundle,4,209.68,838.72
+O10745,2024-09-06,C1141,South,Sports,Cycling Helmet,2,63.18,126.36
+O10751,2024-09-06,C1024,West,Sports,Dumbbell Pair,4,165.02,660.08
+O10777,2024-09-06,C1164,West,Home,Bedding Bundle,4,69.48,1476.57
+O10800,2024-09-06,C1140,West,Apparel,Cotton T-Shirt,2,105.92,211.84
+O10807,2024-09-06,C1165,West,Apparel,Cotton T-Shirt,5,86.58,432.9
+O10819,2024-09-06,C1192,West,Electronics,4K Webcam,3,236.13,708.39
+O10727,2024-09-07,C1195,East,Beauty,Lipstick Trio,1,17.45,17.45
+O10767,2024-09-07,C1170,South,Sports,Cycling Helmet,6,69.58,417.48
+O10768,2024-09-07,C1036,South,Apparel,Yoga Pants,4,37.94,151.76
+O10791,2024-09-07,C1168,North,Home,Bedding Bundle,4,43.14,172.56
+O10810,2024-09-07,C1022,Central,Apparel,Yoga Pants,6,84.34,506.04
+O10813,2024-09-07,C1071,South,Electronics,Smart Watch,1,92.66,92.66
+O10740,2024-09-08,C1191,South,Beauty,Perfume 50ml,6,86.02,516.12
+O10749,2024-09-08,C1145,West,Sports,Cycling Helmet,3,113.61,340.83
+O10785,2024-09-08,C1170,West,Beauty,Face Mask Pack,3,36.13,108.39
+O10816,2024-09-08,C1031,Central,Sports,Dumbbell Pair,4,173.95,695.8
+O10735,2024-09-09,C1034,North,Beauty,Lipstick Trio,4,20.89,83.56
+O10753,2024-09-09,C1011,West,Sports,Yoga Mat,3,87.76,263.28
+O10814,2024-09-09,C1177,South,Sports,Cycling Helmet,1,88.62,88.62
+O10737,2024-09-10,C1131,Central,Home,LED Lamp,4,73.12,292.48
+O10739,2024-09-10,C1088,West,Apparel,Yoga Pants,2,109.05,218.1
+O10746,2024-09-10,C1017,West,Electronics,4K Webcam,4,47.51,190.04
+O10778,2024-09-10,C1136,West,Beauty,Perfume 50ml,1,76.04,76.04
+O10798,2024-09-10,C1176,North,Apparel,Yoga Pants,3,98.17,294.51
+O10801,2024-09-10,C1049,Central,Home,Cookware Set,6,98.27,589.62
+O10802,2024-09-10,C1041,Central,Beauty,Vitamin C Serum,2,12.44,24.88
+O10818,2024-09-10,C1206,West,Electronics,USB-C Hub,2,146.02,292.04
+O10726,2024-09-11,C1096,South,Electronics,Smart Watch,6,104.48,626.88
+O10738,2024-09-11,C1190,East,Electronics,Bluetooth Speaker,2,67.55,135.1
+O10766,2024-09-11,C1081,North,Beauty,Lipstick Trio,6,85.56,513.36
+O10765,2024-09-12,C1051,South,Electronics,4K Webcam,1,126.48,126.48
+O10744,2024-09-13,C1100,North,Apparel,Denim Jacket,3,114.89,344.67
+O10754,2024-09-13,C1064,North,Electronics,Headphones Pro,6,234.46,1406.76
+O10784,2024-09-13,C1194,East,Electronics,Bluetooth Speaker,1,226.29,226.29
+O10786,2024-09-13,C1035,North,Beauty,Perfume 50ml,1,8.25,8.25
+O10774,2024-09-14,C1031,West,Beauty,Face Mask Pack,4,60.57,242.28
+O10782,2024-09-14,C1159,North,Apparel,Denim Jacket,2,37.84,75.68
+O10736,2024-09-15,C1094,West,Home,Cookware Set,5,113.05,565.25
+O10755,2024-09-15,C1210,East,Apparel,Running Shoes,6,75.59,453.54
+O10761,2024-09-15,C1168,East,Apparel,Denim Jacket,1,36.7,36.7
+O10772,2024-09-15,C1143,Central,Beauty,Vitamin C Serum,3,29.1,87.3
+O10724,2024-09-16,C1119,Central,Beauty,Hair Dryer,2,13.61,27.22
+O10783,2024-09-16,C1025,North,Apparel,Cotton T-Shirt,3,30.59,91.77
+O10733,2024-09-17,C1082,East,Beauty,Perfume 50ml,1,69.59,69.59
+O10764,2024-09-17,C1003,South,Beauty,Vitamin C Serum,3,49.9,149.7
+O10773,2024-09-17,C1095,West,Beauty,Vitamin C Serum,3,23.55,70.65
+O10781,2024-09-17,C1115,Central,Beauty,Hair Dryer,6,19.02,114.12
+O10790,2024-09-17,C1127,North,Beauty,Hair Dryer,5,54.9,274.5
+O10822,2024-09-17,C1208,South,Beauty,Face Mask Pack,2,31.52,63.04
+O10728,2024-09-18,C1050,North,Electronics,Headphones Pro,2,95.39,190.78
+O10812,2024-09-18,C1176,North,Sports,Cycling Helmet,2,71.16,142.32
+O10732,2024-09-19,C1053,North,Sports,Trail Backpack,2,155.05,310.1
+O10743,2024-09-19,C1201,North,Home,Ceramic Mug Set,4,172.57,690.28
+O10748,2024-09-19,C1150,South,Beauty,Lipstick Trio,2,62.51,125.02
+O10795,2024-09-19,C1079,North,Home,Bedding Bundle,2,93.55,187.1
+O10815,2024-09-19,C1210,Central,Sports,Dumbbell Pair,1,132.03,132.03
+O10820,2024-09-19,C1002,Central,Apparel,Running Shoes,6,113.59,681.54
+O10734,2024-09-21,C1056,South,Sports,Cycling Helmet,6,144.82,868.92
+O10803,2024-09-21,C1147,North,Apparel,Wool Sweater,6,127.15,3950.2
+O10756,2024-09-22,C1173,East,Apparel,Denim Jacket,1,37.15,37.15
+O10776,2024-09-22,C1170,South,Electronics,USB-C Hub,4,245.99,983.96
+O10787,2024-09-22,C1131,West,Sports,Yoga Mat,5,115.88,579.4
+O10811,2024-09-22,C1132,East,Home,Air Purifier,1,92.71,361.74
+O10730,2024-09-23,C1036,South,Home,LED Lamp,6,179.8,1078.8
+O10763,2024-09-23,C1044,East,Apparel,Running Shoes,1,137.68,137.68
+O10775,2024-09-23,C1176,East,Sports,Dumbbell Pair,2,70.56,141.12
+O10805,2024-09-23,C1044,West,Sports,Cycling Helmet,2,94.09,188.18
+O10821,2024-09-23,C1173,Central,Apparel,Denim Jacket,2,106.93,213.86
+O10742,2024-09-24,C1213,East,Beauty,Lipstick Trio,4,55.36,1202.69
+O10752,2024-09-24,C1126,West,Electronics,Smart Watch,2,116.66,233.32
+O10769,2024-09-24,C1042,South,Apparel,Cotton T-Shirt,2,118.9,237.8
+O10792,2024-09-24,C1121,North,Electronics,USB-C Hub,6,48.18,289.08
+O10779,2024-09-25,C1208,South,Sports,Trail Backpack,6,118.88,713.28
+O10793,2024-09-25,C1016,East,Apparel,Yoga Pants,6,26.31,157.86
+O10809,2024-09-25,C1168,North,Sports,Smart Jump Rope,4,121.49,485.96
+O10719,2024-09-26,C1158,Central,Electronics,4K Webcam,4,105.27,421.08
+O10725,2024-09-26,C1126,South,Home,Bedding Bundle,5,103.74,518.7
+O10771,2024-09-26,C1195,West,Beauty,Face Mask Pack,2,43.54,87.08
+O10788,2024-09-26,C1173,West,Apparel,Cotton T-Shirt,6,116.58,699.48
+O10796,2024-09-26,C1169,Central,Sports,Smart Jump Rope,2,126.12,252.24
+O10799,2024-09-26,C1211,South,Home,Bedding Bundle,4,78.3,313.2
+O10723,2024-09-27,C1219,North,Home,LED Lamp,3,151.54,454.62
+O10750,2024-09-27,C1076,West,Beauty,Face Mask Pack,5,83.35,416.75
+O10797,2024-09-27,C1174,West,Sports,Dumbbell Pair,1,170.41,170.41
+O10808,2024-09-27,C1100,Central,Home,Bedding Bundle,2,201.78,403.56
+O10770,2024-09-28,C1020,East,Apparel,Wool Sweater,2,52.89,105.78
+O10817,2024-09-28,C1070,North,Electronics,4K Webcam,4,58.47,233.88
+O10759,2024-09-29,C1213,South,Electronics,Headphones Pro,4,47.82,191.28
+O10729,2024-09-30,C1116,South,Apparel,Running Shoes,1,99.68,99.68
+O10758,2024-09-30,C1061,South,Electronics,USB-C Hub,6,126.33,757.98
+O10760,2024-09-30,C1109,North,Apparel,Cotton T-Shirt,4,116.95,467.8
+O10789,2024-09-30,C1168,North,Apparel,Yoga Pants,4,91.57,366.28
+O10840,2024-10-01,C1190,East,Home,LED Lamp,3,69.39,208.17
+O10863,2024-10-01,C1038,South,Electronics,Bluetooth Speaker,4,225.28,901.12
+O10894,2024-10-01,C1117,South,Sports,Dumbbell Pair,3,135.17,405.51
+O10919,2024-10-01,C1002,East,Beauty,Lipstick Trio,3,19.89,59.67
+O10832,2024-10-02,C1107,East,Apparel,Running Shoes,6,59.9,359.4
+O10845,2024-10-03,C1134,Central,Sports,Trail Backpack,5,165.02,825.1
+O10855,2024-10-03,C1116,West,Home,Air Purifier,3,98.84,296.52
+O10883,2024-10-03,C1181,West,Beauty,Vitamin C Serum,4,30.97,123.88
+O10907,2024-10-03,C1006,South,Electronics,Headphones Pro,4,43.23,172.92
+O10829,2024-10-04,C1047,West,Electronics,USB-C Hub,5,277.54,7869.08
+O10857,2024-10-04,C1209,East,Apparel,Cotton T-Shirt,3,93.42,280.26
+O10901,2024-10-04,C1120,North,Sports,Smart Jump Rope,1,104.67,104.67
+O10844,2024-10-05,C1049,West,Electronics,Headphones Pro,5,213.32,1066.6
+O10858,2024-10-05,C1139,East,Electronics,Smart Watch,2,174.52,349.04
+O10859,2024-10-05,C1058,West,Sports,Yoga Mat,1,152.53,560.23
+O10889,2024-10-05,C1081,Central,Beauty,Lipstick Trio,6,52.7,316.2
+O10826,2024-10-06,C1214,South,Sports,Yoga Mat,5,163.84,819.2
+O10879,2024-10-06,C1118,North,Electronics,4K Webcam,2,46.63,93.26
+O10905,2024-10-06,C1025,South,Sports,Cycling Helmet,2,65.44,130.88
+O10906,2024-10-06,C1052,North,Sports,Yoga Mat,6,152.67,916.02
+O10915,2024-10-06,C1216,East,Sports,Trail Backpack,4,44.43,177.72
+O10838,2024-10-07,C1013,West,Apparel,Cotton T-Shirt,2,49.23,98.46
+O10854,2024-10-07,C1186,South,Beauty,Hair Dryer,2,23.17,46.34
+O10876,2024-10-07,C1163,North,Electronics,Smart Watch,3,85.57,256.71
+O10890,2024-10-07,C1194,West,Electronics,4K Webcam,4,57.47,229.88
+O10921,2024-10-07,C1126,West,Sports,Yoga Mat,5,65.78,328.9
+O10827,2024-10-08,C1217,North,Sports,Trail Backpack,1,165.56,165.56
+O10842,2024-10-08,C1053,Central,Sports,Dumbbell Pair,3,113.59,340.77
+O10870,2024-10-08,C1145,West,Electronics,4K Webcam,1,173.51,173.51
+O10836,2024-10-09,C1063,West,Electronics,USB-C Hub,2,212.93,425.86
+O10914,2024-10-09,C1023,East,Home,Air Purifier,2,36.69,73.38
+O10828,2024-10-10,C1164,Central,Home,LED Lamp,4,167.61,670.44
+O10862,2024-10-10,C1073,East,Apparel,Denim Jacket,4,89.95,359.8
+O10841,2024-10-11,C1024,North,Apparel,Running Shoes,4,90.82,363.28
+O10871,2024-10-11,C1165,North,Apparel,Denim Jacket,4,108.51,434.04
+O10877,2024-10-11,C1079,North,Apparel,Running Shoes,1,85.6,85.6
+O10888,2024-10-11,C1087,Central,Electronics,Headphones Pro,2,244.9,489.8
+O10875,2024-10-12,C1216,East,Beauty,Face Mask Pack,2,30.13,60.26
+O10885,2024-10-12,C1105,Central,Beauty,Face Mask Pack,5,77.28,386.4
+O10892,2024-10-12,C1123,West,Home,Ceramic Mug Set,1,88.4,88.4
+O10912,2024-10-12,C1157,Central,Home,Air Purifier,2,190.96,381.92
+O10847,2024-10-13,C1052,South,Beauty,Perfume 50ml,5,39.5,197.5
+O10866,2024-10-13,C1183,West,Apparel,Denim Jacket,4,77.14,308.56
+O10872,2024-10-13,C1174,West,Home,Air Purifier,2,140.83,281.66
+O10896,2024-10-13,C1053,South,Sports,Yoga Mat,1,39.9,39.9
+O10910,2024-10-13,C1203,North,Apparel,Running Shoes,3,26.6,79.8
+O10918,2024-10-13,C1046,East,Sports,Trail Backpack,5,101.12,505.6
+O10835,2024-10-14,C1072,West,Sports,Yoga Mat,6,135.89,815.34
+O10839,2024-10-14,C1077,North,Beauty,Perfume 50ml,3,42.94,128.82
+O10864,2024-10-14,C1071,South,Home,Ceramic Mug Set,4,215.27,861.08
+O10865,2024-10-14,C1162,East,Electronics,Bluetooth Speaker,2,90.92,181.84
+O10916,2024-10-14,C1108,Central,Beauty,Vitamin C Serum,5,24.88,124.4
+O10831,2024-10-15,C1112,South,Apparel,Wool Sweater,4,60.56,242.24
+O10887,2024-10-15,C1209,West,Apparel,Yoga Pants,4,42.88,171.52
+O10891,2024-10-15,C1134,South,Home,LED Lamp,6,74.78,448.68
+O10898,2024-10-15,C1045,Central,Beauty,Hair Dryer,3,35.54,106.62
+O10909,2024-10-15,C1031,North,Electronics,Bluetooth Speaker,1,301.79,301.79
+O10884,2024-10-16,C1219,East,Home,Cookware Set,3,204.83,614.49
+O10873,2024-10-17,C1032,South,Sports,Trail Backpack,5,175.48,877.4
+O10880,2024-10-17,C1155,Central,Electronics,Smart Watch,2,266.09,532.18
+O10913,2024-10-17,C1039,South,Sports,Yoga Mat,2,102.04,204.08
+O10920,2024-10-17,C1143,East,Apparel,Wool Sweater,5,127.34,636.7
+O10833,2024-10-18,C1174,South,Electronics,Smart Watch,6,95.72,574.32
+O10886,2024-10-18,C1074,West,Beauty,Hair Dryer,6,72.83,2429.25
+O10904,2024-10-20,C1212,North,Sports,Trail Backpack,3,77.75,233.25
+O10843,2024-10-21,C1049,West,Beauty,Vitamin C Serum,1,56.1,56.1
+O10849,2024-10-21,C1071,South,Apparel,Running Shoes,6,29.89,179.34
+O10850,2024-10-21,C1094,East,Home,Air Purifier,6,61.99,371.94
+O10878,2024-10-22,C1104,Central,Home,LED Lamp,4,98.13,392.52
+O10846,2024-10-23,C1208,West,Electronics,Smart Watch,5,116.76,583.8
+O10848,2024-10-23,C1066,East,Electronics,Smart Watch,5,100.99,504.95
+O10869,2024-10-23,C1095,North,Apparel,Denim Jacket,1,29.65,29.65
+O10897,2024-10-23,C1116,West,Sports,Yoga Mat,3,157.78,473.34
+O10899,2024-10-23,C1219,North,Sports,Dumbbell Pair,5,118.53,592.65
+O10825,2024-10-24,C1189,Central,Electronics,USB-C Hub,1,212.56,212.56
+O10852,2024-10-24,C1167,East,Apparel,Running Shoes,1,137.35,137.35
+O10853,2024-10-25,C1114,South,Sports,Smart Jump Rope,2,147.7,295.4
+O10881,2024-10-25,C1061,South,Home,Cookware Set,2,191.19,382.38
+O10882,2024-10-25,C1140,North,Sports,Smart Jump Rope,1,14.51,14.51
+O10908,2024-10-25,C1096,East,Beauty,Hair Dryer,2,51.9,103.8
+O10834,2024-10-26,C1039,East,Home,Cookware Set,5,185.13,925.65
+O10902,2024-10-26,C1072,East,Home,Cookware Set,4,176.93,707.72
+O10903,2024-10-26,C1209,Central,Home,LED Lamp,4,201.81,807.24
+O10851,2024-10-27,C1187,East,Electronics,4K Webcam,3,242.18,2954.44
+O10856,2024-10-27,C1011,South,Electronics,4K Webcam,2,243.49,2674.28
+O10860,2024-10-27,C1125,South,Beauty,Lipstick Trio,3,39.55,118.65
+O10874,2024-10-27,C1122,East,Beauty,Perfume 50ml,1,53.86,53.86
+O10917,2024-10-27,C1042,North,Home,LED Lamp,5,59.94,299.7
+O10837,2024-10-28,C1162,South,Apparel,Wool Sweater,6,27.88,167.28
+O10867,2024-10-28,C1034,North,Sports,Smart Jump Rope,6,46.15,1294.54
+O10868,2024-10-28,C1107,South,Electronics,Bluetooth Speaker,3,277.65,832.95
+O10893,2024-10-29,C1019,Central,Sports,Dumbbell Pair,6,106.23,637.38
+O10830,2024-10-30,C1039,East,Home,Air Purifier,1,125.82,125.82
+O10861,2024-10-30,C1011,Central,Electronics,Smart Watch,1,307.81,307.81
+O10900,2024-10-30,C1162,West,Electronics,Headphones Pro,1,221.89,221.89
+O10911,2024-10-30,C1041,South,Beauty,Vitamin C Serum,4,38.77,155.08
+O10895,2024-10-31,C1032,West,Beauty,Hair Dryer,1,67.23,67.23
+O10922,2024-11-01,C1164,Central,Electronics,Bluetooth Speaker,4,73.39,293.56
+O10926,2024-11-01,C1013,East,Home,Cookware Set,2,200.46,400.92
+O10954,2024-11-01,C1006,West,Home,Bedding Bundle,6,105.53,633.18
+O10995,2024-11-01,C1091,West,Electronics,Bluetooth Speaker,5,225.02,1125.1
+O10925,2024-11-02,C1035,North,Beauty,Face Mask Pack,6,58.67,352.02
+O10930,2024-11-02,C1171,South,Home,Bedding Bundle,2,61.18,122.36
+O10936,2024-11-02,C1028,South,Home,Ceramic Mug Set,4,141.49,565.96
+O10949,2024-11-02,C1089,East,Apparel,Running Shoes,5,76.05,380.25
+O10963,2024-11-02,C1168,Central,Beauty,Face Mask Pack,4,39.93,159.72
+O10967,2024-11-02,C1187,South,Home,Ceramic Mug Set,6,89.62,537.72
+O10983,2024-11-02,C1003,South,Apparel,Cotton T-Shirt,5,66.63,333.15
+O10990,2024-11-02,C1089,North,Beauty,Face Mask Pack,1,51.66,51.66
+O11026,2024-11-02,C1082,East,Sports,Cycling Helmet,6,143.52,861.12
+O10929,2024-11-03,C1075,North,Sports,Dumbbell Pair,5,93.09,465.45
+O10956,2024-11-03,C1212,North,Beauty,Lipstick Trio,4,50.48,201.92
+O10996,2024-11-03,C1066,East,Sports,Dumbbell Pair,4,64.76,259.04
+O10947,2024-11-04,C1127,South,Sports,Trail Backpack,5,70.3,351.5
+O10969,2024-11-04,C1191,North,Electronics,Smart Watch,6,289.89,1739.34
+O11008,2024-11-04,C1008,West,Apparel,Wool Sweater,1,67.33,67.33
+O11014,2024-11-04,C1124,West,Electronics,Smart Watch,4,185.36,741.44
+O10952,2024-11-05,C1051,East,Apparel,Yoga Pants,4,55.31,221.24
+O10958,2024-11-05,C1079,North,Apparel,Yoga Pants,2,135.91,271.82
+O10970,2024-11-05,C1146,Central,Beauty,Hair Dryer,5,16.83,84.15
+O10979,2024-11-05,C1010,North,Electronics,Bluetooth Speaker,1,305.97,305.97
+O11007,2024-11-05,C1161,South,Apparel,Yoga Pants,3,57.7,173.1
+O11025,2024-11-05,C1123,West,Apparel,Wool Sweater,1,134.54,134.54
+O10940,2024-11-06,C1019,South,Apparel,Denim Jacket,3,32.73,98.19
+O10961,2024-11-06,C1179,Central,Beauty,Perfume 50ml,1,75.12,75.12
+O10966,2024-11-06,C1129,Central,Home,LED Lamp,4,116.75,467.0
+O10999,2024-11-07,C1095,West,Sports,Yoga Mat,5,25.01,125.05
+O10939,2024-11-08,C1174,North,Electronics,Headphones Pro,2,180.91,361.82
+O10959,2024-11-08,C1121,North,Beauty,Perfume 50ml,6,80.15,480.9
+O10980,2024-11-08,C1014,North,Electronics,USB-C Hub,5,103.07,515.35
+O10984,2024-11-08,C1033,Central,Electronics,Headphones Pro,1,75.48,75.48
+O11006,2024-11-08,C1104,Central,Sports,Dumbbell Pair,4,167.52,670.08
+O11027,2024-11-08,C1209,North,Home,Cookware Set,4,72.14,288.56
+O10927,2024-11-09,C1035,Central,Electronics,Headphones Pro,1,305.2,305.2
+O10946,2024-11-09,C1010,Central,Beauty,Perfume 50ml,2,40.06,80.12
+O10951,2024-11-09,C1152,East,Beauty,Hair Dryer,2,87.29,174.58
+O10977,2024-11-09,C1195,North,Sports,Yoga Mat,5,68.79,343.95
+O10998,2024-11-09,C1217,East,Beauty,Perfume 50ml,3,66.59,1105.69
+O11015,2024-11-09,C1052,Central,Apparel,Denim Jacket,3,47.43,142.29
+O10975,2024-11-10,C1064,West,Home,Air Purifier,1,128.11,128.11
+O11024,2024-11-10,C1114,East,Sports,Trail Backpack,5,138.83,694.15
+O10923,2024-11-11,C1017,West,Electronics,USB-C Hub,3,76.7,230.1
+O10931,2024-11-11,C1079,West,Beauty,Face Mask Pack,2,70.45,140.9
+O10982,2024-11-11,C1014,South,Beauty,Perfume 50ml,2,82.09,164.18
+O10964,2024-11-12,C1128,South,Beauty,Vitamin C Serum,3,30.71,92.13
+O11010,2024-11-12,C1104,West,Electronics,Bluetooth Speaker,3,205.61,616.83
+O11018,2024-11-12,C1190,South,Beauty,Face Mask Pack,4,67.99,271.96
+O10935,2024-11-13,C1108,South,Apparel,Wool Sweater,5,56.72,283.6
+O10945,2024-11-13,C1070,Central,Electronics,Smart Watch,5,247.48,1237.4
+O10962,2024-11-13,C1204,North,Apparel,Wool Sweater,4,98.44,393.76
+O11009,2024-11-13,C1061,East,Electronics,Smart Watch,1,77.07,77.07
+O11013,2024-11-13,C1045,South,Home,Air Purifier,5,121.65,608.25
+O10953,2024-11-14,C1134,West,Home,Air Purifier,3,129.17,387.51
+O10991,2024-11-14,C1200,North,Sports,Trail Backpack,3,151.31,453.93
+O10992,2024-11-14,C1145,Central,Electronics,4K Webcam,4,306.69,1226.76
+O10965,2024-11-15,C1201,South,Home,Bedding Bundle,4,50.28,201.12
+O10924,2024-11-16,C1100,East,Electronics,USB-C Hub,6,124.28,745.68
+O10942,2024-11-16,C1139,East,Sports,Smart Jump Rope,2,68.39,136.78
+O10978,2024-11-16,C1144,Central,Apparel,Denim Jacket,5,56.2,281.0
+O11016,2024-11-16,C1006,East,Sports,Dumbbell Pair,1,44.78,44.78
+O11023,2024-11-16,C1161,West,Home,Cookware Set,5,80.02,400.1
+O10932,2024-11-17,C1102,South,Apparel,Yoga Pants,1,42.35,42.35
+O10971,2024-11-17,C1049,North,Apparel,Denim Jacket,3,99.86,299.58
+O10976,2024-11-17,C1158,North,Home,Air Purifier,2,135.07,270.14
+O10987,2024-11-17,C1189,Central,Home,Cookware Set,6,35.69,214.14
+O11005,2024-11-17,C1092,West,Home,Air Purifier,6,196.05,1176.3
+O11011,2024-11-17,C1001,Central,Beauty,Hair Dryer,4,56.34,225.36
+O10934,2024-11-18,C1110,South,Electronics,USB-C Hub,2,114.69,229.38
+O10957,2024-11-19,C1189,North,Home,Bedding Bundle,1,158.12,158.12
+O10973,2024-11-19,C1128,East,Home,Ceramic Mug Set,6,148.45,890.7
+O10974,2024-11-19,C1200,Central,Home,Bedding Bundle,5,107.78,538.9
+O10989,2024-11-20,C1004,West,Beauty,Vitamin C Serum,3,14.93,44.79
+O11022,2024-11-20,C1149,South,Electronics,USB-C Hub,1,177.39,177.39
+O11028,2024-11-20,C1033,Central,Home,Cookware Set,4,127.2,508.8
+O10928,2024-11-21,C1031,Central,Beauty,Vitamin C Serum,2,77.71,155.42
+O10938,2024-11-21,C1152,East,Electronics,Smart Watch,6,270.74,1624.44
+O10994,2024-11-21,C1155,North,Sports,Trail Backpack,3,54.09,162.27
+O10997,2024-11-21,C1175,Central,Home,Cookware Set,2,194.25,388.5
+O11000,2024-11-21,C1075,Central,Electronics,USB-C Hub,3,80.06,240.18
+O11002,2024-11-21,C1019,South,Sports,Trail Backpack,2,140.12,280.24
+O11020,2024-11-21,C1096,South,Electronics,4K Webcam,3,93.31,954.74
+O10943,2024-11-22,C1215,Central,Beauty,Hair Dryer,3,35.37,106.11
+O10944,2024-11-22,C1091,West,Beauty,Vitamin C Serum,3,88.25,264.75
+O10993,2024-11-22,C1021,South,Home,Ceramic Mug Set,4,67.65,270.6
+O10937,2024-11-23,C1100,West,Electronics,Headphones Pro,1,201.06,201.06
+O10986,2024-11-23,C1026,North,Beauty,Hair Dryer,3,51.2,153.6
+O11017,2024-11-23,C1216,North,Apparel,Running Shoes,5,70.6,353.0
+O11019,2024-11-23,C1009,West,Electronics,Bluetooth Speaker,2,181.98,363.96
+O10985,2024-11-24,C1219,South,Beauty,Face Mask Pack,6,52.58,315.48
+O10972,2024-11-25,C1139,North,Sports,Yoga Mat,6,12.88,77.28
+O10981,2024-11-25,C1032,West,Apparel,Yoga Pants,5,100.24,501.2
+O10988,2024-11-25,C1029,North,Apparel,Cotton T-Shirt,3,113.49,340.47
+O11004,2024-11-25,C1059,West,Sports,Cycling Helmet,3,52.84,158.52
+O11012,2024-11-25,C1076,West,Sports,Trail Backpack,6,110.8,664.8
+O11029,2024-11-25,C1167,North,Sports,Yoga Mat,6,71.25,427.5
+O10948,2024-11-26,C1116,North,Beauty,Lipstick Trio,5,32.9,164.5
+O10968,2024-11-26,C1203,South,Apparel,Cotton T-Shirt,6,131.78,790.68
+O11001,2024-11-26,C1183,Central,Electronics,Smart Watch,3,52.49,157.47
+O11003,2024-11-26,C1120,Central,Sports,Smart Jump Rope,5,159.58,797.9
+O10941,2024-11-27,C1074,South,Electronics,4K Webcam,3,311.47,4709.56
+O10960,2024-11-27,C1066,Central,Sports,Cycling Helmet,4,149.81,599.24
+O10933,2024-11-29,C1028,South,Electronics,Bluetooth Speaker,4,85.97,343.88
+O10955,2024-11-29,C1075,North,Electronics,Smart Watch,5,293.92,1469.6
+O11021,2024-11-29,C1132,South,Apparel,Running Shoes,4,116.73,466.92
+O10950,2024-11-30,C1056,North,Sports,Smart Jump Rope,2,84.58,169.16
+O11034,2024-12-01,C1117,South,Electronics,4K Webcam,4,94.4,377.6
+O11042,2024-12-01,C1111,East,Beauty,Face Mask Pack,2,79.69,159.38
+O11049,2024-12-01,C1055,North,Sports,Smart Jump Rope,3,47.16,141.48
+O11054,2024-12-01,C1092,Central,Apparel,Yoga Pants,5,130.08,650.4
+O11056,2024-12-01,C1120,Central,Beauty,Face Mask Pack,1,12.69,12.69
+O11057,2024-12-01,C1182,South,Beauty,Face Mask Pack,2,74.21,148.42
+O11061,2024-12-01,C1143,East,Electronics,Bluetooth Speaker,5,95.63,478.15
+O11067,2024-12-02,C1132,South,Sports,Smart Jump Rope,6,90.57,543.42
+O11079,2024-12-02,C1107,South,Electronics,Bluetooth Speaker,4,223.13,892.52
+O11090,2024-12-02,C1121,South,Apparel,Yoga Pants,3,91.95,275.85
+O11120,2024-12-02,C1162,North,Electronics,Smart Watch,2,108.3,216.6
+O11037,2024-12-03,C1043,South,Beauty,Lipstick Trio,4,35.26,141.04
+O11062,2024-12-03,C1022,South,Electronics,Bluetooth Speaker,4,199.09,796.36
+O11063,2024-12-03,C1063,East,Home,Bedding Bundle,6,177.75,1066.5
+O11089,2024-12-03,C1110,North,Home,LED Lamp,4,169.35,677.4
+O11031,2024-12-04,C1202,West,Beauty,Lipstick Trio,5,9.64,48.2
+O11032,2024-12-04,C1096,West,Electronics,Smart Watch,3,124.41,373.23
+O11036,2024-12-04,C1147,North,Sports,Dumbbell Pair,4,103.83,415.32
+O11058,2024-12-04,C1071,South,Apparel,Denim Jacket,1,120.73,120.73
+O11084,2024-12-04,C1117,East,Home,Ceramic Mug Set,5,111.0,555.0
+O11074,2024-12-05,C1216,East,Apparel,Denim Jacket,3,38.07,114.21
+O11104,2024-12-05,C1007,South,Apparel,Wool Sweater,3,44.91,134.73
+O11073,2024-12-06,C1168,South,Apparel,Running Shoes,1,53.66,53.66
+O11077,2024-12-06,C1094,East,Beauty,Perfume 50ml,1,10.21,10.21
+O11091,2024-12-06,C1069,North,Beauty,Hair Dryer,6,11.75,70.5
+O11145,2024-12-06,C1148,Central,Beauty,Vitamin C Serum,4,56.4,225.6
+O11041,2024-12-07,C1029,North,Electronics,USB-C Hub,6,61.7,370.2
+O11043,2024-12-07,C1182,East,Home,Bedding Bundle,3,150.04,450.12
+O11045,2024-12-07,C1137,West,Electronics,Bluetooth Speaker,4,90.18,360.72
+O11078,2024-12-07,C1077,West,Home,Bedding Bundle,1,202.92,202.92
+O11146,2024-12-07,C1023,Central,Electronics,Smart Watch,2,73.7,147.4
+O11064,2024-12-08,C1069,South,Apparel,Denim Jacket,3,103.24,309.72
+O11115,2024-12-08,C1155,North,Beauty,Lipstick Trio,4,36.07,144.28
+O11118,2024-12-08,C1183,West,Beauty,Perfume 50ml,5,64.56,322.8
+O11035,2024-12-09,C1179,Central,Electronics,Bluetooth Speaker,6,201.34,1208.04
+O11085,2024-12-09,C1091,West,Electronics,4K Webcam,6,143.4,860.4
+O11132,2024-12-09,C1112,East,Beauty,Face Mask Pack,2,16.32,32.64
+O11030,2024-12-10,C1095,East,Sports,Dumbbell Pair,3,132.59,397.77
+O11121,2024-12-10,C1148,West,Apparel,Wool Sweater,1,74.5,74.5
+O11140,2024-12-10,C1004,North,Home,Cookware Set,5,209.7,5750.67
+O11083,2024-12-11,C1181,Central,Home,Air Purifier,2,96.69,193.38
+O11123,2024-12-11,C1143,Central,Apparel,Running Shoes,5,50.47,252.35
+O11046,2024-12-12,C1049,East,Home,Air Purifier,1,33.35,33.35
+O11051,2024-12-12,C1133,East,Home,LED Lamp,5,98.65,493.25
+O11095,2024-12-12,C1191,Central,Beauty,Hair Dryer,4,59.77,239.08
+O11111,2024-12-12,C1078,South,Home,Bedding Bundle,1,77.69,77.69
+O11081,2024-12-13,C1013,East,Apparel,Running Shoes,2,63.0,126.0
+O11086,2024-12-13,C1021,Central,Electronics,USB-C Hub,3,123.35,370.05
+O11098,2024-12-13,C1090,South,Apparel,Denim Jacket,1,37.33,37.33
+O11130,2024-12-13,C1143,South,Electronics,Smart Watch,2,225.38,450.76
+O11071,2024-12-14,C1068,Central,Beauty,Hair Dryer,1,81.87,81.87
+O11101,2024-12-14,C1105,South,Electronics,4K Webcam,3,253.62,760.86
+O11108,2024-12-14,C1026,South,Home,Cookware Set,6,163.32,979.92
+O11143,2024-12-14,C1059,South,Sports,Trail Backpack,1,62.89,62.89
+O11069,2024-12-15,C1192,North,Apparel,Wool Sweater,4,95.99,383.96
+O11135,2024-12-15,C1050,East,Electronics,Bluetooth Speaker,3,293.43,880.29
+O11082,2024-12-16,C1216,Central,Beauty,Hair Dryer,6,44.92,269.52
+O11094,2024-12-16,C1178,South,Beauty,Perfume 50ml,1,20.45,20.45
+O11109,2024-12-16,C1024,East,Home,Bedding Bundle,1,151.31,151.31
+O11124,2024-12-16,C1045,North,Home,Cookware Set,1,117.52,117.52
+O11050,2024-12-17,C1108,West,Sports,Dumbbell Pair,2,20.77,41.54
+O11072,2024-12-17,C1145,South,Beauty,Perfume 50ml,1,56.94,56.94
+O11105,2024-12-17,C1205,Central,Sports,Cycling Helmet,4,175.43,701.72
+O11137,2024-12-18,C1147,East,Sports,Trail Backpack,1,66.95,66.95
+O11059,2024-12-19,C1093,Central,Sports,Yoga Mat,3,164.16,492.48
+O11126,2024-12-19,C1082,South,Home,Bedding Bundle,3,40.58,121.74
+O11055,2024-12-20,C1165,East,Apparel,Cotton T-Shirt,5,26.76,133.8
+O11087,2024-12-20,C1211,Central,Electronics,Smart Watch,6,80.5,483.0
+O11096,2024-12-20,C1110,West,Home,LED Lamp,3,113.48,340.44
+O11112,2024-12-20,C1098,East,Sports,Trail Backpack,4,33.6,134.4
+O11151,2024-12-20,C1200,North,Home,Air Purifier,2,100.73,201.46
+O11152,2024-12-20,C1043,South,Home,Air Purifier,4,202.72,810.88
+O11047,2024-12-21,C1019,Central,Home,Cookware Set,5,173.4,867.0
+O11048,2024-12-21,C1084,Central,Apparel,Cotton T-Shirt,6,37.29,223.74
+O11065,2024-12-21,C1212,South,Apparel,Running Shoes,3,48.07,144.21
+O11080,2024-12-21,C1205,North,Apparel,Wool Sweater,6,28.3,169.8
+O11092,2024-12-21,C1056,South,Beauty,Lipstick Trio,1,45.92,45.92
+O11093,2024-12-21,C1138,West,Electronics,Bluetooth Speaker,2,57.84,115.68
+O11103,2024-12-21,C1130,South,Apparel,Yoga Pants,6,26.37,158.22
+O11127,2024-12-21,C1106,East,Apparel,Wool Sweater,2,91.27,182.54
+O11129,2024-12-21,C1116,East,Beauty,Perfume 50ml,4,12.54,50.16
+O11139,2024-12-21,C1046,Central,Apparel,Cotton T-Shirt,6,49.61,297.66
+O11141,2024-12-21,C1197,Central,Apparel,Running Shoes,4,121.95,487.8
+O11066,2024-12-22,C1053,East,Electronics,4K Webcam,4,83.6,334.4
+O11075,2024-12-22,C1118,South,Electronics,USB-C Hub,2,136.52,273.04
+O11076,2024-12-22,C1108,Central,Electronics,USB-C Hub,2,129.14,258.28
+O11068,2024-12-23,C1091,North,Beauty,Lipstick Trio,4,56.25,225.0
+O11107,2024-12-23,C1123,North,Electronics,USB-C Hub,3,287.34,862.02
+O11149,2024-12-23,C1009,North,Home,LED Lamp,1,132.92,132.92
+O11033,2024-12-24,C1154,South,Apparel,Running Shoes,1,78.06,78.06
+O11060,2024-12-24,C1044,West,Electronics,USB-C Hub,4,274.56,1098.24
+O11070,2024-12-24,C1086,West,Beauty,Perfume 50ml,4,46.83,187.32
+O11038,2024-12-25,C1196,West,Beauty,Perfume 50ml,2,50.92,101.84
+O11053,2024-12-25,C1186,West,Home,Air Purifier,5,55.6,278.0
+O11099,2024-12-25,C1128,Central,Beauty,Perfume 50ml,3,80.55,241.65
+O11122,2024-12-25,C1069,West,Electronics,USB-C Hub,6,94.54,567.24
+O11125,2024-12-25,C1059,South,Beauty,Hair Dryer,1,52.16,52.16
+O11110,2024-12-26,C1066,Central,Electronics,USB-C Hub,6,177.64,1065.84
+O11116,2024-12-26,C1058,South,Apparel,Running Shoes,4,129.09,516.36
+O11136,2024-12-26,C1135,North,Home,Bedding Bundle,6,148.45,890.7
+O11148,2024-12-26,C1120,North,Home,Air Purifier,4,65.87,263.48
+O11052,2024-12-27,C1113,West,Sports,Yoga Mat,5,131.51,657.55
+O11128,2024-12-27,C1115,East,Apparel,Running Shoes,4,119.3,477.2
+O11134,2024-12-27,C1005,South,Apparel,Yoga Pants,1,55.98,55.98
+O11039,2024-12-28,C1193,Central,Home,Cookware Set,3,27.3,415.33
+O11040,2024-12-28,C1187,North,Beauty,Perfume 50ml,4,66.13,264.52
+O11106,2024-12-28,C1120,West,Home,Ceramic Mug Set,2,21.38,42.76
+O11113,2024-12-28,C1103,West,Apparel,Cotton T-Shirt,2,33.55,67.1
+O11117,2024-12-28,C1020,North,Home,Air Purifier,4,121.48,485.92
+O11133,2024-12-28,C1076,Central,Electronics,USB-C Hub,2,286.64,573.28
+O11138,2024-12-28,C1119,Central,Electronics,Headphones Pro,5,65.8,329.0
+O11144,2024-12-28,C1189,South,Home,Air Purifier,2,44.62,89.24
+O11088,2024-12-29,C1131,North,Sports,Cycling Helmet,1,119.15,119.15
+O11119,2024-12-29,C1133,East,Apparel,Cotton T-Shirt,5,49.68,248.4
+O11044,2024-12-30,C1134,West,Sports,Smart Jump Rope,3,179.36,538.08
+O11100,2024-12-30,C1102,East,Sports,Cycling Helmet,2,87.51,175.02
+O11114,2024-12-30,C1043,Central,Sports,Dumbbell Pair,3,75.5,226.5
+O11150,2024-12-30,C1038,South,Sports,Dumbbell Pair,6,40.97,245.82
+O11097,2024-12-31,C1024,West,Electronics,Bluetooth Speaker,5,248.33,1241.65
+O11102,2024-12-31,C1156,South,Electronics,4K Webcam,2,78.8,157.6
+O11131,2024-12-31,C1120,North,Apparel,Yoga Pants,5,49.25,246.25
+O11142,2024-12-31,C1199,South,Home,Bedding Bundle,2,81.7,163.4
+O11147,2024-12-31,C1090,East,Home,Cookware Set,3,23.23,69.69
+O11207,2025-01-02,C1012,East,Apparel,Cotton T-Shirt,3,108.48,325.44
+O11205,2025-01-03,C1125,North,Home,LED Lamp,2,208.85,417.7
+O11215,2025-01-03,C1127,South,Home,LED Lamp,5,98.98,494.9
+O11220,2025-01-03,C1136,North,Apparel,Yoga Pants,5,35.14,175.7
+O11243,2025-01-03,C1205,South,Home,Bedding Bundle,1,172.41,172.41
+O11251,2025-01-03,C1186,East,Electronics,Headphones Pro,3,204.68,614.04
+O11259,2025-01-03,C1063,South,Sports,Trail Backpack,3,175.03,2158.13
+O11161,2025-01-04,C1182,East,Electronics,Bluetooth Speaker,4,219.84,879.36
+O11189,2025-01-04,C1154,South,Sports,Smart Jump Rope,2,101.94,203.88
+O11155,2025-01-05,C1021,North,Beauty,Face Mask Pack,6,50.21,301.26
+O11225,2025-01-05,C1090,South,Beauty,Hair Dryer,2,77.84,155.68
+O11240,2025-01-05,C1159,North,Home,Air Purifier,3,111.62,334.86
+O11162,2025-01-06,C1130,South,Apparel,Running Shoes,3,84.16,252.48
+O11238,2025-01-06,C1064,South,Home,Air Purifier,3,23.19,69.57
+O11247,2025-01-06,C1067,South,Beauty,Hair Dryer,6,23.16,138.96
+O11166,2025-01-07,C1156,Central,Beauty,Hair Dryer,2,66.08,132.16
+O11167,2025-01-08,C1040,West,Electronics,Headphones Pro,4,79.28,317.12
+O11213,2025-01-08,C1029,North,Home,Bedding Bundle,1,159.2,159.2
+O11248,2025-01-08,C1162,Central,Sports,Smart Jump Rope,2,66.0,132.0
+O11159,2025-01-09,C1131,East,Apparel,Yoga Pants,4,41.85,167.4
+O11185,2025-01-09,C1057,South,Sports,Yoga Mat,3,124.14,372.42
+O11196,2025-01-09,C1047,East,Beauty,Face Mask Pack,2,22.55,45.1
+O11197,2025-01-09,C1155,North,Beauty,Lipstick Trio,2,45.04,90.08
+O11211,2025-01-09,C1108,Central,Beauty,Lipstick Trio,3,57.1,171.3
+O11212,2025-01-09,C1048,West,Home,Ceramic Mug Set,6,158.06,948.36
+O11242,2025-01-09,C1115,North,Beauty,Face Mask Pack,6,53.3,319.8
+O11257,2025-01-10,C1132,West,Apparel,Wool Sweater,6,135.18,811.08
+O11180,2025-01-11,C1137,South,Sports,Trail Backpack,6,155.92,935.52
+O11191,2025-01-12,C1184,East,Sports,Cycling Helmet,5,22.71,113.55
+O11199,2025-01-12,C1174,South,Sports,Trail Backpack,1,48.69,48.69
+O11203,2025-01-12,C1122,Central,Electronics,Bluetooth Speaker,2,142.39,284.78
+O11227,2025-01-12,C1140,West,Apparel,Denim Jacket,2,86.05,172.1
+O11165,2025-01-13,C1107,West,Apparel,Yoga Pants,5,40.27,201.35
+O11168,2025-01-13,C1189,Central,Beauty,Perfume 50ml,2,85.82,171.64
+O11192,2025-01-13,C1115,East,Sports,Trail Backpack,6,34.4,206.4
+O11198,2025-01-13,C1204,Central,Sports,Yoga Mat,6,12.78,76.68
+O11202,2025-01-13,C1029,Central,Apparel,Yoga Pants,2,130.0,260.0
+O11204,2025-01-13,C1164,South,Electronics,4K Webcam,1,225.78,225.78
+O11221,2025-01-13,C1099,Central,Sports,Dumbbell Pair,6,51.26,976.58
+O11153,2025-01-14,C1137,West,Electronics,Headphones Pro,3,291.21,873.63
+O11190,2025-01-14,C1043,North,Home,Bedding Bundle,2,30.64,61.28
+O11250,2025-01-14,C1195,West,Home,Ceramic Mug Set,1,200.54,200.54
+O11258,2025-01-14,C1153,South,Apparel,Wool Sweater,4,53.5,214.0
+O11156,2025-01-15,C1133,Central,Beauty,Hair Dryer,5,62.07,310.35
+O11178,2025-01-15,C1064,East,Sports,Dumbbell Pair,1,16.77,16.77
+O11218,2025-01-15,C1164,North,Home,Air Purifier,5,191.9,959.5
+O11253,2025-01-15,C1118,West,Electronics,Bluetooth Speaker,4,170.18,680.72
+O11209,2025-01-16,C1163,Central,Electronics,Smart Watch,1,168.03,168.03
+O11223,2025-01-16,C1039,West,Beauty,Face Mask Pack,6,88.37,530.22
+O11255,2025-01-16,C1086,South,Electronics,USB-C Hub,6,293.5,1761.0
+O11163,2025-01-17,C1204,Central,Apparel,Denim Jacket,1,108.07,108.07
+O11169,2025-01-17,C1160,Central,Apparel,Denim Jacket,4,49.43,197.72
+O11201,2025-01-17,C1025,West,Electronics,4K Webcam,1,266.02,266.02
+O11208,2025-01-17,C1130,East,Beauty,Lipstick Trio,3,79.64,238.92
+O11249,2025-01-17,C1174,East,Home,Bedding Bundle,4,105.3,2388.91
+O11154,2025-01-18,C1157,North,Apparel,Yoga Pants,6,74.53,447.18
+O11158,2025-01-19,C1219,East,Apparel,Denim Jacket,1,19.26,19.26
+O11175,2025-01-19,C1164,North,Sports,Smart Jump Rope,5,113.08,565.4
+O11182,2025-01-19,C1129,Central,Home,LED Lamp,4,211.86,847.44
+O11222,2025-01-19,C1072,Central,Electronics,Smart Watch,6,49.85,299.1
+O11230,2025-01-19,C1050,South,Beauty,Perfume 50ml,6,71.08,426.48
+O11244,2025-01-19,C1117,East,Electronics,Headphones Pro,1,242.47,242.47
+O11186,2025-01-20,C1112,West,Apparel,Denim Jacket,4,42.0,168.0
+O11256,2025-01-20,C1110,West,Electronics,USB-C Hub,4,84.33,337.32
+O11164,2025-01-21,C1158,South,Home,Bedding Bundle,2,53.35,106.7
+O11173,2025-01-21,C1107,East,Beauty,Vitamin C Serum,6,68.06,408.36
+O11234,2025-01-21,C1071,South,Sports,Dumbbell Pair,2,106.36,212.72
+O11174,2025-01-22,C1199,West,Home,Air Purifier,1,68.55,68.55
+O11193,2025-01-22,C1001,Central,Sports,Trail Backpack,3,140.74,422.22
+O11226,2025-01-22,C1185,Central,Beauty,Face Mask Pack,4,46.01,184.04
+O11171,2025-01-23,C1203,West,Home,Air Purifier,4,145.38,581.52
+O11195,2025-01-23,C1099,West,Apparel,Cotton T-Shirt,6,106.08,636.48
+O11206,2025-01-23,C1212,North,Home,Bedding Bundle,4,218.46,873.84
+O11233,2025-01-23,C1077,North,Apparel,Running Shoes,1,128.66,128.66
+O11239,2025-01-23,C1114,West,Sports,Trail Backpack,5,121.1,605.5
+O11241,2025-01-23,C1093,Central,Sports,Yoga Mat,3,124.88,374.64
+O11245,2025-01-23,C1000,West,Electronics,4K Webcam,1,55.73,55.73
+O11246,2025-01-23,C1154,South,Apparel,Denim Jacket,1,63.36,63.36
+O11157,2025-01-24,C1098,North,Sports,Trail Backpack,2,154.93,309.86
+O11194,2025-01-24,C1153,South,Electronics,Bluetooth Speaker,5,73.51,367.55
+O11219,2025-01-24,C1112,North,Beauty,Face Mask Pack,2,59.43,118.86
+O11252,2025-01-24,C1150,South,Beauty,Hair Dryer,6,48.11,288.66
+O11177,2025-01-25,C1006,South,Home,Cookware Set,4,208.04,832.16
+O11179,2025-01-25,C1053,Central,Home,LED Lamp,2,84.9,169.8
+O11181,2025-01-25,C1067,West,Home,LED Lamp,1,101.21,101.21
+O11216,2025-01-25,C1017,South,Apparel,Yoga Pants,1,28.67,28.67
+O11217,2025-01-25,C1196,South,Beauty,Perfume 50ml,3,11.37,34.11
+O11231,2025-01-25,C1188,North,Beauty,Hair Dryer,4,47.91,191.64
+O11235,2025-01-25,C1209,East,Electronics,Smart Watch,4,67.18,1360.9
+O11260,2025-01-26,C1049,South,Home,Ceramic Mug Set,3,115.24,345.72
+O11176,2025-01-27,C1190,North,Sports,Yoga Mat,1,113.44,113.44
+O11200,2025-01-27,C1007,Central,Sports,Trail Backpack,5,97.23,486.15
+O11210,2025-01-27,C1084,South,Electronics,Headphones Pro,4,97.69,390.76
+O11160,2025-01-28,C1132,East,Home,Ceramic Mug Set,3,174.4,523.2
+O11172,2025-01-28,C1126,West,Home,Ceramic Mug Set,5,140.66,703.3
+O11254,2025-01-28,C1102,East,Apparel,Denim Jacket,6,67.45,404.7
+O11170,2025-01-29,C1184,East,Beauty,Lipstick Trio,6,58.02,348.12
+O11184,2025-01-29,C1075,Central,Apparel,Running Shoes,5,31.63,158.15
+O11187,2025-01-29,C1191,East,Sports,Smart Jump Rope,5,108.68,543.4
+O11224,2025-01-29,C1189,North,Sports,Trail Backpack,2,179.86,359.72
+O11236,2025-01-29,C1021,East,Beauty,Perfume 50ml,5,85.62,428.1
+O11261,2025-01-29,C1024,West,Home,Bedding Bundle,2,182.66,1655.95
+O11183,2025-01-30,C1103,East,Home,Bedding Bundle,5,35.19,175.95
+O11214,2025-01-30,C1072,Central,Apparel,Wool Sweater,1,55.92,55.92
+O11232,2025-01-30,C1051,South,Electronics,Headphones Pro,1,46.01,46.01
+O11188,2025-01-31,C1082,South,Home,LED Lamp,4,207.38,829.52
+O11228,2025-01-31,C1159,West,Home,LED Lamp,2,128.57,257.14
+O11229,2025-01-31,C1177,South,Electronics,Smart Watch,2,134.55,269.1
+O11237,2025-01-31,C1162,East,Electronics,Smart Watch,2,214.73,429.46
+O11267,2025-02-01,C1083,Central,Electronics,Bluetooth Speaker,4,117.27,469.08
+O11280,2025-02-01,C1158,North,Beauty,Perfume 50ml,5,28.38,141.9
+O11300,2025-02-01,C1151,North,Beauty,Vitamin C Serum,3,25.76,77.28
+O11325,2025-02-01,C1159,East,Home,Ceramic Mug Set,1,60.98,60.98
+O11352,2025-02-02,C1003,South,Beauty,Hair Dryer,2,39.48,78.96
+O11270,2025-02-03,C1192,North,Apparel,Cotton T-Shirt,5,104.23,521.15
+O11271,2025-02-03,C1114,South,Beauty,Face Mask Pack,5,64.96,324.8
+O11274,2025-02-03,C1094,Central,Sports,Yoga Mat,1,70.7,70.7
+O11324,2025-02-03,C1140,Central,Beauty,Hair Dryer,1,89.52,89.52
+O11358,2025-02-03,C1159,West,Apparel,Cotton T-Shirt,6,60.37,362.22
+O11361,2025-02-03,C1203,South,Beauty,Vitamin C Serum,1,52.31,52.31
+O11329,2025-02-04,C1104,West,Electronics,Smart Watch,6,126.38,758.28
+O11304,2025-02-05,C1154,Central,Home,Bedding Bundle,4,160.16,640.64
+O11331,2025-02-05,C1153,West,Sports,Trail Backpack,3,46.52,139.56
+O11351,2025-02-05,C1096,East,Beauty,Face Mask Pack,5,54.44,272.2
+O11364,2025-02-05,C1155,East,Beauty,Face Mask Pack,1,13.88,13.88
+O11266,2025-02-06,C1194,East,Electronics,USB-C Hub,1,143.22,143.22
+O11327,2025-02-06,C1189,Central,Sports,Trail Backpack,2,14.93,29.86
+O11328,2025-02-06,C1071,North,Home,Cookware Set,1,64.19,64.19
+O11334,2025-02-06,C1149,Central,Beauty,Vitamin C Serum,4,89.76,359.04
+O11335,2025-02-06,C1178,Central,Sports,Smart Jump Rope,2,27.12,54.24
+O11339,2025-02-06,C1002,East,Home,Ceramic Mug Set,5,172.17,860.85
+O11341,2025-02-06,C1193,North,Sports,Trail Backpack,5,131.86,659.3
+O11343,2025-02-06,C1127,South,Sports,Trail Backpack,5,169.39,846.95
+O11365,2025-02-06,C1207,West,Apparel,Yoga Pants,1,42.97,42.97
+O11281,2025-02-07,C1108,East,Electronics,Bluetooth Speaker,1,124.97,124.97
+O11330,2025-02-07,C1125,West,Beauty,Lipstick Trio,6,9.89,59.34
+O11353,2025-02-07,C1219,North,Apparel,Wool Sweater,5,114.93,1838.12
+O11272,2025-02-08,C1010,South,Electronics,Bluetooth Speaker,2,106.99,213.98
+O11309,2025-02-08,C1205,South,Electronics,4K Webcam,6,114.45,686.7
+O11357,2025-02-08,C1063,West,Electronics,4K Webcam,3,264.47,793.41
+O11262,2025-02-09,C1099,South,Apparel,Yoga Pants,3,76.37,229.11
+O11265,2025-02-09,C1075,North,Apparel,Yoga Pants,5,113.84,569.2
+O11278,2025-02-09,C1006,East,Apparel,Yoga Pants,3,21.8,65.4
+O11295,2025-02-09,C1030,West,Apparel,Cotton T-Shirt,1,30.13,30.13
+O11294,2025-02-10,C1138,North,Electronics,4K Webcam,1,178.66,178.66
+O11318,2025-02-10,C1085,Central,Sports,Smart Jump Rope,2,70.55,141.1
+O11320,2025-02-10,C1052,Central,Home,Bedding Bundle,5,136.35,681.75
+O11381,2025-02-10,C1177,Central,Home,Cookware Set,2,52.78,105.56
+O11355,2025-02-11,C1170,Central,Home,Cookware Set,3,200.27,600.81
+O11360,2025-02-11,C1083,Central,Beauty,Face Mask Pack,5,27.95,139.75
+O11370,2025-02-11,C1181,West,Apparel,Wool Sweater,4,64.69,258.76
+O11371,2025-02-11,C1035,South,Home,Bedding Bundle,6,52.84,317.04
+O11275,2025-02-12,C1040,South,Apparel,Wool Sweater,2,15.92,31.84
+O11288,2025-02-12,C1037,West,Sports,Dumbbell Pair,3,90.54,271.62
+O11306,2025-02-12,C1129,South,Electronics,Bluetooth Speaker,4,196.04,784.16
+O11307,2025-02-12,C1122,North,Apparel,Cotton T-Shirt,1,86.3,86.3
+O11347,2025-02-12,C1098,West,Apparel,Wool Sweater,1,33.19,33.19
+O11359,2025-02-12,C1060,West,Electronics,Bluetooth Speaker,1,161.97,161.97
+O11268,2025-02-13,C1156,North,Beauty,Hair Dryer,2,59.57,119.14
+O11279,2025-02-13,C1042,West,Electronics,Smart Watch,2,280.9,561.8
+O11298,2025-02-13,C1124,North,Electronics,USB-C Hub,6,204.39,1226.34
+O11299,2025-02-13,C1061,Central,Beauty,Hair Dryer,5,59.77,298.85
+O11303,2025-02-13,C1046,South,Apparel,Wool Sweater,4,63.41,253.64
+O11308,2025-02-13,C1201,North,Apparel,Yoga Pants,4,19.97,254.02
+O11332,2025-02-13,C1120,North,Apparel,Wool Sweater,2,59.16,118.32
+O11333,2025-02-13,C1111,West,Sports,Dumbbell Pair,6,69.99,419.94
+O11344,2025-02-13,C1006,East,Electronics,Smart Watch,1,207.94,207.94
+O11377,2025-02-13,C1019,East,Sports,Trail Backpack,4,87.47,1099.77
+O11302,2025-02-14,C1039,North,Electronics,4K Webcam,4,88.7,354.8
+O11311,2025-02-14,C1092,South,Sports,Dumbbell Pair,1,117.33,117.33
+O11276,2025-02-15,C1166,Central,Sports,Trail Backpack,3,87.88,263.64
+O11282,2025-02-15,C1204,South,Electronics,Bluetooth Speaker,4,223.02,892.08
+O11293,2025-02-15,C1177,South,Beauty,Lipstick Trio,5,16.73,83.65
+O11321,2025-02-15,C1037,East,Home,Ceramic Mug Set,6,98.33,589.98
+O11346,2025-02-15,C1052,West,Beauty,Lipstick Trio,2,47.92,95.84
+O11367,2025-02-15,C1185,North,Apparel,Wool Sweater,2,19.6,39.2
+O11269,2025-02-16,C1017,South,Home,LED Lamp,5,122.34,611.7
+O11284,2025-02-16,C1119,West,Sports,Cycling Helmet,1,17.02,17.02
+O11323,2025-02-16,C1121,West,Sports,Smart Jump Rope,3,117.52,352.56
+O11340,2025-02-16,C1033,South,Apparel,Running Shoes,5,77.61,388.05
+O11348,2025-02-16,C1084,South,Electronics,4K Webcam,3,139.34,418.02
+O11291,2025-02-17,C1001,East,Apparel,Denim Jacket,6,117.93,707.58
+O11349,2025-02-17,C1133,East,Home,Bedding Bundle,2,168.87,337.74
+O11356,2025-02-17,C1185,West,Sports,Trail Backpack,5,57.73,288.65
+O11342,2025-02-18,C1134,West,Electronics,USB-C Hub,2,40.16,80.32
+O11379,2025-02-18,C1045,Central,Sports,Dumbbell Pair,5,178.2,891.0
+O11296,2025-02-19,C1162,Central,Home,Cookware Set,1,97.55,97.55
+O11264,2025-02-20,C1075,North,Home,LED Lamp,4,127.26,509.04
+O11315,2025-02-20,C1078,West,Home,LED Lamp,4,217.34,869.36
+O11316,2025-02-20,C1146,South,Sports,Cycling Helmet,4,126.61,506.44
+O11363,2025-02-20,C1202,South,Electronics,Headphones Pro,2,290.01,3345.35
+O11289,2025-02-21,C1192,Central,Sports,Cycling Helmet,3,167.35,502.05
+O11301,2025-02-21,C1064,Central,Sports,Cycling Helmet,1,167.4,167.4
+O11305,2025-02-21,C1107,West,Electronics,USB-C Hub,4,142.67,570.68
+O11317,2025-02-21,C1069,East,Beauty,Hair Dryer,1,58.54,58.54
+O11372,2025-02-21,C1087,Central,Sports,Smart Jump Rope,4,141.5,566.0
+O11376,2025-02-21,C1209,South,Beauty,Perfume 50ml,5,44.84,224.2
+O11287,2025-02-22,C1185,Central,Apparel,Cotton T-Shirt,3,89.76,269.28
+O11354,2025-02-22,C1087,Central,Home,Cookware Set,1,53.12,53.12
+O11368,2025-02-22,C1141,Central,Home,LED Lamp,6,116.32,697.92
+O11373,2025-02-22,C1188,Central,Home,LED Lamp,1,213.85,213.85
+O11283,2025-02-23,C1069,North,Electronics,Headphones Pro,4,88.88,355.52
+O11314,2025-02-23,C1037,North,Sports,Smart Jump Rope,3,106.36,319.08
+O11338,2025-02-23,C1197,North,Home,Bedding Bundle,4,67.25,269.0
+O11285,2025-02-24,C1205,East,Apparel,Cotton T-Shirt,5,97.08,485.4
+O11312,2025-02-24,C1100,West,Home,Cookware Set,1,84.1,84.1
+O11374,2025-02-24,C1116,Central,Home,Bedding Bundle,4,142.49,569.96
+O11380,2025-02-24,C1043,East,Apparel,Cotton T-Shirt,6,56.1,336.6
+O11273,2025-02-25,C1006,West,Apparel,Denim Jacket,2,55.37,110.74
+O11277,2025-02-25,C1191,East,Beauty,Lipstick Trio,2,84.51,169.02
+O11345,2025-02-25,C1166,East,Beauty,Lipstick Trio,1,44.9,44.9
+O11378,2025-02-25,C1013,West,Sports,Smart Jump Rope,4,144.38,577.52
+O11292,2025-02-26,C1101,Central,Sports,Dumbbell Pair,6,134.95,809.7
+O11310,2025-02-26,C1170,South,Apparel,Wool Sweater,4,27.38,109.52
+O11319,2025-02-26,C1075,South,Beauty,Hair Dryer,3,58.27,174.81
+O11322,2025-02-26,C1126,West,Sports,Yoga Mat,3,23.18,69.54
+O11350,2025-02-26,C1031,West,Electronics,USB-C Hub,4,133.53,534.12
+O11375,2025-02-26,C1212,West,Sports,Trail Backpack,5,111.01,555.05
+O11263,2025-02-27,C1143,South,Home,Ceramic Mug Set,3,69.32,207.96
+O11286,2025-02-27,C1143,West,Electronics,Bluetooth Speaker,2,105.75,211.5
+O11290,2025-02-27,C1217,Central,Apparel,Cotton T-Shirt,3,122.46,367.38
+O11326,2025-02-27,C1005,Central,Home,Cookware Set,2,134.12,268.24
+O11362,2025-02-27,C1170,Central,Electronics,Headphones Pro,4,89.72,358.88
+O11369,2025-02-27,C1064,West,Home,Ceramic Mug Set,4,98.16,392.64
+O11297,2025-02-28,C1192,Central,Sports,Yoga Mat,6,129.71,778.26
+O11313,2025-02-28,C1040,South,Sports,Dumbbell Pair,6,80.3,481.8
+O11336,2025-02-28,C1058,West,Electronics,Bluetooth Speaker,1,187.07,187.07
+O11337,2025-02-28,C1189,South,Home,Ceramic Mug Set,5,144.19,720.95
+O11366,2025-02-28,C1083,South,Home,Bedding Bundle,3,100.22,300.66
+O11395,2025-03-01,C1122,North,Beauty,Vitamin C Serum,6,15.73,94.38
+O11405,2025-03-01,C1195,Central,Sports,Trail Backpack,2,83.59,167.18
+O11424,2025-03-01,C1075,West,Apparel,Yoga Pants,4,47.53,190.12
+O11434,2025-03-01,C1062,West,Sports,Yoga Mat,3,112.67,338.01
+O11457,2025-03-01,C1049,North,Beauty,Face Mask Pack,6,18.56,111.36
+O11419,2025-03-02,C1050,South,Electronics,Headphones Pro,6,200.08,1200.48
+O11477,2025-03-02,C1198,South,Sports,Yoga Mat,5,135.94,679.7
+O11486,2025-03-02,C1052,East,Electronics,Smart Watch,4,122.32,489.28
+O11396,2025-03-03,C1047,Central,Beauty,Hair Dryer,4,54.02,216.08
+O11430,2025-03-03,C1193,Central,Electronics,Headphones Pro,1,258.41,258.41
+O11453,2025-03-03,C1134,Central,Sports,Dumbbell Pair,4,64.29,257.16
+O11481,2025-03-03,C1050,South,Sports,Smart Jump Rope,1,101.63,101.63
+O11483,2025-03-03,C1000,West,Beauty,Perfume 50ml,1,82.43,82.43
+O11525,2025-03-03,C1189,North,Apparel,Cotton T-Shirt,2,32.9,65.8
+O11392,2025-03-04,C1024,East,Electronics,Bluetooth Speaker,3,91.74,275.22
+O11452,2025-03-04,C1106,North,Apparel,Wool Sweater,3,102.85,308.55
+O11511,2025-03-04,C1083,South,Apparel,Running Shoes,1,60.53,60.53
+O11518,2025-03-04,C1207,West,Home,LED Lamp,6,120.41,722.46
+O11388,2025-03-05,C1152,Central,Electronics,Bluetooth Speaker,6,134.84,809.04
+O11403,2025-03-05,C1090,South,Home,LED Lamp,4,75.01,300.04
+O11413,2025-03-05,C1011,South,Sports,Trail Backpack,4,106.95,427.8
+O11414,2025-03-05,C1054,South,Beauty,Face Mask Pack,5,88.03,440.15
+O11447,2025-03-05,C1023,North,Home,Ceramic Mug Set,5,161.78,808.9
+O11451,2025-03-05,C1134,North,Apparel,Denim Jacket,1,18.67,18.67
+O11454,2025-03-05,C1104,South,Home,Air Purifier,5,125.98,629.9
+O11458,2025-03-05,C1018,East,Sports,Dumbbell Pair,3,16.58,49.74
+O11433,2025-03-06,C1073,Central,Apparel,Yoga Pants,6,74.6,447.6
+O11463,2025-03-06,C1182,West,Sports,Yoga Mat,5,60.01,300.05
+O11398,2025-03-07,C1099,South,Sports,Trail Backpack,5,21.97,109.85
+O11402,2025-03-07,C1037,North,Electronics,4K Webcam,1,222.52,222.52
+O11509,2025-03-07,C1159,North,Home,Air Purifier,5,156.02,780.1
+O11435,2025-03-08,C1204,East,Home,LED Lamp,1,126.01,126.01
+O11446,2025-03-08,C1055,South,Sports,Yoga Mat,6,155.3,931.8
+O11448,2025-03-08,C1161,South,Sports,Cycling Helmet,5,175.9,879.5
+O11490,2025-03-08,C1115,North,Sports,Dumbbell Pair,1,16.9,16.9
+O11422,2025-03-09,C1182,Central,Electronics,Headphones Pro,2,99.3,198.6
+O11445,2025-03-09,C1034,West,Sports,Yoga Mat,2,41.98,83.96
+O11460,2025-03-09,C1010,North,Beauty,Face Mask Pack,4,25.29,101.16
+O11474,2025-03-09,C1010,North,Home,Ceramic Mug Set,3,137.52,412.56
+O11502,2025-03-09,C1169,East,Home,Bedding Bundle,1,145.04,145.04
+O11503,2025-03-09,C1045,East,Beauty,Face Mask Pack,6,10.51,63.06
+O11391,2025-03-10,C1104,North,Beauty,Lipstick Trio,3,51.54,154.62
+O11408,2025-03-10,C1005,North,Electronics,Bluetooth Speaker,6,143.83,862.98
+O11432,2025-03-10,C1021,Central,Electronics,Smart Watch,3,127.6,382.8
+O11444,2025-03-10,C1208,Central,Home,Ceramic Mug Set,6,95.45,572.7
+O11521,2025-03-10,C1217,Central,Home,Cookware Set,1,105.14,105.14
+O11412,2025-03-11,C1194,South,Sports,Smart Jump Rope,3,19.69,59.07
+O11473,2025-03-11,C1192,North,Beauty,Vitamin C Serum,6,74.19,445.14
+O11493,2025-03-11,C1114,North,Home,LED Lamp,6,155.75,934.5
+O11506,2025-03-11,C1123,South,Electronics,Bluetooth Speaker,4,86.04,344.16
+O11507,2025-03-11,C1200,East,Home,Cookware Set,2,209.21,418.42
+O11520,2025-03-11,C1001,East,Electronics,Smart Watch,2,219.94,439.88
+O11431,2025-03-12,C1161,Central,Electronics,Headphones Pro,6,93.32,559.92
+O11462,2025-03-12,C1177,North,Apparel,Wool Sweater,1,95.64,95.64
+O11482,2025-03-12,C1102,North,Beauty,Lipstick Trio,1,66.62,66.62
+O11394,2025-03-13,C1010,East,Electronics,4K Webcam,5,283.68,1418.4
+O11401,2025-03-13,C1055,East,Electronics,Smart Watch,2,239.1,478.2
+O11440,2025-03-13,C1075,South,Beauty,Lipstick Trio,5,63.19,315.95
+O11442,2025-03-13,C1161,West,Sports,Cycling Helmet,2,18.85,37.7
+O11475,2025-03-13,C1014,North,Apparel,Wool Sweater,2,98.46,196.92
+O11479,2025-03-13,C1105,South,Beauty,Face Mask Pack,5,44.82,224.1
+O11515,2025-03-13,C1035,East,Beauty,Vitamin C Serum,3,53.74,161.22
+O11441,2025-03-14,C1033,East,Sports,Smart Jump Rope,6,52.78,316.68
+O11455,2025-03-14,C1065,North,Apparel,Denim Jacket,2,78.23,156.46
+O11387,2025-03-15,C1146,East,Apparel,Wool Sweater,5,63.41,317.05
+O11429,2025-03-15,C1070,East,Sports,Dumbbell Pair,5,139.7,698.5
+O11468,2025-03-15,C1007,West,Sports,Yoga Mat,4,119.56,478.24
+O11516,2025-03-15,C1071,East,Sports,Cycling Helmet,4,145.11,580.44
+O11386,2025-03-16,C1191,North,Beauty,Face Mask Pack,1,21.74,21.74
+O11406,2025-03-16,C1069,South,Electronics,4K Webcam,4,137.4,549.6
+O11461,2025-03-16,C1140,Central,Apparel,Running Shoes,5,80.98,404.9
+O11480,2025-03-16,C1012,South,Sports,Dumbbell Pair,3,117.07,351.21
+O11501,2025-03-16,C1009,Central,Beauty,Perfume 50ml,4,34.25,137.0
+O11514,2025-03-16,C1154,South,Electronics,Bluetooth Speaker,2,167.86,335.72
+O11397,2025-03-17,C1104,North,Electronics,Headphones Pro,4,101.16,404.64
+O11427,2025-03-17,C1066,East,Apparel,Cotton T-Shirt,5,82.96,414.8
+O11465,2025-03-17,C1137,East,Sports,Smart Jump Rope,5,27.06,135.3
+O11466,2025-03-17,C1145,Central,Sports,Cycling Helmet,6,15.57,93.42
+O11487,2025-03-17,C1047,North,Electronics,USB-C Hub,4,189.57,758.28
+O11508,2025-03-17,C1098,Central,Electronics,Smart Watch,5,69.74,348.7
+O11510,2025-03-17,C1085,Central,Sports,Smart Jump Rope,1,19.88,19.88
+O11523,2025-03-17,C1180,South,Beauty,Face Mask Pack,6,8.52,51.12
+O11421,2025-03-18,C1215,West,Beauty,Lipstick Trio,6,8.63,51.78
+O11426,2025-03-18,C1204,South,Sports,Cycling Helmet,4,99.02,396.08
+O11459,2025-03-18,C1146,North,Apparel,Cotton T-Shirt,2,46.75,93.5
+O11495,2025-03-18,C1139,North,Beauty,Perfume 50ml,1,27.29,27.29
+O11497,2025-03-18,C1165,North,Home,Bedding Bundle,3,141.12,423.36
+O11500,2025-03-18,C1159,Central,Electronics,4K Webcam,1,241.43,241.43
+O11400,2025-03-19,C1164,Central,Home,Bedding Bundle,4,138.15,552.6
+O11410,2025-03-19,C1123,South,Apparel,Wool Sweater,5,134.83,674.15
+O11423,2025-03-19,C1114,West,Sports,Smart Jump Rope,5,101.52,507.6
+O11484,2025-03-19,C1096,North,Electronics,Smart Watch,4,106.63,426.52
+O11494,2025-03-19,C1145,West,Home,Cookware Set,5,150.26,751.3
+O11389,2025-03-20,C1201,East,Sports,Yoga Mat,5,69.24,346.2
+O11399,2025-03-20,C1031,West,Sports,Trail Backpack,3,57.25,171.75
+O11464,2025-03-20,C1096,East,Home,Bedding Bundle,2,134.56,269.12
+O11411,2025-03-21,C1215,Central,Apparel,Cotton T-Shirt,6,110.52,663.12
+O11478,2025-03-21,C1004,West,Sports,Dumbbell Pair,5,73.88,369.4
+O11488,2025-03-21,C1132,West,Electronics,Smart Watch,6,65.84,395.04
+O11498,2025-03-21,C1091,South,Home,LED Lamp,4,212.49,849.96
+O11517,2025-03-21,C1150,West,Apparel,Denim Jacket,4,78.78,315.12
+O11519,2025-03-21,C1165,South,Home,Air Purifier,2,27.88,55.76
+O11383,2025-03-22,C1201,North,Electronics,USB-C Hub,3,74.0,222.0
+O11443,2025-03-22,C1139,South,Apparel,Running Shoes,3,123.28,369.84
+O11469,2025-03-22,C1092,South,Apparel,Denim Jacket,3,139.34,418.02
+O11492,2025-03-22,C1046,South,Beauty,Perfume 50ml,2,38.84,77.68
+O11425,2025-03-23,C1219,North,Sports,Cycling Helmet,1,50.6,50.6
+O11491,2025-03-23,C1127,South,Beauty,Perfume 50ml,5,89.55,447.75
+O11522,2025-03-23,C1056,West,Sports,Smart Jump Rope,4,173.8,695.2
+O11436,2025-03-24,C1182,North,Sports,Dumbbell Pair,3,108.91,326.73
+O11449,2025-03-24,C1021,Central,Beauty,Lipstick Trio,2,80.36,160.72
+O11450,2025-03-24,C1002,North,Sports,Cycling Helmet,3,142.86,428.58
+O11385,2025-03-25,C1007,East,Electronics,Smart Watch,2,135.79,271.58
+O11416,2025-03-25,C1121,East,Home,Ceramic Mug Set,5,178.22,891.1
+O11418,2025-03-25,C1178,South,Electronics,4K Webcam,5,104.21,521.05
+O11467,2025-03-25,C1103,Central,Apparel,Denim Jacket,2,119.9,239.8
+O11471,2025-03-25,C1173,South,Apparel,Yoga Pants,5,18.74,93.7
+O11489,2025-03-25,C1211,South,Apparel,Yoga Pants,5,118.72,593.6
+O11382,2025-03-26,C1069,South,Electronics,Headphones Pro,2,284.5,569.0
+O11404,2025-03-26,C1015,West,Apparel,Wool Sweater,4,69.68,278.72
+O11417,2025-03-26,C1084,North,Sports,Dumbbell Pair,6,178.7,1072.2
+O11428,2025-03-26,C1162,North,Home,Bedding Bundle,2,118.1,236.2
+O11437,2025-03-26,C1197,Central,Beauty,Vitamin C Serum,4,53.78,215.12
+O11456,2025-03-26,C1126,West,Home,Ceramic Mug Set,5,28.57,142.85
+O11513,2025-03-26,C1197,North,Beauty,Hair Dryer,1,20.27,20.27
+O11524,2025-03-26,C1188,South,Home,LED Lamp,2,63.69,127.38
+O11393,2025-03-27,C1193,Central,Home,LED Lamp,1,180.07,180.07
+O11438,2025-03-27,C1142,Central,Sports,Dumbbell Pair,2,77.8,155.6
+O11472,2025-03-27,C1143,West,Beauty,Hair Dryer,1,41.37,41.37
+O11496,2025-03-27,C1184,Central,Apparel,Denim Jacket,1,114.8,114.8
+O11504,2025-03-27,C1075,South,Home,LED Lamp,3,112.14,336.42
+O11409,2025-03-28,C1204,Central,Sports,Yoga Mat,2,168.47,336.94
+O11476,2025-03-28,C1016,West,Beauty,Perfume 50ml,2,35.46,70.92
+O11505,2025-03-28,C1139,Central,Apparel,Denim Jacket,6,87.01,522.06
+O11415,2025-03-29,C1053,North,Home,Air Purifier,1,101.83,101.83
+O11439,2025-03-29,C1132,South,Electronics,Bluetooth Speaker,6,245.32,1471.92
+O11470,2025-03-29,C1104,North,Sports,Dumbbell Pair,6,151.11,906.66
+O11384,2025-03-30,C1203,North,Home,Air Purifier,3,129.06,387.18
+O11420,2025-03-30,C1093,East,Apparel,Denim Jacket,3,97.71,293.13
+O11499,2025-03-30,C1070,West,Apparel,Yoga Pants,4,74.7,298.8
+O11390,2025-03-31,C1178,East,Apparel,Running Shoes,5,51.68,258.4
+O11407,2025-03-31,C1164,South,Beauty,Lipstick Trio,4,47.84,191.36
+O11485,2025-03-31,C1148,East,Apparel,Denim Jacket,4,98.48,393.92
+O11512,2025-03-31,C1060,West,Electronics,Smart Watch,6,88.58,531.48
+O11557,2025-04-01,C1142,North,Beauty,Lipstick Trio,2,74.43,148.86
+O11577,2025-04-01,C1011,West,Apparel,Yoga Pants,4,61.72,246.88
+O11605,2025-04-01,C1045,East,Beauty,Face Mask Pack,6,33.91,203.46
+O11615,2025-04-01,C1015,North,Electronics,Smart Watch,5,190.89,954.45
+O11666,2025-04-01,C1170,North,Apparel,Wool Sweater,5,131.34,656.7
+O11553,2025-04-02,C1184,North,Electronics,Bluetooth Speaker,5,85.35,426.75
+O11560,2025-04-02,C1058,East,Electronics,Bluetooth Speaker,6,57.02,342.12
+O11626,2025-04-02,C1003,South,Apparel,Yoga Pants,5,103.96,519.8
+O11630,2025-04-02,C1004,West,Apparel,Denim Jacket,3,123.29,1923.33
+O11658,2025-04-02,C1114,Central,Beauty,Lipstick Trio,5,44.44,222.2
+O11535,2025-04-03,C1084,South,Apparel,Wool Sweater,5,122.58,612.9
+O11591,2025-04-03,C1032,East,Sports,Cycling Helmet,4,168.47,673.88
+O11639,2025-04-03,C1092,East,Home,Air Purifier,5,216.08,1080.4
+O11648,2025-04-03,C1095,North,Electronics,USB-C Hub,1,56.5,56.5
+O11649,2025-04-03,C1011,East,Sports,Dumbbell Pair,4,43.24,172.96
+O11529,2025-04-04,C1044,North,Beauty,Perfume 50ml,2,22.9,45.8
+O11531,2025-04-04,C1204,East,Apparel,Denim Jacket,2,85.86,171.72
+O11545,2025-04-04,C1046,North,Beauty,Lipstick Trio,1,17.51,17.51
+O11558,2025-04-04,C1070,North,Electronics,4K Webcam,1,50.84,50.84
+O11665,2025-04-04,C1180,South,Home,Cookware Set,6,107.61,645.66
+O11536,2025-04-05,C1142,Central,Sports,Cycling Helmet,5,149.34,746.7
+O11552,2025-04-05,C1013,West,Home,Ceramic Mug Set,2,34.99,69.98
+O11564,2025-04-05,C1121,North,Home,Cookware Set,4,90.65,362.6
+O11572,2025-04-05,C1119,North,Electronics,Headphones Pro,6,270.31,1621.86
+O11604,2025-04-05,C1195,West,Home,Ceramic Mug Set,1,105.1,105.1
+O11607,2025-04-05,C1020,South,Sports,Yoga Mat,1,178.6,178.6
+O11652,2025-04-05,C1071,West,Apparel,Yoga Pants,5,89.14,445.7
+O11530,2025-04-06,C1007,East,Beauty,Lipstick Trio,2,54.29,108.58
+O11561,2025-04-06,C1050,North,Electronics,Headphones Pro,3,141.11,423.33
+O11588,2025-04-07,C1104,North,Home,Bedding Bundle,6,194.63,1167.78
+O11590,2025-04-07,C1070,North,Home,LED Lamp,4,39.47,157.88
+O11653,2025-04-07,C1207,Central,Electronics,USB-C Hub,6,64.67,388.02
+O11667,2025-04-07,C1148,North,Electronics,Headphones Pro,4,120.6,482.4
+O11602,2025-04-08,C1094,East,Beauty,Hair Dryer,3,57.91,173.73
+O11660,2025-04-08,C1021,North,Electronics,Headphones Pro,4,216.1,864.4
+O11586,2025-04-09,C1038,Central,Home,Bedding Bundle,4,142.82,571.28
+O11595,2025-04-09,C1205,North,Beauty,Hair Dryer,5,15.4,77.0
+O11611,2025-04-09,C1192,East,Sports,Dumbbell Pair,3,66.48,199.44
+O11542,2025-04-10,C1070,Central,Apparel,Yoga Pants,2,106.22,212.44
+O11575,2025-04-10,C1130,North,Apparel,Cotton T-Shirt,1,135.31,135.31
+O11578,2025-04-10,C1023,North,Beauty,Hair Dryer,4,23.49,93.96
+O11622,2025-04-10,C1080,West,Sports,Cycling Helmet,5,112.61,563.05
+O11640,2025-04-10,C1047,North,Sports,Trail Backpack,1,35.18,35.18
+O11584,2025-04-11,C1036,South,Sports,Cycling Helmet,1,37.7,37.7
+O11598,2025-04-11,C1014,West,Apparel,Wool Sweater,3,136.98,410.94
+O11643,2025-04-11,C1129,South,Home,Ceramic Mug Set,1,78.73,78.73
+O11532,2025-04-12,C1062,Central,Sports,Yoga Mat,6,66.62,399.72
+O11539,2025-04-12,C1163,Central,Sports,Cycling Helmet,3,124.11,372.33
+O11555,2025-04-12,C1103,West,Apparel,Cotton T-Shirt,2,123.31,246.62
+O11596,2025-04-12,C1097,North,Electronics,Headphones Pro,5,77.73,388.65
+O11664,2025-04-12,C1167,Central,Beauty,Vitamin C Serum,1,84.3,84.3
+O11563,2025-04-13,C1207,West,Apparel,Cotton T-Shirt,5,39.87,199.35
+O11583,2025-04-13,C1063,East,Apparel,Running Shoes,6,90.59,543.54
+O11603,2025-04-13,C1154,Central,Beauty,Face Mask Pack,2,65.45,130.9
+O11641,2025-04-13,C1111,East,Electronics,4K Webcam,6,263.23,1579.38
+O11562,2025-04-14,C1127,North,Electronics,4K Webcam,4,90.88,363.52
+O11569,2025-04-14,C1142,East,Sports,Cycling Helmet,6,32.21,193.26
+O11618,2025-04-14,C1044,East,Sports,Yoga Mat,6,23.25,139.5
+O11634,2025-04-14,C1051,East,Sports,Trail Backpack,5,139.72,698.6
+O11546,2025-04-15,C1050,Central,Electronics,4K Webcam,6,48.94,293.64
+O11547,2025-04-15,C1170,East,Apparel,Cotton T-Shirt,3,68.93,206.79
+O11559,2025-04-15,C1151,North,Beauty,Lipstick Trio,4,74.61,298.44
+O11601,2025-04-15,C1007,Central,Home,Ceramic Mug Set,1,82.95,82.95
+O11631,2025-04-15,C1084,North,Beauty,Lipstick Trio,1,86.1,86.1
+O11656,2025-04-15,C1140,South,Apparel,Wool Sweater,5,122.76,613.8
+O11661,2025-04-15,C1013,South,Beauty,Perfume 50ml,4,34.94,139.76
+O11568,2025-04-16,C1101,Central,Electronics,Bluetooth Speaker,5,210.48,1052.4
+O11600,2025-04-16,C1083,West,Beauty,Face Mask Pack,6,53.65,321.9
+O11629,2025-04-16,C1200,Central,Sports,Trail Backpack,3,19.96,59.88
+O11646,2025-04-17,C1209,Central,Apparel,Yoga Pants,5,105.14,525.7
+O11526,2025-04-18,C1120,West,Electronics,4K Webcam,2,156.3,312.6
+O11551,2025-04-18,C1093,West,Beauty,Vitamin C Serum,1,23.64,23.64
+O11619,2025-04-18,C1176,North,Home,LED Lamp,6,105.5,633.0
+O11633,2025-04-18,C1102,Central,Electronics,Headphones Pro,6,275.4,1652.4
+O11669,2025-04-18,C1194,South,Home,Bedding Bundle,1,87.36,87.36
+O11550,2025-04-19,C1032,Central,Home,Cookware Set,1,20.25,20.25
+O11566,2025-04-19,C1196,Central,Beauty,Perfume 50ml,4,9.61,38.44
+O11570,2025-04-19,C1059,South,Electronics,USB-C Hub,4,307.53,1230.12
+O11571,2025-04-19,C1156,West,Home,Cookware Set,2,123.08,246.16
+O11585,2025-04-19,C1199,South,Home,Bedding Bundle,2,128.52,257.04
+O11594,2025-04-19,C1158,Central,Beauty,Hair Dryer,5,83.04,415.2
+O11599,2025-04-19,C1012,East,Beauty,Vitamin C Serum,1,74.17,74.17
+O11624,2025-04-19,C1133,South,Sports,Cycling Helmet,6,120.98,725.88
+O11650,2025-04-19,C1003,North,Apparel,Wool Sweater,1,32.02,32.02
+O11670,2025-04-19,C1003,North,Home,Bedding Bundle,3,34.13,102.39
+O11636,2025-04-20,C1007,East,Sports,Smart Jump Rope,6,93.53,561.18
+O11637,2025-04-20,C1005,North,Sports,Cycling Helmet,2,15.93,31.86
+O11659,2025-04-20,C1085,East,Home,LED Lamp,1,61.2,61.2
+O11606,2025-04-21,C1015,North,Electronics,Headphones Pro,3,295.0,885.0
+O11632,2025-04-21,C1094,East,Electronics,USB-C Hub,4,312.28,1249.12
+O11543,2025-04-22,C1023,Central,Apparel,Cotton T-Shirt,5,128.96,644.8
+O11544,2025-04-22,C1117,West,Electronics,Smart Watch,4,53.56,214.24
+O11548,2025-04-22,C1134,South,Sports,Yoga Mat,2,144.69,289.38
+O11573,2025-04-22,C1205,East,Sports,Cycling Helmet,5,123.01,615.05
+O11581,2025-04-22,C1176,Central,Beauty,Vitamin C Serum,3,28.35,85.05
+O11614,2025-04-22,C1125,South,Electronics,USB-C Hub,4,292.33,1169.32
+O11654,2025-04-22,C1056,South,Electronics,Smart Watch,6,256.56,1539.36
+O11567,2025-04-23,C1200,South,Electronics,4K Webcam,6,280.22,1681.32
+O11608,2025-04-23,C1067,South,Sports,Smart Jump Rope,3,86.95,260.85
+O11642,2025-04-23,C1067,East,Apparel,Denim Jacket,2,74.69,149.38
+O11651,2025-04-23,C1075,South,Beauty,Hair Dryer,6,55.07,330.42
+O11662,2025-04-23,C1174,South,Apparel,Cotton T-Shirt,4,61.37,245.48
+O11527,2025-04-24,C1143,East,Sports,Yoga Mat,6,65.9,395.4
+O11533,2025-04-24,C1126,South,Sports,Dumbbell Pair,3,120.29,360.87
+O11537,2025-04-24,C1013,Central,Apparel,Denim Jacket,2,99.4,198.8
+O11612,2025-04-24,C1050,North,Electronics,Headphones Pro,6,304.48,1826.88
+O11613,2025-04-24,C1125,Central,Electronics,Smart Watch,2,83.17,166.34
+O11621,2025-04-24,C1159,Central,Apparel,Yoga Pants,1,72.06,72.06
+O11644,2025-04-24,C1161,West,Electronics,4K Webcam,2,75.37,150.74
+O11534,2025-04-25,C1183,North,Apparel,Wool Sweater,3,17.45,52.35
+O11556,2025-04-25,C1095,East,Sports,Cycling Helmet,3,111.14,333.42
+O11565,2025-04-25,C1029,North,Electronics,Headphones Pro,3,152.84,458.52
+O11597,2025-04-25,C1206,West,Home,Air Purifier,1,165.64,165.64
+O11609,2025-04-25,C1087,South,Beauty,Vitamin C Serum,2,51.36,102.72
+O11620,2025-04-25,C1185,East,Beauty,Perfume 50ml,5,9.28,46.4
+O11655,2025-04-25,C1061,East,Electronics,USB-C Hub,3,99.73,299.19
+O11668,2025-04-25,C1018,Central,Electronics,Bluetooth Speaker,3,75.3,225.9
+O11582,2025-04-26,C1164,West,Sports,Dumbbell Pair,3,146.04,438.12
+O11616,2025-04-26,C1083,Central,Sports,Cycling Helmet,2,76.95,153.9
+O11623,2025-04-26,C1186,Central,Sports,Dumbbell Pair,4,51.07,204.28
+O11628,2025-04-26,C1015,South,Sports,Cycling Helmet,6,74.61,447.66
+O11635,2025-04-26,C1110,Central,Sports,Dumbbell Pair,4,113.96,1687.63
+O11528,2025-04-27,C1171,West,Beauty,Lipstick Trio,4,19.68,78.72
+O11540,2025-04-27,C1203,Central,Beauty,Vitamin C Serum,1,83.65,83.65
+O11549,2025-04-27,C1049,East,Home,Air Purifier,5,50.03,250.15
+O11587,2025-04-27,C1193,South,Beauty,Perfume 50ml,5,15.31,76.55
+O11589,2025-04-27,C1042,East,Home,Ceramic Mug Set,2,131.26,262.52
+O11593,2025-04-27,C1047,West,Apparel,Cotton T-Shirt,3,48.86,146.58
+O11610,2025-04-27,C1094,East,Beauty,Hair Dryer,6,11.94,71.64
+O11638,2025-04-27,C1097,North,Apparel,Wool Sweater,6,59.81,358.86
+O11592,2025-04-28,C1213,Central,Sports,Smart Jump Rope,5,134.55,672.75
+O11617,2025-04-28,C1179,North,Sports,Dumbbell Pair,3,13.98,41.94
+O11645,2025-04-28,C1045,Central,Apparel,Running Shoes,4,21.61,86.44
+O11663,2025-04-28,C1002,South,Electronics,Headphones Pro,6,77.87,467.22
+O11538,2025-04-29,C1128,Central,Apparel,Denim Jacket,1,48.16,48.16
+O11541,2025-04-29,C1023,North,Home,Air Purifier,4,52.6,210.4
+O11554,2025-04-29,C1081,East,Beauty,Face Mask Pack,5,31.07,155.35
+O11574,2025-04-29,C1149,West,Electronics,4K Webcam,1,105.86,105.86
+O11576,2025-04-29,C1133,Central,Electronics,4K Webcam,4,290.37,1161.48
+O11579,2025-04-29,C1118,West,Apparel,Yoga Pants,4,88.8,355.2
+O11580,2025-04-29,C1202,Central,Sports,Cycling Helmet,6,31.81,190.86
+O11625,2025-04-30,C1145,South,Apparel,Yoga Pants,1,29.09,29.09
+O11627,2025-04-30,C1215,Central,Apparel,Denim Jacket,1,101.46,101.46
+O11647,2025-04-30,C1203,East,Apparel,Denim Jacket,6,71.58,429.48
+O11657,2025-04-30,C1161,East,Home,LED Lamp,5,213.53,1067.65
+O11673,2025-05-01,C1162,East,Apparel,Cotton T-Shirt,1,72.31,72.31
+O11676,2025-05-01,C1138,Central,Electronics,Headphones Pro,5,51.15,255.75
+O11680,2025-05-01,C1032,North,Electronics,Smart Watch,4,143.61,574.44
+O11718,2025-05-01,C1058,Central,Apparel,Denim Jacket,1,54.97,54.97
+O11760,2025-05-01,C1169,West,Apparel,Cotton T-Shirt,2,72.19,144.38
+O11761,2025-05-01,C1202,East,Sports,Cycling Helmet,5,102.77,513.85
+O11781,2025-05-01,C1157,West,Sports,Cycling Helmet,5,147.15,735.75
+O11791,2025-05-01,C1099,South,Home,Bedding Bundle,5,81.12,405.6
+O11797,2025-05-01,C1089,South,Electronics,Headphones Pro,2,285.05,570.1
+O11689,2025-05-02,C1012,East,Sports,Smart Jump Rope,6,14.19,85.14
+O11697,2025-05-02,C1110,West,Beauty,Hair Dryer,3,72.22,216.66
+O11714,2025-05-02,C1049,South,Apparel,Wool Sweater,5,47.47,237.35
+O11717,2025-05-02,C1038,West,Apparel,Wool Sweater,5,130.95,654.75
+O11745,2025-05-02,C1098,East,Electronics,Bluetooth Speaker,3,49.25,147.75
+O11776,2025-05-02,C1124,East,Sports,Cycling Helmet,6,88.34,530.04
+O11723,2025-05-03,C1141,West,Home,Ceramic Mug Set,2,121.46,242.92
+O11733,2025-05-03,C1160,North,Home,Cookware Set,1,115.23,115.23
+O11674,2025-05-04,C1065,South,Electronics,Headphones Pro,4,99.5,398.0
+O11690,2025-05-04,C1183,South,Apparel,Denim Jacket,2,69.86,139.72
+O11731,2025-05-04,C1082,South,Home,Air Purifier,2,65.82,131.64
+O11747,2025-05-04,C1041,West,Apparel,Running Shoes,2,61.37,122.74
+O11766,2025-05-04,C1109,West,Apparel,Cotton T-Shirt,2,39.66,79.32
+O11692,2025-05-05,C1175,North,Sports,Dumbbell Pair,4,102.26,409.04
+O11756,2025-05-05,C1052,West,Apparel,Yoga Pants,2,117.87,235.74
+O11786,2025-05-05,C1044,Central,Home,LED Lamp,6,107.18,643.08
+O11720,2025-05-06,C1161,West,Home,LED Lamp,6,55.2,331.2
+O11759,2025-05-06,C1104,South,Apparel,Cotton T-Shirt,1,82.75,82.75
+O11777,2025-05-06,C1188,North,Electronics,Smart Watch,5,82.29,411.45
+O11681,2025-05-07,C1043,North,Beauty,Vitamin C Serum,1,69.66,69.66
+O11699,2025-05-07,C1170,South,Apparel,Denim Jacket,4,125.26,501.04
+O11713,2025-05-07,C1168,East,Electronics,Headphones Pro,3,244.37,733.11
+O11719,2025-05-07,C1096,Central,Electronics,Smart Watch,4,188.14,752.56
+O11721,2025-05-07,C1037,South,Apparel,Running Shoes,2,135.8,271.6
+O11677,2025-05-08,C1157,North,Beauty,Perfume 50ml,3,15.25,45.75
+O11679,2025-05-08,C1205,South,Apparel,Yoga Pants,6,67.94,407.64
+O11709,2025-05-08,C1183,Central,Home,Cookware Set,2,22.71,45.42
+O11738,2025-05-08,C1154,South,Beauty,Vitamin C Serum,5,42.96,214.8
+O11750,2025-05-08,C1062,East,Home,LED Lamp,1,44.26,44.26
+O11763,2025-05-08,C1202,East,Home,Air Purifier,4,80.42,321.68
+O11772,2025-05-08,C1112,South,Electronics,4K Webcam,5,302.0,1510.0
+O11758,2025-05-09,C1101,West,Beauty,Vitamin C Serum,5,37.56,187.8
+O11675,2025-05-10,C1024,North,Sports,Yoga Mat,6,144.6,867.6
+O11769,2025-05-10,C1204,Central,Apparel,Denim Jacket,1,104.59,104.59
+O11789,2025-05-10,C1028,East,Electronics,Headphones Pro,2,278.14,556.28
+O11678,2025-05-11,C1047,North,Home,LED Lamp,4,132.51,530.04
+O11729,2025-05-11,C1167,North,Apparel,Denim Jacket,6,65.63,393.78
+O11734,2025-05-11,C1004,Central,Home,Air Purifier,4,35.5,142.0
+O11765,2025-05-11,C1027,South,Apparel,Denim Jacket,2,34.16,68.32
+O11767,2025-05-11,C1191,North,Home,Air Purifier,4,115.68,462.72
+O11798,2025-05-11,C1069,South,Apparel,Yoga Pants,3,64.5,193.5
+O11722,2025-05-12,C1176,South,Apparel,Wool Sweater,2,38.76,77.52
+O11746,2025-05-12,C1178,West,Sports,Cycling Helmet,5,106.99,534.95
+O11770,2025-05-12,C1208,West,Electronics,Headphones Pro,4,240.96,963.84
+O11693,2025-05-13,C1010,South,Apparel,Yoga Pants,1,125.43,125.43
+O11732,2025-05-13,C1212,West,Electronics,Headphones Pro,2,256.94,513.88
+O11737,2025-05-13,C1145,West,Apparel,Running Shoes,1,86.45,86.45
+O11743,2025-05-13,C1139,West,Sports,Cycling Helmet,3,106.29,318.87
+O11802,2025-05-13,C1116,North,Sports,Trail Backpack,6,150.96,905.76
+O11755,2025-05-14,C1097,North,Beauty,Perfume 50ml,2,11.52,23.04
+O11785,2025-05-14,C1038,Central,Sports,Dumbbell Pair,2,168.06,336.12
+O11671,2025-05-15,C1011,South,Beauty,Perfume 50ml,4,14.04,56.16
+O11715,2025-05-15,C1110,West,Electronics,4K Webcam,4,263.06,1052.24
+O11753,2025-05-15,C1176,South,Sports,Smart Jump Rope,3,139.72,419.16
+O11804,2025-05-15,C1186,North,Sports,Dumbbell Pair,1,162.82,162.82
+O11685,2025-05-16,C1205,Central,Sports,Smart Jump Rope,2,164.65,329.3
+O11686,2025-05-16,C1013,South,Home,LED Lamp,3,219.09,657.27
+O11736,2025-05-16,C1186,North,Apparel,Cotton T-Shirt,3,137.05,411.15
+O11742,2025-05-16,C1069,East,Apparel,Cotton T-Shirt,2,30.13,60.26
+O11771,2025-05-16,C1066,West,Home,Bedding Bundle,4,186.34,745.36
+O11774,2025-05-16,C1048,West,Beauty,Face Mask Pack,5,68.64,343.2
+O11801,2025-05-16,C1191,North,Sports,Dumbbell Pair,5,48.03,240.15
+O11805,2025-05-16,C1024,North,Sports,Cycling Helmet,3,172.05,516.15
+O11695,2025-05-17,C1103,Central,Beauty,Lipstick Trio,2,17.72,35.44
+O11712,2025-05-17,C1042,South,Apparel,Cotton T-Shirt,6,18.75,112.5
+O11739,2025-05-17,C1121,Central,Apparel,Wool Sweater,6,110.58,663.48
+O11775,2025-05-17,C1178,East,Sports,Yoga Mat,2,88.93,177.86
+O11803,2025-05-17,C1051,South,Apparel,Wool Sweater,5,112.12,560.6
+O11725,2025-05-18,C1142,Central,Electronics,Headphones Pro,4,74.91,299.64
+O11730,2025-05-18,C1101,West,Beauty,Lipstick Trio,6,13.47,80.82
+O11778,2025-05-18,C1041,North,Beauty,Vitamin C Serum,2,69.37,138.74
+O11711,2025-05-19,C1168,West,Apparel,Wool Sweater,1,54.59,54.59
+O11768,2025-05-19,C1066,West,Apparel,Running Shoes,6,22.01,132.06
+O11779,2025-05-19,C1097,South,Home,LED Lamp,2,95.38,190.76
+O11698,2025-05-20,C1116,South,Apparel,Running Shoes,5,104.66,523.3
+O11748,2025-05-20,C1215,Central,Beauty,Lipstick Trio,4,58.35,233.4
+O11782,2025-05-20,C1046,West,Sports,Trail Backpack,1,95.47,95.47
+O11794,2025-05-20,C1055,North,Beauty,Lipstick Trio,2,13.25,26.5
+O11710,2025-05-21,C1050,South,Electronics,Bluetooth Speaker,2,147.75,295.5
+O11762,2025-05-21,C1124,West,Apparel,Yoga Pants,3,87.82,263.46
+O11691,2025-05-22,C1014,East,Electronics,Smart Watch,5,66.19,330.95
+O11728,2025-05-22,C1144,South,Sports,Yoga Mat,6,106.12,636.72
+O11787,2025-05-22,C1024,South,Home,Ceramic Mug Set,1,152.65,152.65
+O11793,2025-05-22,C1156,South,Home,Cookware Set,6,139.16,834.96
+O11707,2025-05-23,C1146,East,Electronics,USB-C Hub,2,293.66,587.32
+O11727,2025-05-23,C1036,South,Apparel,Running Shoes,4,31.38,125.52
+O11740,2025-05-23,C1051,North,Beauty,Hair Dryer,2,64.16,128.32
+O11754,2025-05-23,C1094,East,Electronics,USB-C Hub,1,174.1,174.1
+O11796,2025-05-23,C1188,Central,Sports,Smart Jump Rope,5,39.03,195.15
+O11682,2025-05-24,C1024,West,Sports,Dumbbell Pair,1,164.86,675.62
+O11688,2025-05-24,C1107,East,Home,LED Lamp,4,166.23,664.92
+O11704,2025-05-24,C1176,Central,Home,Bedding Bundle,4,163.75,655.0
+O11705,2025-05-24,C1162,East,Home,Cookware Set,3,162.42,487.26
+O11706,2025-05-24,C1128,West,Apparel,Running Shoes,2,85.54,171.08
+O11792,2025-05-24,C1163,West,Sports,Smart Jump Rope,4,66.99,267.96
+O11684,2025-05-25,C1060,West,Beauty,Lipstick Trio,6,66.12,396.72
+O11749,2025-05-25,C1074,South,Home,Bedding Bundle,4,151.49,605.96
+O11751,2025-05-25,C1168,Central,Home,Bedding Bundle,4,73.93,295.72
+O11764,2025-05-25,C1192,South,Electronics,Smart Watch,2,268.22,536.44
+O11790,2025-05-25,C1135,East,Sports,Dumbbell Pair,4,13.42,53.68
+O11703,2025-05-26,C1019,North,Home,Air Purifier,3,72.15,216.45
+O11735,2025-05-26,C1122,North,Electronics,4K Webcam,6,145.27,871.62
+O11741,2025-05-26,C1085,South,Sports,Yoga Mat,6,124.92,749.52
+O11784,2025-05-26,C1007,East,Apparel,Running Shoes,5,67.3,336.5
+O11799,2025-05-26,C1168,Central,Sports,Dumbbell Pair,5,82.21,411.05
+O11694,2025-05-27,C1158,West,Sports,Smart Jump Rope,2,136.63,273.26
+O11701,2025-05-27,C1168,Central,Sports,Smart Jump Rope,1,64.27,64.27
+O11724,2025-05-27,C1097,North,Electronics,4K Webcam,2,148.95,297.9
+O11744,2025-05-27,C1088,West,Beauty,Face Mask Pack,3,80.55,241.65
+O11757,2025-05-27,C1000,Central,Home,Cookware Set,3,58.06,174.18
+O11806,2025-05-27,C1197,North,Beauty,Hair Dryer,5,50.86,254.3
+O11672,2025-05-28,C1148,East,Beauty,Perfume 50ml,3,25.86,77.58
+O11726,2025-05-28,C1103,West,Apparel,Cotton T-Shirt,4,120.23,480.92
+O11788,2025-05-28,C1219,South,Apparel,Cotton T-Shirt,2,110.04,220.08
+O11795,2025-05-28,C1039,West,Home,Cookware Set,5,192.37,961.85
+O11683,2025-05-29,C1191,West,Electronics,Headphones Pro,5,162.23,811.15
+O11700,2025-05-29,C1136,West,Home,Bedding Bundle,6,40.28,241.68
+O11780,2025-05-29,C1078,Central,Apparel,Cotton T-Shirt,6,39.44,236.64
+O11696,2025-05-30,C1146,Central,Home,Cookware Set,4,198.18,792.72
+O11716,2025-05-30,C1179,East,Home,Cookware Set,2,75.73,151.46
+O11752,2025-05-30,C1147,Central,Apparel,Denim Jacket,2,56.02,112.04
+O11783,2025-05-30,C1081,South,Beauty,Lipstick Trio,2,27.12,54.24
+O11800,2025-05-30,C1058,South,Sports,Yoga Mat,1,139.06,139.06
+O11687,2025-05-31,C1064,North,Sports,Dumbbell Pair,5,34.73,173.65
+O11702,2025-05-31,C1117,South,Sports,Cycling Helmet,3,132.99,398.97
+O11708,2025-05-31,C1097,West,Sports,Trail Backpack,5,66.28,331.4
+O11773,2025-05-31,C1176,East,Beauty,Lipstick Trio,3,33.97,101.91
+O11847,2025-06-01,C1192,Central,Apparel,Running Shoes,5,94.91,474.55
+O11875,2025-06-01,C1188,Central,Sports,Trail Backpack,1,171.96,171.96
+O11878,2025-06-01,C1102,West,Electronics,Headphones Pro,2,125.53,251.06
+O11886,2025-06-01,C1078,West,Apparel,Denim Jacket,5,25.29,126.45
+O11896,2025-06-01,C1063,East,Beauty,Lipstick Trio,1,70.43,320.95
+O11919,2025-06-01,C1027,Central,Sports,Trail Backpack,4,46.89,187.56
+O11940,2025-06-01,C1002,South,Electronics,Bluetooth Speaker,1,246.02,246.02
+O11942,2025-06-01,C1027,West,Sports,Smart Jump Rope,2,49.03,98.06
+O11956,2025-06-01,C1213,Central,Apparel,Denim Jacket,1,112.52,112.52
+O11964,2025-06-01,C1115,West,Electronics,Headphones Pro,3,91.63,274.89
+O11965,2025-06-01,C1074,Central,Electronics,Smart Watch,1,152.02,152.02
+O11816,2025-06-02,C1074,Central,Electronics,Bluetooth Speaker,2,73.11,146.22
+O11857,2025-06-02,C1160,East,Apparel,Running Shoes,5,65.12,325.6
+O11828,2025-06-03,C1073,East,Home,Ceramic Mug Set,1,126.88,126.88
+O11832,2025-06-03,C1013,Central,Apparel,Running Shoes,1,137.19,137.19
+O11861,2025-06-03,C1174,West,Beauty,Vitamin C Serum,3,38.97,116.91
+O11908,2025-06-03,C1024,Central,Apparel,Wool Sweater,3,131.32,393.96
+O11924,2025-06-03,C1070,Central,Apparel,Running Shoes,6,50.94,305.64
+O11834,2025-06-04,C1076,Central,Home,Cookware Set,5,79.16,395.8
+O11877,2025-06-04,C1212,Central,Apparel,Denim Jacket,3,119.05,357.15
+O11887,2025-06-04,C1033,West,Beauty,Lipstick Trio,4,60.61,242.44
+O11927,2025-06-04,C1164,Central,Electronics,Bluetooth Speaker,5,248.31,1241.55
+O11851,2025-06-05,C1108,West,Sports,Smart Jump Rope,6,74.23,445.38
+O11863,2025-06-05,C1054,North,Beauty,Hair Dryer,1,62.88,62.88
+O11888,2025-06-05,C1088,East,Beauty,Vitamin C Serum,6,9.98,59.88
+O11907,2025-06-05,C1202,East,Beauty,Lipstick Trio,1,29.49,29.49
+O11945,2025-06-05,C1209,Central,Electronics,Bluetooth Speaker,1,269.65,269.65
+O11946,2025-06-05,C1019,West,Beauty,Vitamin C Serum,3,70.72,212.16
+O11952,2025-06-05,C1047,Central,Beauty,Vitamin C Serum,2,40.34,80.68
+O11815,2025-06-06,C1131,West,Electronics,USB-C Hub,3,257.39,772.17
+O11837,2025-06-06,C1121,South,Electronics,4K Webcam,4,181.69,726.76
+O11910,2025-06-06,C1067,West,Sports,Yoga Mat,3,90.06,270.18
+O11916,2025-06-06,C1193,North,Apparel,Running Shoes,2,135.14,270.28
+O11937,2025-06-06,C1211,North,Apparel,Running Shoes,6,39.27,235.62
+O11941,2025-06-06,C1054,North,Apparel,Running Shoes,1,134.37,134.37
+O11960,2025-06-06,C1037,West,Beauty,Lipstick Trio,4,22.78,91.12
+O11915,2025-06-07,C1079,West,Electronics,4K Webcam,1,133.21,133.21
+O11950,2025-06-07,C1081,East,Beauty,Hair Dryer,6,47.45,284.7
+O11859,2025-06-08,C1173,Central,Apparel,Yoga Pants,4,59.63,238.52
+O11929,2025-06-08,C1176,West,Electronics,Headphones Pro,3,49.08,147.24
+O11944,2025-06-08,C1023,North,Beauty,Hair Dryer,4,84.73,338.92
+O11841,2025-06-09,C1087,North,Apparel,Denim Jacket,4,90.58,362.32
+O11872,2025-06-09,C1216,South,Electronics,Smart Watch,5,75.76,378.8
+O11873,2025-06-09,C1014,West,Apparel,Cotton T-Shirt,5,96.55,482.75
+O11883,2025-06-09,C1202,North,Beauty,Lipstick Trio,2,79.35,158.7
+O11884,2025-06-09,C1104,North,Beauty,Vitamin C Serum,5,46.86,234.3
+O11903,2025-06-09,C1170,North,Home,Bedding Bundle,2,81.81,163.62
+O11921,2025-06-09,C1192,East,Beauty,Face Mask Pack,5,72.83,364.15
+O11812,2025-06-10,C1127,East,Electronics,USB-C Hub,5,213.25,1066.25
+O11838,2025-06-10,C1212,South,Electronics,Bluetooth Speaker,5,161.74,808.7
+O11922,2025-06-10,C1022,North,Apparel,Running Shoes,3,36.51,109.53
+O11842,2025-06-11,C1147,North,Sports,Smart Jump Rope,5,112.06,560.3
+O11850,2025-06-11,C1210,North,Electronics,4K Webcam,2,210.73,421.46
+O11858,2025-06-11,C1210,West,Sports,Trail Backpack,4,26.44,105.76
+O11862,2025-06-11,C1209,East,Electronics,Headphones Pro,1,214.57,214.57
+O11867,2025-06-11,C1116,South,Beauty,Hair Dryer,3,27.44,82.32
+O11880,2025-06-11,C1024,West,Sports,Trail Backpack,2,91.93,183.86
+O11807,2025-06-12,C1107,Central,Sports,Dumbbell Pair,4,128.73,514.92
+O11827,2025-06-12,C1153,West,Electronics,Bluetooth Speaker,4,126.04,504.16
+O11833,2025-06-12,C1091,South,Electronics,Bluetooth Speaker,3,207.8,623.4
+O11839,2025-06-12,C1122,South,Home,Ceramic Mug Set,4,30.0,120.0
+O11871,2025-06-12,C1211,West,Electronics,Bluetooth Speaker,1,105.11,105.11
+O11876,2025-06-12,C1126,East,Beauty,Lipstick Trio,6,41.36,248.16
+O11947,2025-06-12,C1096,North,Beauty,Hair Dryer,1,48.82,48.82
+O11824,2025-06-13,C1095,South,Sports,Smart Jump Rope,1,163.6,163.6
+O11829,2025-06-13,C1047,North,Home,Ceramic Mug Set,1,199.89,199.89
+O11870,2025-06-13,C1121,West,Apparel,Yoga Pants,4,108.43,433.72
+O11825,2025-06-14,C1035,East,Home,Air Purifier,4,43.37,173.48
+O11957,2025-06-14,C1198,North,Apparel,Wool Sweater,2,107.78,215.56
+O11846,2025-06-15,C1155,North,Apparel,Yoga Pants,6,89.04,534.24
+O11881,2025-06-15,C1192,North,Apparel,Denim Jacket,3,85.39,256.17
+O11894,2025-06-15,C1010,Central,Sports,Dumbbell Pair,2,85.42,170.84
+O11933,2025-06-15,C1106,North,Beauty,Perfume 50ml,6,70.36,422.16
+O11935,2025-06-15,C1143,North,Beauty,Hair Dryer,4,35.79,143.16
+O11938,2025-06-15,C1170,West,Beauty,Perfume 50ml,1,39.36,39.36
+O11822,2025-06-16,C1164,North,Beauty,Perfume 50ml,1,9.6,9.6
+O11848,2025-06-16,C1040,Central,Sports,Trail Backpack,3,46.63,139.89
+O11882,2025-06-16,C1167,West,Beauty,Lipstick Trio,2,54.44,108.88
+O11932,2025-06-16,C1142,Central,Electronics,Headphones Pro,2,308.3,616.6
+O11943,2025-06-16,C1195,Central,Sports,Yoga Mat,1,23.97,23.97
+O11961,2025-06-16,C1042,North,Electronics,Headphones Pro,1,274.06,274.06
+O11843,2025-06-17,C1073,South,Sports,Dumbbell Pair,6,80.81,484.86
+O11869,2025-06-17,C1129,West,Beauty,Hair Dryer,6,25.08,150.48
+O11891,2025-06-17,C1116,East,Beauty,Perfume 50ml,6,12.82,76.92
+O11959,2025-06-17,C1216,South,Home,LED Lamp,2,160.89,321.78
+O11818,2025-06-18,C1152,West,Sports,Smart Jump Rope,2,148.89,297.78
+O11821,2025-06-18,C1075,West,Electronics,Bluetooth Speaker,4,121.98,487.92
+O11835,2025-06-18,C1049,North,Beauty,Lipstick Trio,3,35.34,106.02
+O11852,2025-06-18,C1193,West,Sports,Dumbbell Pair,2,137.08,274.16
+O11868,2025-06-18,C1201,North,Beauty,Vitamin C Serum,4,42.84,171.36
+O11902,2025-06-18,C1177,East,Electronics,Smart Watch,4,63.09,252.36
+O11962,2025-06-18,C1095,South,Home,Ceramic Mug Set,5,77.79,388.95
+O11809,2025-06-19,C1035,East,Beauty,Hair Dryer,6,22.01,132.06
+O11892,2025-06-19,C1074,Central,Electronics,4K Webcam,6,104.6,627.6
+O11897,2025-06-19,C1031,East,Beauty,Face Mask Pack,2,50.73,101.46
+O11904,2025-06-19,C1064,East,Electronics,Bluetooth Speaker,2,130.7,261.4
+O11810,2025-06-20,C1111,North,Beauty,Lipstick Trio,3,21.33,63.99
+O11811,2025-06-20,C1151,East,Beauty,Hair Dryer,2,59.45,118.9
+O11860,2025-06-20,C1196,West,Electronics,Smart Watch,5,295.08,1475.4
+O11954,2025-06-20,C1135,West,Apparel,Running Shoes,2,135.86,271.72
+O11826,2025-06-21,C1075,West,Beauty,Lipstick Trio,2,35.21,70.42
+O11845,2025-06-21,C1089,Central,Sports,Trail Backpack,4,94.37,377.48
+O11864,2025-06-21,C1069,West,Home,Ceramic Mug Set,4,206.73,826.92
+O11874,2025-06-21,C1159,West,Sports,Trail Backpack,1,153.15,153.15
+O11885,2025-06-21,C1036,East,Apparel,Denim Jacket,3,113.31,339.93
+O11898,2025-06-21,C1060,South,Electronics,USB-C Hub,1,46.48,46.48
+O11914,2025-06-21,C1211,North,Beauty,Vitamin C Serum,3,42.35,127.05
+O11831,2025-06-22,C1174,East,Apparel,Yoga Pants,3,104.05,312.15
+O11901,2025-06-22,C1111,North,Beauty,Lipstick Trio,1,87.74,87.74
+O11953,2025-06-22,C1122,North,Sports,Trail Backpack,1,161.92,161.92
+O11808,2025-06-23,C1038,West,Sports,Dumbbell Pair,5,14.79,73.95
+O11917,2025-06-23,C1089,West,Apparel,Wool Sweater,6,64.28,385.68
+O11814,2025-06-24,C1206,Central,Electronics,USB-C Hub,4,107.91,431.64
+O11854,2025-06-24,C1146,North,Sports,Dumbbell Pair,5,32.37,161.85
+O11899,2025-06-24,C1011,West,Beauty,Lipstick Trio,4,71.41,285.64
+O11911,2025-06-24,C1044,South,Beauty,Vitamin C Serum,1,45.58,45.58
+O11948,2025-06-24,C1094,East,Sports,Cycling Helmet,2,85.1,170.2
+O11963,2025-06-24,C1145,Central,Electronics,USB-C Hub,5,42.2,211.0
+O11817,2025-06-25,C1142,Central,Sports,Yoga Mat,1,99.37,99.37
+O11830,2025-06-25,C1164,Central,Electronics,USB-C Hub,2,298.48,596.96
+O11849,2025-06-25,C1137,North,Beauty,Perfume 50ml,1,25.21,25.21
+O11856,2025-06-25,C1112,North,Apparel,Wool Sweater,1,131.58,131.58
+O11906,2025-06-25,C1000,South,Sports,Yoga Mat,6,112.21,673.26
+O11930,2025-06-25,C1039,East,Electronics,4K Webcam,4,253.34,1013.36
+O11813,2025-06-26,C1129,East,Sports,Trail Backpack,6,97.52,585.12
+O11819,2025-06-26,C1003,North,Home,Air Purifier,5,67.31,336.55
+O11840,2025-06-26,C1016,East,Home,LED Lamp,4,108.54,434.16
+O11853,2025-06-26,C1002,South,Electronics,Bluetooth Speaker,2,75.43,150.86
+O11865,2025-06-26,C1126,West,Electronics,4K Webcam,5,104.38,521.9
+O11879,2025-06-26,C1034,North,Apparel,Cotton T-Shirt,2,18.97,37.94
+O11909,2025-06-26,C1083,East,Apparel,Yoga Pants,6,83.62,501.72
+O11920,2025-06-26,C1013,East,Home,Bedding Bundle,5,49.11,245.55
+O11844,2025-06-27,C1185,West,Home,Cookware Set,3,123.34,370.02
+O11925,2025-06-27,C1011,South,Beauty,Perfume 50ml,1,9.5,9.5
+O11928,2025-06-27,C1154,North,Beauty,Vitamin C Serum,1,16.61,16.61
+O11931,2025-06-27,C1093,North,Sports,Yoga Mat,6,118.87,713.22
+O11949,2025-06-27,C1031,East,Beauty,Face Mask Pack,4,10.24,40.96
+O11820,2025-06-28,C1091,South,Electronics,Smart Watch,1,230.3,230.3
+O11866,2025-06-28,C1157,Central,Home,Bedding Bundle,6,133.93,803.58
+O11895,2025-06-28,C1042,South,Apparel,Cotton T-Shirt,2,80.97,517.84
+O11918,2025-06-28,C1130,East,Apparel,Denim Jacket,3,134.55,403.65
+O11923,2025-06-28,C1059,East,Electronics,4K Webcam,4,256.75,1027.0
+O11926,2025-06-28,C1181,West,Electronics,Smart Watch,3,127.08,381.24
+O11936,2025-06-28,C1008,North,Electronics,Smart Watch,3,193.17,579.51
+O11939,2025-06-28,C1093,South,Electronics,USB-C Hub,4,231.03,924.12
+O11951,2025-06-28,C1117,South,Apparel,Yoga Pants,1,126.08,126.08
+O11855,2025-06-29,C1054,West,Sports,Trail Backpack,5,67.06,335.3
+O11890,2025-06-29,C1122,Central,Apparel,Wool Sweater,5,139.17,695.85
+O11905,2025-06-29,C1004,South,Sports,Trail Backpack,4,35.18,140.72
+O11912,2025-06-29,C1136,East,Apparel,Yoga Pants,6,93.39,560.34
+O11934,2025-06-29,C1152,Central,Beauty,Vitamin C Serum,5,88.03,440.15
+O11958,2025-06-29,C1181,East,Home,Ceramic Mug Set,6,110.05,660.3
+O11823,2025-06-30,C1064,South,Electronics,Headphones Pro,6,250.03,1500.18
+O11836,2025-06-30,C1046,West,Sports,Dumbbell Pair,4,120.24,480.96
+O11889,2025-06-30,C1215,North,Sports,Smart Jump Rope,3,30.55,91.65
+O11893,2025-06-30,C1051,West,Sports,Dumbbell Pair,1,140.37,140.37
+O11900,2025-06-30,C1122,East,Electronics,4K Webcam,6,134.31,805.86
+O11913,2025-06-30,C1066,East,Electronics,USB-C Hub,6,160.23,961.38
+O11955,2025-06-30,C1100,Central,Sports,Cycling Helmet,5,98.86,494.3
+O11994,2025-07-01,C1043,South,Apparel,Running Shoes,4,66.4,265.6
+O12000,2025-07-01,C1118,South,Electronics,USB-C Hub,4,283.69,4512.59
+O12020,2025-07-01,C1080,East,Home,Ceramic Mug Set,6,189.56,1137.36
+O12025,2025-07-01,C1178,Central,Electronics,4K Webcam,4,270.26,1081.04
+O12042,2025-07-01,C1102,East,Home,Bedding Bundle,1,177.95,177.95
+O12046,2025-07-01,C1101,North,Electronics,Bluetooth Speaker,2,209.35,418.7
+O12068,2025-07-01,C1150,West,Home,Air Purifier,2,129.19,258.38
+O12097,2025-07-01,C1110,West,Beauty,Vitamin C Serum,5,16.22,81.1
+O12134,2025-07-01,C1216,East,Electronics,Bluetooth Speaker,5,208.13,1040.65
+O11974,2025-07-02,C1044,South,Electronics,Bluetooth Speaker,3,286.99,860.97
+O12014,2025-07-02,C1121,South,Home,LED Lamp,6,123.51,741.06
+O12040,2025-07-02,C1096,West,Apparel,Cotton T-Shirt,2,48.28,96.56
+O12103,2025-07-02,C1113,East,Beauty,Hair Dryer,3,36.05,108.15
+O12127,2025-07-02,C1076,East,Apparel,Running Shoes,4,106.27,425.08
+O11987,2025-07-03,C1060,East,Home,Cookware Set,5,168.25,841.25
+O12005,2025-07-03,C1126,Central,Home,Cookware Set,1,40.02,40.02
+O12022,2025-07-03,C1041,Central,Sports,Cycling Helmet,6,22.28,133.68
+O12023,2025-07-03,C1145,Central,Electronics,USB-C Hub,2,304.18,608.36
+O12101,2025-07-03,C1048,South,Apparel,Cotton T-Shirt,2,37.8,75.6
+O12115,2025-07-03,C1115,West,Electronics,Headphones Pro,3,212.46,637.38
+O12118,2025-07-03,C1012,West,Beauty,Perfume 50ml,6,52.83,316.98
+O11968,2025-07-04,C1056,Central,Home,LED Lamp,1,165.71,165.71
+O11989,2025-07-04,C1158,North,Sports,Dumbbell Pair,2,84.24,168.48
+O11993,2025-07-04,C1090,West,Home,Air Purifier,5,54.52,272.6
+O12030,2025-07-04,C1217,East,Apparel,Cotton T-Shirt,3,80.96,242.88
+O12130,2025-07-04,C1099,Central,Sports,Cycling Helmet,5,105.28,526.4
+O12002,2025-07-05,C1183,North,Electronics,Headphones Pro,6,302.32,1813.92
+O12008,2025-07-05,C1145,North,Electronics,Smart Watch,3,284.76,854.28
+O12039,2025-07-05,C1117,East,Home,Ceramic Mug Set,6,139.33,835.98
+O12050,2025-07-05,C1103,North,Sports,Dumbbell Pair,1,112.71,112.71
+O12051,2025-07-05,C1185,North,Electronics,Headphones Pro,1,121.09,121.09
+O12108,2025-07-05,C1069,North,Apparel,Running Shoes,1,19.7,19.7
+O12121,2025-07-05,C1098,West,Sports,Cycling Helmet,2,108.42,216.84
+O12124,2025-07-05,C1014,East,Electronics,Headphones Pro,4,186.66,746.64
+O11973,2025-07-06,C1042,South,Electronics,Smart Watch,1,192.78,192.78
+O12049,2025-07-06,C1206,East,Beauty,Perfume 50ml,2,17.96,35.92
+O12054,2025-07-06,C1212,South,Apparel,Denim Jacket,3,56.19,168.57
+O12061,2025-07-06,C1218,East,Sports,Yoga Mat,5,62.11,310.55
+O12082,2025-07-06,C1189,South,Home,Air Purifier,5,191.92,959.6
+O12100,2025-07-06,C1136,East,Sports,Smart Jump Rope,6,168.75,1012.5
+O12114,2025-07-06,C1149,Central,Apparel,Denim Jacket,2,136.92,273.84
+O12116,2025-07-06,C1163,South,Apparel,Denim Jacket,2,136.52,273.04
+O12138,2025-07-06,C1214,West,Apparel,Wool Sweater,1,60.07,60.07
+O11992,2025-07-07,C1163,East,Electronics,4K Webcam,3,151.41,454.23
+O12001,2025-07-07,C1050,West,Apparel,Running Shoes,4,118.27,473.08
+O12052,2025-07-07,C1147,West,Home,Ceramic Mug Set,1,132.8,132.8
+O12136,2025-07-07,C1185,South,Home,Air Purifier,5,218.69,4992.63
+O11977,2025-07-08,C1041,East,Sports,Smart Jump Rope,5,138.85,694.25
+O11982,2025-07-08,C1032,West,Sports,Yoga Mat,5,92.91,464.55
+O12092,2025-07-08,C1078,West,Electronics,Bluetooth Speaker,5,163.21,816.05
+O12096,2025-07-08,C1177,West,Sports,Cycling Helmet,4,43.2,172.8
+O12141,2025-07-08,C1185,South,Home,Bedding Bundle,3,187.2,561.6
+O12142,2025-07-08,C1211,Central,Apparel,Wool Sweater,1,77.82,77.82
+O11971,2025-07-09,C1160,Central,Home,Ceramic Mug Set,4,80.74,322.96
+O12064,2025-07-09,C1049,East,Home,Air Purifier,4,53.29,213.16
+O12085,2025-07-09,C1151,South,Apparel,Wool Sweater,3,133.44,400.32
+O12123,2025-07-09,C1070,North,Beauty,Hair Dryer,3,16.19,48.57
+O12125,2025-07-09,C1131,Central,Electronics,USB-C Hub,4,138.81,555.24
+O12038,2025-07-10,C1168,South,Home,Bedding Bundle,6,21.17,127.02
+O11990,2025-07-11,C1201,East,Apparel,Running Shoes,4,98.19,392.76
+O12053,2025-07-11,C1098,East,Home,Ceramic Mug Set,6,26.63,159.78
+O12067,2025-07-11,C1030,Central,Beauty,Vitamin C Serum,1,73.7,73.7
+O12074,2025-07-11,C1141,East,Apparel,Cotton T-Shirt,1,122.02,122.02
+O12095,2025-07-11,C1126,East,Home,Cookware Set,5,197.03,985.15
+O12107,2025-07-11,C1128,East,Electronics,USB-C Hub,1,98.05,98.05
+O12132,2025-07-11,C1160,Central,Electronics,4K Webcam,3,179.51,538.53
+O11985,2025-07-12,C1053,South,Apparel,Running Shoes,1,103.14,338.53
+O12041,2025-07-12,C1178,West,Electronics,Smart Watch,3,107.84,323.52
+O12043,2025-07-12,C1182,West,Sports,Smart Jump Rope,2,53.79,107.58
+O12076,2025-07-12,C1075,West,Apparel,Cotton T-Shirt,3,128.12,384.36
+O12090,2025-07-12,C1006,North,Beauty,Lipstick Trio,4,36.97,147.88
+O11999,2025-07-13,C1175,West,Electronics,USB-C Hub,1,300.89,300.89
+O12007,2025-07-13,C1114,Central,Electronics,USB-C Hub,2,101.33,202.66
+O12012,2025-07-13,C1192,West,Apparel,Wool Sweater,5,80.32,401.6
+O12013,2025-07-13,C1207,North,Home,Cookware Set,3,46.27,138.81
+O12048,2025-07-13,C1118,West,Sports,Smart Jump Rope,6,157.35,944.1
+O12075,2025-07-13,C1116,South,Sports,Yoga Mat,3,111.79,335.37
+O12099,2025-07-13,C1117,West,Home,LED Lamp,1,46.67,46.67
+O12106,2025-07-13,C1076,West,Beauty,Lipstick Trio,2,65.39,130.78
+O11970,2025-07-14,C1115,West,Apparel,Running Shoes,6,136.87,821.22
+O12016,2025-07-14,C1062,South,Home,Cookware Set,4,65.58,262.32
+O12078,2025-07-14,C1104,South,Sports,Smart Jump Rope,3,147.06,441.18
+O12089,2025-07-14,C1002,East,Beauty,Vitamin C Serum,2,76.91,153.82
+O12113,2025-07-14,C1111,East,Sports,Trail Backpack,3,36.01,108.03
+O12137,2025-07-14,C1165,South,Sports,Trail Backpack,6,29.81,178.86
+O12006,2025-07-15,C1197,East,Sports,Smart Jump Rope,2,106.14,212.28
+O12027,2025-07-15,C1094,East,Sports,Cycling Helmet,4,149.68,598.72
+O12083,2025-07-15,C1145,West,Electronics,Smart Watch,3,77.87,233.61
+O12135,2025-07-15,C1093,North,Apparel,Cotton T-Shirt,2,108.01,216.02
+O11980,2025-07-16,C1150,East,Sports,Smart Jump Rope,2,45.28,90.56
+O11988,2025-07-16,C1126,West,Home,Bedding Bundle,1,213.83,213.83
+O12003,2025-07-16,C1099,Central,Beauty,Hair Dryer,3,24.12,72.36
+O12031,2025-07-16,C1153,South,Sports,Dumbbell Pair,6,19.79,118.74
+O12056,2025-07-16,C1062,North,Sports,Smart Jump Rope,1,12.72,12.72
+O12059,2025-07-16,C1089,North,Sports,Trail Backpack,4,40.49,161.96
+O12088,2025-07-16,C1179,West,Beauty,Face Mask Pack,2,20.25,40.5
+O12091,2025-07-16,C1080,West,Home,Ceramic Mug Set,6,155.88,935.28
+O12080,2025-07-17,C1084,North,Home,Air Purifier,2,201.44,402.88
+O12081,2025-07-17,C1022,West,Beauty,Lipstick Trio,1,38.42,38.42
+O12086,2025-07-17,C1142,North,Electronics,Bluetooth Speaker,3,249.21,747.63
+O12102,2025-07-17,C1155,North,Apparel,Yoga Pants,3,41.55,124.65
+O12111,2025-07-17,C1150,Central,Beauty,Vitamin C Serum,3,60.95,182.85
+O12117,2025-07-17,C1032,South,Home,Cookware Set,6,118.34,710.04
+O12015,2025-07-18,C1074,South,Sports,Yoga Mat,1,153.33,153.33
+O12021,2025-07-18,C1179,North,Electronics,Bluetooth Speaker,5,78.65,393.25
+O12055,2025-07-18,C1102,South,Electronics,4K Webcam,4,318.13,1272.52
+O12126,2025-07-18,C1004,Central,Sports,Cycling Helmet,3,80.3,240.9
+O12128,2025-07-18,C1136,South,Apparel,Denim Jacket,5,22.6,113.0
+O11981,2025-07-19,C1114,East,Home,Ceramic Mug Set,1,139.06,139.06
+O12010,2025-07-19,C1213,North,Home,Cookware Set,6,98.16,588.96
+O12119,2025-07-19,C1069,West,Electronics,Smart Watch,6,242.53,1455.18
+O12004,2025-07-20,C1159,North,Home,Cookware Set,4,104.4,417.6
+O12018,2025-07-20,C1130,Central,Apparel,Denim Jacket,4,122.2,2217.05
+O12036,2025-07-20,C1014,South,Apparel,Wool Sweater,4,16.94,67.76
+O12071,2025-07-20,C1076,East,Sports,Dumbbell Pair,2,168.67,337.34
+O12084,2025-07-20,C1110,North,Sports,Trail Backpack,2,19.0,38.0
+O11995,2025-07-21,C1043,West,Apparel,Running Shoes,1,86.67,86.67
+O12011,2025-07-21,C1024,East,Sports,Dumbbell Pair,4,154.2,616.8
+O12029,2025-07-21,C1164,East,Apparel,Cotton T-Shirt,4,28.96,115.84
+O12032,2025-07-21,C1219,North,Beauty,Hair Dryer,1,59.59,59.59
+O12037,2025-07-21,C1164,East,Beauty,Lipstick Trio,6,34.74,208.44
+O12094,2025-07-21,C1101,West,Electronics,Bluetooth Speaker,6,168.87,1013.22
+O12129,2025-07-21,C1155,West,Electronics,4K Webcam,3,249.08,747.24
+O11976,2025-07-22,C1057,West,Home,Air Purifier,1,217.86,217.86
+O12028,2025-07-22,C1207,North,Sports,Smart Jump Rope,2,142.33,284.66
+O12069,2025-07-22,C1160,North,Beauty,Lipstick Trio,6,75.3,451.8
+O12098,2025-07-22,C1144,West,Apparel,Denim Jacket,2,32.96,65.92
+O12026,2025-07-23,C1198,Central,Sports,Dumbbell Pair,1,119.48,459.62
+O12104,2025-07-23,C1201,East,Beauty,Perfume 50ml,6,26.13,156.78
+O12112,2025-07-23,C1008,Central,Beauty,Perfume 50ml,5,14.35,71.75
+O11972,2025-07-24,C1093,West,Home,Air Purifier,4,129.23,516.92
+O11978,2025-07-24,C1165,South,Apparel,Wool Sweater,2,31.53,63.06
+O11984,2025-07-24,C1068,East,Sports,Cycling Helmet,1,38.6,38.6
+O11997,2025-07-24,C1147,South,Apparel,Cotton T-Shirt,4,95.88,383.52
+O12065,2025-07-24,C1024,East,Electronics,4K Webcam,1,196.34,196.34
+O12073,2025-07-24,C1161,East,Sports,Dumbbell Pair,1,102.86,102.86
+O12079,2025-07-24,C1189,Central,Apparel,Running Shoes,6,61.99,371.94
+O11979,2025-07-25,C1080,Central,Electronics,Smart Watch,3,250.74,752.22
+O12019,2025-07-25,C1106,South,Beauty,Hair Dryer,2,75.77,151.54
+O12033,2025-07-25,C1076,Central,Beauty,Lipstick Trio,4,53.12,212.48
+O12044,2025-07-25,C1135,West,Beauty,Lipstick Trio,2,41.07,82.14
+O12057,2025-07-25,C1187,East,Beauty,Perfume 50ml,4,35.32,141.28
+O12077,2025-07-25,C1099,North,Electronics,4K Webcam,6,289.68,1738.08
+O12131,2025-07-25,C1076,Central,Home,Bedding Bundle,1,112.81,112.81
+O12140,2025-07-25,C1097,East,Home,Air Purifier,5,38.07,190.35
+O11975,2025-07-26,C1166,East,Home,Ceramic Mug Set,2,53.55,107.1
+O11991,2025-07-26,C1103,South,Sports,Smart Jump Rope,2,85.46,170.92
+O12024,2025-07-26,C1023,West,Apparel,Wool Sweater,1,67.33,67.33
+O12063,2025-07-26,C1008,Central,Home,Air Purifier,1,84.27,84.27
+O12093,2025-07-26,C1119,Central,Sports,Trail Backpack,1,28.31,28.31
+O12110,2025-07-26,C1103,East,Electronics,Headphones Pro,2,237.84,475.68
+O12060,2025-07-27,C1213,Central,Apparel,Wool Sweater,1,110.22,110.22
+O12087,2025-07-27,C1195,East,Sports,Yoga Mat,6,59.61,357.66
+O12109,2025-07-27,C1212,South,Beauty,Face Mask Pack,3,38.44,115.32
+O12139,2025-07-27,C1168,North,Home,Bedding Bundle,2,58.49,116.98
+O11966,2025-07-28,C1206,West,Apparel,Denim Jacket,2,72.35,144.7
+O12133,2025-07-28,C1011,South,Electronics,Smart Watch,6,315.13,1890.78
+O11969,2025-07-29,C1210,West,Apparel,Denim Jacket,4,138.91,555.64
+O11983,2025-07-29,C1179,North,Home,Cookware Set,3,145.91,437.73
+O12017,2025-07-29,C1140,South,Electronics,USB-C Hub,4,220.49,881.96
+O12035,2025-07-29,C1219,North,Home,Air Purifier,1,207.41,207.41
+O12045,2025-07-29,C1044,South,Home,Bedding Bundle,1,133.39,133.39
+O12047,2025-07-29,C1168,South,Beauty,Perfume 50ml,5,58.04,290.2
+O12070,2025-07-29,C1177,West,Beauty,Perfume 50ml,5,65.22,326.1
+O12120,2025-07-29,C1061,North,Electronics,Bluetooth Speaker,5,159.95,799.75
+O11986,2025-07-30,C1163,South,Electronics,4K Webcam,6,69.42,416.52
+O12066,2025-07-30,C1165,West,Beauty,Hair Dryer,3,28.41,85.23
+O12105,2025-07-30,C1115,West,Apparel,Denim Jacket,6,111.68,670.08
+O11967,2025-07-31,C1189,West,Apparel,Yoga Pants,3,69.15,207.45
+O11996,2025-07-31,C1110,South,Electronics,Smart Watch,4,151.58,606.32
+O11998,2025-07-31,C1097,North,Apparel,Running Shoes,2,37.2,74.4
+O12009,2025-07-31,C1128,East,Home,Cookware Set,2,161.22,1295.15
+O12034,2025-07-31,C1164,West,Home,Air Purifier,6,123.27,739.62
+O12058,2025-07-31,C1049,West,Electronics,Bluetooth Speaker,2,262.71,525.42
+O12062,2025-07-31,C1032,South,Home,Cookware Set,3,74.19,222.57
+O12072,2025-07-31,C1123,North,Electronics,4K Webcam,5,292.0,1460.0
+O12122,2025-07-31,C1127,Central,Apparel,Cotton T-Shirt,1,59.54,59.54
+O12177,2025-08-01,C1190,East,Home,Bedding Bundle,1,213.75,213.75
+O12181,2025-08-01,C1149,East,Sports,Cycling Helmet,5,158.97,794.85
+O12187,2025-08-01,C1212,South,Electronics,Smart Watch,5,160.89,804.45
+O12145,2025-08-02,C1191,South,Home,Ceramic Mug Set,5,195.71,978.55
+O12154,2025-08-02,C1164,North,Electronics,Bluetooth Speaker,3,135.27,405.81
+O12167,2025-08-02,C1065,Central,Home,Air Purifier,2,74.69,149.38
+O12214,2025-08-02,C1111,West,Home,Bedding Bundle,1,129.1,129.1
+O12223,2025-08-02,C1127,East,Beauty,Face Mask Pack,3,53.44,160.32
+O12250,2025-08-02,C1116,South,Home,Ceramic Mug Set,2,54.82,109.64
+O12257,2025-08-02,C1199,East,Apparel,Denim Jacket,3,136.4,409.2
+O12183,2025-08-03,C1110,West,Electronics,4K Webcam,4,310.21,1240.84
+O12253,2025-08-03,C1137,South,Apparel,Denim Jacket,5,99.46,497.3
+O12153,2025-08-04,C1215,South,Sports,Dumbbell Pair,2,51.67,103.34
+O12166,2025-08-04,C1141,North,Beauty,Vitamin C Serum,4,21.58,86.32
+O12188,2025-08-04,C1065,East,Apparel,Running Shoes,6,51.16,306.96
+O12228,2025-08-04,C1160,East,Beauty,Perfume 50ml,3,88.46,265.38
+O12180,2025-08-05,C1029,East,Home,Cookware Set,6,157.33,943.98
+O12224,2025-08-05,C1072,North,Sports,Yoga Mat,6,53.92,323.52
+O12234,2025-08-05,C1046,South,Apparel,Denim Jacket,5,30.21,151.05
+O12267,2025-08-05,C1035,West,Beauty,Lipstick Trio,3,18.09,54.27
+O12268,2025-08-05,C1049,North,Sports,Trail Backpack,6,60.06,360.36
+O12190,2025-08-06,C1096,South,Apparel,Running Shoes,1,54.94,54.94
+O12205,2025-08-06,C1197,North,Electronics,Headphones Pro,2,46.47,92.94
+O12241,2025-08-06,C1130,Central,Home,Cookware Set,5,166.55,832.75
+O12272,2025-08-06,C1100,East,Apparel,Cotton T-Shirt,1,49.35,49.35
+O12175,2025-08-07,C1149,East,Home,Ceramic Mug Set,4,96.75,387.0
+O12186,2025-08-07,C1047,South,Sports,Dumbbell Pair,2,130.73,810.45
+O12192,2025-08-07,C1187,Central,Electronics,Smart Watch,2,219.69,439.38
+O12201,2025-08-07,C1140,South,Electronics,Bluetooth Speaker,4,62.9,251.6
+O12211,2025-08-07,C1153,North,Beauty,Vitamin C Serum,5,63.92,319.6
+O12247,2025-08-08,C1143,North,Home,LED Lamp,4,83.67,334.68
+O12258,2025-08-08,C1158,South,Electronics,Smart Watch,2,52.62,105.24
+O12155,2025-08-09,C1094,Central,Sports,Cycling Helmet,5,150.12,750.6
+O12165,2025-08-09,C1156,North,Electronics,Bluetooth Speaker,6,217.01,1302.06
+O12227,2025-08-09,C1091,West,Home,Cookware Set,6,113.31,679.86
+O12173,2025-08-10,C1103,North,Home,Bedding Bundle,6,110.47,662.82
+O12207,2025-08-10,C1113,West,Sports,Dumbbell Pair,1,111.48,111.48
+O12215,2025-08-10,C1181,Central,Sports,Dumbbell Pair,1,13.75,13.75
+O12217,2025-08-10,C1216,South,Electronics,USB-C Hub,5,319.79,1598.95
+O12221,2025-08-10,C1033,Central,Home,Cookware Set,6,206.57,1239.42
+O12255,2025-08-10,C1118,Central,Electronics,USB-C Hub,2,67.78,135.56
+O12280,2025-08-10,C1013,West,Home,LED Lamp,4,195.44,781.76
+O12152,2025-08-11,C1157,West,Beauty,Hair Dryer,5,33.93,169.65
+O12218,2025-08-11,C1108,North,Home,Bedding Bundle,6,72.23,433.38
+O12251,2025-08-11,C1072,Central,Home,Air Purifier,6,194.62,1167.72
+O12262,2025-08-11,C1112,East,Apparel,Cotton T-Shirt,4,73.59,294.36
+O12276,2025-08-11,C1085,North,Home,Cookware Set,6,102.66,615.96
+O12282,2025-08-11,C1101,West,Apparel,Wool Sweater,6,34.51,207.06
+O12146,2025-08-12,C1155,West,Beauty,Perfume 50ml,1,12.76,12.76
+O12236,2025-08-12,C1026,North,Electronics,Bluetooth Speaker,1,50.92,50.92
+O12244,2025-08-12,C1078,North,Sports,Smart Jump Rope,1,94.82,94.82
+O12260,2025-08-12,C1153,East,Apparel,Denim Jacket,3,104.74,314.22
+O12261,2025-08-12,C1055,South,Electronics,USB-C Hub,5,319.3,1596.5
+O12176,2025-08-13,C1067,North,Beauty,Perfume 50ml,6,22.98,137.88
+O12219,2025-08-13,C1082,West,Beauty,Perfume 50ml,6,16.17,97.02
+O12230,2025-08-13,C1121,North,Electronics,USB-C Hub,2,149.12,298.24
+O12170,2025-08-14,C1019,North,Electronics,4K Webcam,2,156.37,312.74
+O12172,2025-08-14,C1107,West,Apparel,Running Shoes,5,19.95,99.75
+O12213,2025-08-14,C1168,South,Sports,Yoga Mat,1,166.16,166.16
+O12222,2025-08-14,C1130,East,Beauty,Hair Dryer,3,71.35,214.05
+O12246,2025-08-14,C1059,West,Apparel,Yoga Pants,5,68.64,343.2
+O12265,2025-08-14,C1204,Central,Apparel,Cotton T-Shirt,5,25.82,129.1
+O12184,2025-08-15,C1157,West,Sports,Cycling Helmet,2,25.04,50.08
+O12243,2025-08-15,C1061,West,Sports,Smart Jump Rope,1,164.02,164.02
+O12252,2025-08-15,C1195,South,Electronics,USB-C Hub,2,273.55,547.1
+O12266,2025-08-15,C1161,West,Electronics,Smart Watch,2,108.85,217.7
+O12160,2025-08-16,C1053,North,Beauty,Hair Dryer,1,34.18,34.18
+O12164,2025-08-16,C1099,South,Sports,Cycling Helmet,4,76.56,306.24
+O12200,2025-08-16,C1038,East,Sports,Trail Backpack,6,178.3,1069.8
+O12273,2025-08-16,C1071,East,Apparel,Wool Sweater,4,124.6,498.4
+O12204,2025-08-17,C1177,West,Beauty,Vitamin C Serum,3,16.32,48.96
+O12216,2025-08-17,C1106,West,Electronics,Headphones Pro,1,277.56,277.56
+O12168,2025-08-18,C1170,South,Apparel,Wool Sweater,4,106.99,427.96
+O12191,2025-08-18,C1057,Central,Electronics,Headphones Pro,6,246.96,1481.76
+O12195,2025-08-18,C1092,South,Beauty,Face Mask Pack,6,27.89,167.34
+O12233,2025-08-18,C1120,West,Beauty,Perfume 50ml,5,70.3,351.5
+O12269,2025-08-19,C1038,South,Electronics,Headphones Pro,6,108.56,651.36
+O12278,2025-08-19,C1111,East,Sports,Cycling Helmet,5,24.26,121.3
+O12235,2025-08-20,C1076,North,Sports,Dumbbell Pair,3,44.36,133.08
+O12263,2025-08-20,C1026,North,Apparel,Wool Sweater,1,29.78,29.78
+O12270,2025-08-20,C1122,Central,Electronics,Smart Watch,2,112.7,225.4
+O12274,2025-08-20,C1105,East,Home,Ceramic Mug Set,2,154.53,309.06
+O12163,2025-08-21,C1137,South,Apparel,Denim Jacket,2,61.99,123.98
+O12185,2025-08-21,C1036,West,Sports,Trail Backpack,4,119.91,479.64
+O12197,2025-08-21,C1158,West,Sports,Yoga Mat,3,53.38,160.14
+O12245,2025-08-21,C1076,East,Sports,Trail Backpack,2,84.23,168.46
+O12259,2025-08-21,C1025,West,Beauty,Perfume 50ml,4,9.78,39.12
+O12264,2025-08-21,C1107,North,Beauty,Face Mask Pack,4,36.26,145.04
+O12148,2025-08-22,C1161,East,Beauty,Vitamin C Serum,2,17.39,34.78
+O12161,2025-08-22,C1026,Central,Home,Bedding Bundle,4,52.03,208.12
+O12202,2025-08-22,C1105,North,Home,LED Lamp,2,129.71,259.42
+O12225,2025-08-22,C1017,West,Electronics,Smart Watch,1,297.62,297.62
+O12143,2025-08-23,C1163,West,Electronics,Headphones Pro,6,267.51,1605.06
+O12198,2025-08-23,C1073,West,Beauty,Hair Dryer,1,28.44,28.44
+O12199,2025-08-23,C1032,Central,Home,Cookware Set,4,87.61,350.44
+O12212,2025-08-23,C1154,East,Electronics,Headphones Pro,4,70.08,280.32
+O12275,2025-08-23,C1030,North,Sports,Cycling Helmet,5,109.06,545.3
+O12169,2025-08-24,C1098,South,Apparel,Cotton T-Shirt,2,121.59,243.18
+O12189,2025-08-24,C1032,South,Sports,Smart Jump Rope,2,46.58,93.16
+O12194,2025-08-24,C1091,South,Beauty,Vitamin C Serum,2,29.95,59.9
+O12248,2025-08-24,C1157,South,Home,Bedding Bundle,5,147.0,735.0
+O12193,2025-08-25,C1156,West,Home,LED Lamp,4,63.32,253.28
+O12203,2025-08-25,C1168,North,Beauty,Perfume 50ml,2,58.5,117.0
+O12285,2025-08-25,C1217,West,Sports,Trail Backpack,2,46.37,92.74
+O12144,2025-08-26,C1127,East,Electronics,4K Webcam,3,266.78,800.34
+O12171,2025-08-26,C1032,South,Apparel,Running Shoes,6,45.06,270.36
+O12182,2025-08-26,C1013,North,Home,Ceramic Mug Set,4,38.95,155.8
+O12249,2025-08-26,C1002,Central,Sports,Cycling Helmet,3,42.3,126.9
+O12283,2025-08-26,C1051,North,Beauty,Face Mask Pack,1,19.53,19.53
+O12157,2025-08-27,C1136,Central,Apparel,Running Shoes,1,81.97,81.97
+O12208,2025-08-27,C1088,West,Apparel,Running Shoes,6,33.02,198.12
+O12231,2025-08-27,C1165,West,Electronics,Headphones Pro,3,280.53,841.59
+O12147,2025-08-28,C1004,West,Apparel,Wool Sweater,5,47.95,239.75
+O12149,2025-08-28,C1195,North,Electronics,4K Webcam,5,67.94,339.7
+O12174,2025-08-28,C1092,West,Home,LED Lamp,1,175.37,175.37
+O12256,2025-08-28,C1001,West,Apparel,Cotton T-Shirt,3,88.79,266.37
+O12151,2025-08-29,C1070,Central,Beauty,Perfume 50ml,2,19.81,39.62
+O12158,2025-08-29,C1163,East,Electronics,Headphones Pro,5,218.88,1094.4
+O12206,2025-08-29,C1187,East,Electronics,Bluetooth Speaker,5,211.79,1058.95
+O12209,2025-08-29,C1055,West,Apparel,Denim Jacket,5,32.34,161.7
+O12226,2025-08-29,C1035,East,Sports,Trail Backpack,3,136.25,408.75
+O12229,2025-08-29,C1047,West,Beauty,Face Mask Pack,3,37.85,113.55
+O12239,2025-08-29,C1159,East,Electronics,4K Webcam,4,186.77,747.08
+O12254,2025-08-29,C1158,Central,Sports,Cycling Helmet,2,77.91,155.82
+O12271,2025-08-29,C1053,Central,Home,Air Purifier,4,156.6,626.4
+O12284,2025-08-29,C1132,East,Electronics,Headphones Pro,2,287.32,574.64
+O12156,2025-08-30,C1192,South,Sports,Dumbbell Pair,1,20.64,20.64
+O12159,2025-08-30,C1059,West,Home,LED Lamp,4,215.27,861.08
+O12162,2025-08-30,C1077,South,Beauty,Perfume 50ml,6,15.28,91.68
+O12178,2025-08-30,C1140,West,Home,Air Purifier,6,207.36,1244.16
+O12210,2025-08-30,C1074,Central,Sports,Trail Backpack,5,81.49,407.45
+O12220,2025-08-30,C1004,South,Electronics,Headphones Pro,4,72.48,289.92
+O12238,2025-08-30,C1125,Central,Sports,Smart Jump Rope,2,119.45,238.9
+O12240,2025-08-30,C1167,East,Home,Ceramic Mug Set,3,171.81,515.43
+O12279,2025-08-30,C1171,North,Electronics,Smart Watch,2,260.48,520.96
+O12150,2025-08-31,C1030,North,Sports,Dumbbell Pair,1,139.75,139.75
+O12179,2025-08-31,C1064,East,Beauty,Lipstick Trio,2,32.66,65.32
+O12196,2025-08-31,C1208,East,Sports,Cycling Helmet,2,179.54,359.08
+O12232,2025-08-31,C1208,West,Apparel,Running Shoes,1,78.99,78.99
+O12237,2025-08-31,C1037,South,Apparel,Running Shoes,6,121.62,729.72
+O12242,2025-08-31,C1058,West,Sports,Dumbbell Pair,1,119.94,119.94
+O12277,2025-08-31,C1081,North,Apparel,Cotton T-Shirt,4,108.84,435.36
+O12281,2025-08-31,C1036,South,Electronics,Smart Watch,2,221.92,443.84
+O12326,2025-09-01,C1110,West,Electronics,Headphones Pro,1,314.25,314.25
+O12340,2025-09-01,C1010,North,Apparel,Denim Jacket,2,38.63,77.26
+O12361,2025-09-01,C1015,West,Beauty,Vitamin C Serum,5,61.71,308.55
+O12395,2025-09-01,C1029,West,Electronics,Headphones Pro,5,166.47,832.35
+O12436,2025-09-01,C1200,West,Beauty,Perfume 50ml,5,30.82,154.1
+O12460,2025-09-01,C1214,West,Apparel,Denim Jacket,1,86.78,86.78
+O12305,2025-09-02,C1183,East,Sports,Cycling Helmet,2,36.6,73.2
+O12373,2025-09-02,C1081,North,Beauty,Hair Dryer,3,14.64,43.92
+O12381,2025-09-02,C1090,South,Sports,Yoga Mat,4,93.0,372.0
+O12421,2025-09-02,C1044,South,Electronics,Smart Watch,3,147.33,441.99
+O12438,2025-09-02,C1084,North,Electronics,USB-C Hub,6,190.38,1142.28
+O12440,2025-09-02,C1050,East,Beauty,Lipstick Trio,5,41.39,206.95
+O12443,2025-09-02,C1191,West,Beauty,Hair Dryer,5,39.76,198.8
+O12451,2025-09-02,C1014,North,Home,Ceramic Mug Set,3,114.24,342.72
+O12291,2025-09-03,C1213,East,Electronics,Headphones Pro,3,57.2,171.6
+O12296,2025-09-03,C1010,East,Beauty,Face Mask Pack,4,62.45,249.8
+O12301,2025-09-03,C1207,North,Beauty,Lipstick Trio,4,61.08,244.32
+O12318,2025-09-03,C1191,West,Electronics,Headphones Pro,6,286.56,1719.36
+O12322,2025-09-03,C1153,South,Home,Bedding Bundle,1,209.67,209.67
+O12335,2025-09-03,C1035,Central,Electronics,USB-C Hub,1,289.74,289.74
+O12344,2025-09-03,C1167,West,Sports,Cycling Helmet,2,67.49,134.98
+O12353,2025-09-03,C1118,Central,Home,LED Lamp,1,38.84,38.84
+O12377,2025-09-03,C1192,East,Sports,Smart Jump Rope,1,87.0,87.0
+O12388,2025-09-03,C1201,West,Apparel,Denim Jacket,2,130.95,261.9
+O12420,2025-09-03,C1210,North,Home,LED Lamp,1,121.71,121.71
+O12434,2025-09-03,C1129,West,Electronics,Bluetooth Speaker,4,174.52,698.08
+O12445,2025-09-03,C1215,North,Apparel,Cotton T-Shirt,5,135.38,676.9
+O12472,2025-09-03,C1102,North,Sports,Yoga Mat,2,27.23,54.46
+O12314,2025-09-04,C1103,West,Apparel,Running Shoes,3,104.22,312.66
+O12369,2025-09-04,C1119,Central,Sports,Cycling Helmet,4,126.8,507.2
+O12383,2025-09-04,C1149,North,Electronics,4K Webcam,5,129.78,648.9
+O12397,2025-09-05,C1031,North,Sports,Cycling Helmet,3,168.22,504.66
+O12442,2025-09-05,C1181,West,Home,Air Purifier,5,78.79,393.95
+O12422,2025-09-06,C1059,South,Beauty,Face Mask Pack,6,42.72,256.32
+O12424,2025-09-06,C1048,East,Apparel,Running Shoes,2,93.87,187.74
+O12426,2025-09-06,C1186,Central,Beauty,Face Mask Pack,5,74.29,371.45
+O12446,2025-09-06,C1034,West,Beauty,Lipstick Trio,1,45.8,45.8
+O12453,2025-09-06,C1173,South,Home,Ceramic Mug Set,5,150.94,754.7
+O12329,2025-09-07,C1060,West,Electronics,4K Webcam,4,174.04,696.16
+O12423,2025-09-07,C1004,Central,Sports,Cycling Helmet,1,143.45,143.45
+O12425,2025-09-07,C1026,Central,Beauty,Lipstick Trio,2,26.87,53.74
+O12433,2025-09-07,C1066,West,Sports,Yoga Mat,1,173.85,173.85
+O12378,2025-09-08,C1140,South,Electronics,Smart Watch,2,118.63,237.26
+O12399,2025-09-08,C1104,South,Electronics,USB-C Hub,2,216.92,433.84
+O12449,2025-09-08,C1119,West,Apparel,Wool Sweater,6,46.72,280.32
+O12452,2025-09-08,C1184,East,Electronics,4K Webcam,3,246.77,740.31
+O12345,2025-09-09,C1201,East,Sports,Smart Jump Rope,6,137.59,825.54
+O12350,2025-09-09,C1194,Central,Sports,Dumbbell Pair,5,88.92,444.6
+O12359,2025-09-09,C1215,South,Electronics,USB-C Hub,2,172.69,345.38
+O12366,2025-09-09,C1092,East,Home,LED Lamp,1,55.14,55.14
+O12409,2025-09-09,C1024,East,Beauty,Lipstick Trio,5,25.05,125.25
+O12416,2025-09-09,C1194,Central,Beauty,Hair Dryer,3,61.2,183.6
+O12418,2025-09-09,C1072,North,Home,Air Purifier,1,151.47,819.17
+O12454,2025-09-09,C1218,Central,Beauty,Face Mask Pack,1,9.11,9.11
+O12470,2025-09-09,C1048,East,Electronics,4K Webcam,6,254.32,1525.92
+O12289,2025-09-10,C1121,East,Apparel,Running Shoes,1,136.14,136.14
+O12304,2025-09-10,C1032,West,Beauty,Face Mask Pack,4,17.91,71.64
+O12336,2025-09-10,C1010,North,Home,Cookware Set,3,108.28,324.84
+O12435,2025-09-10,C1094,Central,Electronics,Headphones Pro,4,177.59,710.36
+O12463,2025-09-10,C1191,South,Apparel,Running Shoes,4,52.81,211.24
+O12299,2025-09-11,C1068,West,Beauty,Lipstick Trio,1,53.88,53.88
+O12333,2025-09-11,C1214,West,Home,Bedding Bundle,5,144.5,722.5
+O12334,2025-09-11,C1018,East,Beauty,Hair Dryer,1,86.69,86.69
+O12342,2025-09-11,C1200,North,Beauty,Hair Dryer,2,89.52,179.04
+O12349,2025-09-11,C1092,North,Beauty,Perfume 50ml,6,70.58,423.48
+O12358,2025-09-11,C1056,West,Sports,Dumbbell Pair,3,151.24,453.72
+O12412,2025-09-11,C1194,North,Sports,Smart Jump Rope,5,161.86,809.3
+O12419,2025-09-11,C1162,South,Home,Cookware Set,3,161.34,484.02
+O12473,2025-09-11,C1048,North,Apparel,Denim Jacket,1,95.14,95.14
+O12292,2025-09-12,C1050,North,Apparel,Yoga Pants,6,49.31,295.86
+O12352,2025-09-12,C1033,North,Electronics,Smart Watch,5,299.11,1495.55
+O12356,2025-09-12,C1135,South,Sports,Cycling Helmet,6,20.59,123.54
+O12365,2025-09-12,C1062,West,Electronics,Bluetooth Speaker,5,136.36,681.8
+O12417,2025-09-12,C1112,West,Home,Ceramic Mug Set,6,158.63,4571.18
+O12450,2025-09-12,C1152,West,Sports,Cycling Helmet,3,82.77,248.31
+O12466,2025-09-12,C1159,Central,Sports,Trail Backpack,2,148.87,297.74
+O12315,2025-09-13,C1173,South,Sports,Yoga Mat,3,177.47,532.41
+O12328,2025-09-13,C1109,West,Sports,Dumbbell Pair,4,134.38,537.52
+O12339,2025-09-13,C1153,East,Electronics,4K Webcam,4,273.97,1095.88
+O12384,2025-09-13,C1099,North,Sports,Trail Backpack,6,35.82,214.92
+O12386,2025-09-13,C1112,Central,Beauty,Lipstick Trio,4,68.86,275.44
+O12444,2025-09-13,C1183,South,Apparel,Running Shoes,3,41.41,124.23
+O12468,2025-09-13,C1206,Central,Sports,Trail Backpack,6,179.66,1077.96
+O12295,2025-09-14,C1145,Central,Beauty,Vitamin C Serum,4,42.79,171.16
+O12297,2025-09-14,C1180,South,Electronics,Bluetooth Speaker,5,98.07,490.35
+O12312,2025-09-14,C1034,West,Electronics,Bluetooth Speaker,1,248.66,1121.89
+O12316,2025-09-14,C1199,Central,Apparel,Cotton T-Shirt,2,139.36,278.72
+O12323,2025-09-14,C1197,West,Sports,Yoga Mat,5,86.5,432.5
+O12341,2025-09-14,C1179,Central,Beauty,Lipstick Trio,1,82.19,82.19
+O12346,2025-09-14,C1055,West,Sports,Dumbbell Pair,6,38.88,233.28
+O12360,2025-09-14,C1025,South,Electronics,Bluetooth Speaker,4,144.87,579.48
+O12370,2025-09-14,C1157,North,Apparel,Wool Sweater,3,128.71,386.13
+O12382,2025-09-14,C1143,East,Electronics,Bluetooth Speaker,6,240.84,1445.04
+O12413,2025-09-14,C1122,South,Beauty,Face Mask Pack,5,58.98,294.9
+O12455,2025-09-14,C1153,Central,Electronics,Headphones Pro,1,245.97,245.97
+O12337,2025-09-15,C1125,East,Home,Air Purifier,1,73.95,73.95
+O12441,2025-09-15,C1096,Central,Sports,Trail Backpack,2,140.37,280.74
+O12462,2025-09-15,C1128,East,Electronics,Bluetooth Speaker,4,126.11,504.44
+O12286,2025-09-16,C1163,North,Sports,Cycling Helmet,1,113.68,113.68
+O12311,2025-09-16,C1150,North,Beauty,Vitamin C Serum,3,12.11,36.33
+O12317,2025-09-16,C1074,North,Apparel,Running Shoes,4,47.98,191.92
+O12343,2025-09-16,C1184,West,Home,LED Lamp,4,93.5,374.0
+O12380,2025-09-16,C1188,West,Apparel,Wool Sweater,1,85.67,85.67
+O12387,2025-09-16,C1210,North,Apparel,Cotton T-Shirt,3,40.93,122.79
+O12298,2025-09-17,C1040,West,Sports,Trail Backpack,2,141.44,282.88
+O12347,2025-09-17,C1130,Central,Beauty,Hair Dryer,5,74.54,372.7
+O12372,2025-09-17,C1124,North,Beauty,Lipstick Trio,6,10.21,61.26
+O12391,2025-09-17,C1005,South,Home,Cookware Set,1,95.42,95.42
+O12321,2025-09-18,C1029,North,Electronics,Headphones Pro,1,242.27,242.27
+O12374,2025-09-18,C1054,East,Electronics,Smart Watch,1,76.66,76.66
+O12390,2025-09-18,C1053,West,Home,Ceramic Mug Set,6,79.1,474.6
+O12398,2025-09-18,C1002,West,Home,Bedding Bundle,4,91.19,364.76
+O12307,2025-09-19,C1027,West,Beauty,Vitamin C Serum,5,84.64,423.2
+O12351,2025-09-19,C1162,East,Apparel,Yoga Pants,1,70.85,70.85
+O12371,2025-09-19,C1201,East,Electronics,4K Webcam,4,104.0,416.0
+O12469,2025-09-19,C1136,Central,Electronics,USB-C Hub,4,136.65,546.6
+O12288,2025-09-20,C1023,Central,Sports,Trail Backpack,4,36.46,145.84
+O12294,2025-09-20,C1143,South,Electronics,Headphones Pro,5,50.42,252.1
+O12308,2025-09-20,C1096,Central,Home,Bedding Bundle,4,173.93,695.72
+O12332,2025-09-20,C1149,South,Electronics,USB-C Hub,3,87.32,1014.91
+O12362,2025-09-20,C1018,West,Sports,Dumbbell Pair,1,167.06,167.06
+O12392,2025-09-20,C1058,West,Beauty,Perfume 50ml,5,52.39,261.95
+O12393,2025-09-20,C1164,South,Apparel,Cotton T-Shirt,3,37.64,112.92
+O12406,2025-09-20,C1037,East,Sports,Smart Jump Rope,5,135.06,675.3
+O12429,2025-09-20,C1120,West,Apparel,Yoga Pants,4,90.63,362.52
+O12330,2025-09-21,C1102,South,Sports,Smart Jump Rope,6,142.36,854.16
+O12402,2025-09-21,C1127,North,Sports,Smart Jump Rope,1,140.29,140.29
+O12411,2025-09-21,C1186,North,Electronics,4K Webcam,4,234.81,939.24
+O12414,2025-09-21,C1043,East,Electronics,USB-C Hub,6,103.38,620.28
+O12457,2025-09-21,C1104,Central,Home,Cookware Set,4,114.08,456.32
+O12459,2025-09-21,C1070,South,Electronics,Bluetooth Speaker,6,77.29,463.74
+O12306,2025-09-22,C1210,West,Apparel,Denim Jacket,3,76.11,228.33
+O12324,2025-09-22,C1133,North,Beauty,Lipstick Trio,5,14.75,73.75
+O12379,2025-09-22,C1031,West,Home,Ceramic Mug Set,2,59.4,118.8
+O12410,2025-09-22,C1198,Central,Beauty,Lipstick Trio,1,46.56,46.56
+O12431,2025-09-22,C1111,West,Sports,Smart Jump Rope,4,120.37,481.48
+O12465,2025-09-22,C1036,East,Home,Cookware Set,4,213.87,855.48
+O12331,2025-09-23,C1114,West,Sports,Dumbbell Pair,2,13.88,27.76
+O12385,2025-09-23,C1128,Central,Sports,Dumbbell Pair,4,148.23,592.92
+O12403,2025-09-23,C1030,South,Beauty,Face Mask Pack,3,39.9,119.7
+O12404,2025-09-23,C1014,South,Electronics,USB-C Hub,5,281.08,1405.4
+O12405,2025-09-23,C1210,South,Beauty,Lipstick Trio,5,35.3,176.5
+O12448,2025-09-23,C1150,East,Home,Cookware Set,3,150.01,450.03
+O12464,2025-09-23,C1104,West,Apparel,Yoga Pants,4,119.79,479.16
+O12290,2025-09-24,C1073,East,Sports,Yoga Mat,5,119.34,596.7
+O12327,2025-09-24,C1170,West,Apparel,Yoga Pants,4,51.28,205.12
+O12338,2025-09-24,C1087,North,Beauty,Vitamin C Serum,6,24.09,144.54
+O12354,2025-09-24,C1025,North,Home,Ceramic Mug Set,2,186.49,372.98
+O12367,2025-09-24,C1066,South,Beauty,Face Mask Pack,4,35.16,140.64
+O12376,2025-09-24,C1201,West,Apparel,Running Shoes,4,72.4,289.6
+O12394,2025-09-24,C1037,Central,Beauty,Vitamin C Serum,4,82.44,329.76
+O12471,2025-09-24,C1195,North,Apparel,Yoga Pants,2,34.62,69.24
+O12475,2025-09-24,C1083,East,Sports,Trail Backpack,6,84.6,507.6
+O12310,2025-09-25,C1159,North,Home,Ceramic Mug Set,4,56.46,225.84
+O12320,2025-09-25,C1051,North,Electronics,Smart Watch,2,129.68,259.36
+O12375,2025-09-25,C1002,Central,Home,Air Purifier,2,110.52,221.04
+O12300,2025-09-26,C1052,South,Beauty,Perfume 50ml,4,71.66,286.64
+O12302,2025-09-26,C1209,South,Apparel,Running Shoes,2,61.33,122.66
+O12357,2025-09-26,C1160,North,Sports,Trail Backpack,3,176.1,528.3
+O12368,2025-09-26,C1009,South,Electronics,4K Webcam,6,96.87,581.22
+O12389,2025-09-26,C1199,North,Beauty,Lipstick Trio,4,86.02,344.08
+O12396,2025-09-26,C1133,East,Sports,Cycling Helmet,6,114.95,689.7
+O12408,2025-09-26,C1178,Central,Beauty,Face Mask Pack,2,22.94,45.88
+O12430,2025-09-26,C1070,South,Home,Air Purifier,3,124.61,373.83
+O12467,2025-09-26,C1207,Central,Sports,Trail Backpack,6,159.31,955.86
+O12293,2025-09-27,C1140,East,Sports,Yoga Mat,1,30.48,30.48
+O12303,2025-09-27,C1183,South,Electronics,4K Webcam,5,298.68,1493.4
+O12309,2025-09-27,C1035,West,Apparel,Denim Jacket,3,17.01,51.03
+O12348,2025-09-27,C1076,South,Home,Ceramic Mug Set,2,174.29,348.58
+O12364,2025-09-27,C1142,Central,Beauty,Lipstick Trio,6,25.66,153.96
+O12427,2025-09-27,C1147,East,Apparel,Wool Sweater,5,84.31,421.55
+O12439,2025-09-27,C1202,North,Apparel,Yoga Pants,3,139.87,419.61
+O12458,2025-09-27,C1037,Central,Beauty,Vitamin C Serum,3,63.04,189.12
+O12313,2025-09-28,C1218,South,Home,Bedding Bundle,5,188.94,944.7
+O12325,2025-09-28,C1183,South,Home,Bedding Bundle,3,216.28,648.84
+O12400,2025-09-28,C1026,West,Electronics,Smart Watch,5,169.08,845.4
+O12432,2025-09-28,C1005,West,Beauty,Perfume 50ml,5,65.47,327.35
+O12287,2025-09-29,C1034,North,Apparel,Wool Sweater,1,95.01,95.01
+O12319,2025-09-29,C1166,South,Electronics,Bluetooth Speaker,1,204.98,204.98
+O12355,2025-09-29,C1067,South,Apparel,Denim Jacket,6,18.65,111.9
+O12401,2025-09-29,C1218,Central,Sports,Trail Backpack,5,108.43,542.15
+O12407,2025-09-29,C1161,East,Home,Air Purifier,4,140.04,560.16
+O12437,2025-09-29,C1143,West,Beauty,Perfume 50ml,2,66.38,132.76
+O12447,2025-09-29,C1208,West,Apparel,Wool Sweater,4,102.08,408.32
+O12456,2025-09-29,C1055,West,Sports,Smart Jump Rope,5,29.1,145.5
+O12461,2025-09-29,C1099,West,Apparel,Yoga Pants,5,129.33,646.65
+O12474,2025-09-29,C1092,Central,Home,LED Lamp,1,154.34,154.34
+O12476,2025-09-29,C1087,South,Electronics,4K Webcam,6,312.65,1875.9
+O12363,2025-09-30,C1173,West,Beauty,Vitamin C Serum,3,75.36,226.08
+O12415,2025-09-30,C1187,South,Electronics,4K Webcam,5,286.28,1431.4
+O12428,2025-09-30,C1161,North,Apparel,Yoga Pants,6,80.38,482.28
+O12552,2025-10-01,C1044,North,Home,Bedding Bundle,5,128.97,644.85
+O12628,2025-10-01,C1141,North,Beauty,Face Mask Pack,2,66.59,133.18
+O12639,2025-10-01,C1020,East,Apparel,Cotton T-Shirt,2,111.49,222.98
+O12668,2025-10-01,C1193,North,Sports,Yoga Mat,4,52.96,211.84
+O12565,2025-10-02,C1199,Central,Electronics,4K Webcam,1,317.43,317.43
+O12600,2025-10-02,C1002,Central,Electronics,Bluetooth Speaker,2,122.04,244.08
+O12665,2025-10-02,C1071,Central,Sports,Yoga Mat,1,83.08,83.08
+O12514,2025-10-03,C1095,East,Beauty,Hair Dryer,1,84.93,84.93
+O12589,2025-10-03,C1085,West,Apparel,Denim Jacket,6,64.74,388.44
+O12594,2025-10-03,C1042,North,Sports,Trail Backpack,3,120.52,361.56
+O12596,2025-10-03,C1167,Central,Sports,Cycling Helmet,2,51.94,103.88
+O12608,2025-10-03,C1165,East,Sports,Yoga Mat,5,88.15,440.75
+O12617,2025-10-03,C1158,South,Home,Ceramic Mug Set,2,155.02,310.04
+O12624,2025-10-03,C1195,West,Apparel,Wool Sweater,1,78.15,78.15
+O12652,2025-10-03,C1017,Central,Sports,Smart Jump Rope,6,25.19,151.14
+O12658,2025-10-03,C1161,West,Sports,Dumbbell Pair,2,115.3,230.6
+O12477,2025-10-04,C1191,West,Electronics,USB-C Hub,3,231.64,694.92
+O12542,2025-10-04,C1055,West,Apparel,Yoga Pants,1,33.05,33.05
+O12544,2025-10-04,C1113,South,Electronics,Headphones Pro,3,225.33,675.99
+O12572,2025-10-04,C1152,West,Apparel,Wool Sweater,1,25.67,25.67
+O12632,2025-10-04,C1077,East,Sports,Smart Jump Rope,6,94.56,567.36
+O12509,2025-10-05,C1012,East,Electronics,4K Webcam,4,175.68,702.72
+O12521,2025-10-05,C1093,West,Home,Bedding Bundle,3,198.89,596.67
+O12546,2025-10-05,C1095,North,Electronics,USB-C Hub,6,226.2,1357.2
+O12547,2025-10-05,C1139,Central,Beauty,Face Mask Pack,6,23.21,139.26
+O12557,2025-10-05,C1062,South,Home,Air Purifier,1,80.85,80.85
+O12615,2025-10-05,C1209,North,Electronics,Smart Watch,2,137.12,274.24
+O12638,2025-10-05,C1024,West,Sports,Smart Jump Rope,2,97.68,195.36
+O12642,2025-10-05,C1033,South,Beauty,Lipstick Trio,2,41.15,82.3
+O12505,2025-10-06,C1105,Central,Apparel,Denim Jacket,5,82.68,413.4
+O12512,2025-10-06,C1106,East,Sports,Dumbbell Pair,1,27.01,27.01
+O12518,2025-10-06,C1185,North,Home,Ceramic Mug Set,4,40.37,161.48
+O12603,2025-10-06,C1101,East,Electronics,Headphones Pro,6,132.98,797.88
+O12605,2025-10-06,C1137,South,Sports,Dumbbell Pair,2,146.59,293.18
+O12613,2025-10-06,C1108,East,Apparel,Cotton T-Shirt,4,57.55,230.2
+O12555,2025-10-07,C1159,North,Apparel,Yoga Pants,2,139.21,278.42
+O12573,2025-10-07,C1049,South,Apparel,Denim Jacket,6,65.86,395.16
+O12588,2025-10-07,C1129,West,Electronics,USB-C Hub,5,294.39,8688.61
+O12614,2025-10-07,C1117,South,Electronics,Smart Watch,2,122.07,244.14
+O12641,2025-10-07,C1133,Central,Sports,Cycling Helmet,3,95.42,286.26
+O12496,2025-10-08,C1010,West,Apparel,Yoga Pants,2,127.63,255.26
+O12531,2025-10-08,C1172,East,Sports,Smart Jump Rope,4,83.98,335.92
+O12548,2025-10-08,C1171,South,Sports,Cycling Helmet,5,49.36,246.8
+O12578,2025-10-08,C1105,East,Electronics,Bluetooth Speaker,2,141.39,282.78
+O12583,2025-10-08,C1046,Central,Apparel,Yoga Pants,1,98.32,98.32
+O12629,2025-10-08,C1182,North,Home,Cookware Set,2,90.34,180.68
+O12659,2025-10-08,C1179,Central,Home,Air Purifier,1,53.57,53.57
+O12492,2025-10-09,C1144,North,Apparel,Yoga Pants,2,86.19,172.38
+O12520,2025-10-09,C1219,South,Sports,Cycling Helmet,4,67.95,271.8
+O12543,2025-10-09,C1034,South,Beauty,Perfume 50ml,3,78.68,236.04
+O12560,2025-10-09,C1059,Central,Home,Air Purifier,2,96.4,192.8
+O12586,2025-10-09,C1033,West,Beauty,Hair Dryer,5,13.59,67.95
+O12631,2025-10-09,C1111,West,Home,LED Lamp,3,112.29,336.87
+O12636,2025-10-09,C1035,East,Apparel,Wool Sweater,1,83.44,83.44
+O12645,2025-10-09,C1157,North,Electronics,4K Webcam,1,277.94,277.94
+O12655,2025-10-09,C1090,West,Beauty,Vitamin C Serum,3,13.68,41.04
+O12656,2025-10-09,C1116,East,Home,LED Lamp,4,111.54,446.16
+O12661,2025-10-09,C1133,West,Home,Cookware Set,1,27.49,27.49
+O12662,2025-10-09,C1132,North,Beauty,Perfume 50ml,3,55.88,167.64
+O12517,2025-10-10,C1067,South,Beauty,Face Mask Pack,3,47.48,142.44
+O12522,2025-10-10,C1136,East,Sports,Trail Backpack,4,118.49,473.96
+O12525,2025-10-10,C1076,North,Home,Air Purifier,2,168.33,336.66
+O12533,2025-10-10,C1162,East,Home,Air Purifier,2,57.91,115.82
+O12564,2025-10-10,C1112,South,Home,LED Lamp,1,76.18,76.18
+O12582,2025-10-10,C1204,West,Beauty,Lipstick Trio,5,28.63,143.15
+O12584,2025-10-10,C1020,South,Sports,Smart Jump Rope,1,100.55,100.55
+O12595,2025-10-10,C1119,South,Beauty,Hair Dryer,4,86.98,347.92
+O12487,2025-10-11,C1090,West,Sports,Smart Jump Rope,3,163.3,489.9
+O12498,2025-10-11,C1121,East,Sports,Cycling Helmet,3,59.16,177.48
+O12511,2025-10-11,C1217,South,Beauty,Lipstick Trio,5,80.12,400.6
+O12515,2025-10-11,C1025,West,Electronics,Smart Watch,5,229.72,1148.6
+O12536,2025-10-11,C1171,West,Home,Cookware Set,3,184.87,554.61
+O12541,2025-10-11,C1097,West,Electronics,Headphones Pro,5,67.32,336.6
+O12575,2025-10-11,C1100,East,Sports,Trail Backpack,6,33.93,203.58
+O12607,2025-10-11,C1036,Central,Apparel,Denim Jacket,4,35.44,731.36
+O12611,2025-10-11,C1189,Central,Sports,Dumbbell Pair,5,15.23,76.15
+O12622,2025-10-11,C1039,North,Home,Cookware Set,2,175.82,351.64
+O12667,2025-10-11,C1041,South,Apparel,Denim Jacket,6,52.88,317.28
+O12483,2025-10-12,C1085,South,Sports,Cycling Helmet,6,36.32,217.92
+O12488,2025-10-12,C1157,Central,Apparel,Denim Jacket,5,81.36,406.8
+O12503,2025-10-12,C1209,South,Sports,Smart Jump Rope,4,172.51,690.04
+O12508,2025-10-12,C1039,West,Beauty,Face Mask Pack,6,30.35,182.1
+O12523,2025-10-12,C1004,Central,Home,Cookware Set,2,67.56,135.12
+O12528,2025-10-12,C1007,North,Beauty,Vitamin C Serum,1,16.26,16.26
+O12530,2025-10-12,C1199,South,Apparel,Yoga Pants,3,27.23,81.69
+O12554,2025-10-12,C1131,North,Apparel,Denim Jacket,1,106.87,106.87
+O12585,2025-10-12,C1069,North,Electronics,Smart Watch,6,84.58,507.48
+O12592,2025-10-12,C1058,South,Apparel,Running Shoes,1,20.78,20.78
+O12598,2025-10-12,C1086,West,Apparel,Running Shoes,3,72.8,218.4
+O12606,2025-10-12,C1152,North,Home,Bedding Bundle,4,116.26,465.04
+O12634,2025-10-12,C1194,South,Beauty,Lipstick Trio,5,36.66,183.3
+O12643,2025-10-12,C1094,Central,Home,Air Purifier,3,190.62,571.86
+O12524,2025-10-13,C1201,Central,Home,Cookware Set,6,92.43,554.58
+O12571,2025-10-13,C1119,Central,Sports,Trail Backpack,4,80.25,321.0
+O12601,2025-10-13,C1177,South,Electronics,USB-C Hub,6,139.21,835.26
+O12620,2025-10-13,C1059,South,Electronics,Bluetooth Speaker,6,179.22,1075.32
+O12627,2025-10-13,C1137,South,Home,Cookware Set,5,27.04,135.2
+O12485,2025-10-14,C1216,East,Electronics,USB-C Hub,1,120.65,120.65
+O12493,2025-10-14,C1163,North,Home,Ceramic Mug Set,3,137.7,413.1
+O12497,2025-10-14,C1128,North,Sports,Smart Jump Rope,3,93.47,280.41
+O12559,2025-10-14,C1014,Central,Beauty,Vitamin C Serum,4,10.2,40.8
+O12507,2025-10-15,C1095,Central,Electronics,Smart Watch,2,294.8,589.6
+O12545,2025-10-15,C1011,Central,Sports,Dumbbell Pair,4,166.58,666.32
+O12570,2025-10-15,C1116,West,Electronics,Smart Watch,5,77.02,385.1
+O12610,2025-10-15,C1207,East,Apparel,Cotton T-Shirt,4,89.84,359.36
+O12623,2025-10-15,C1078,South,Home,Bedding Bundle,5,91.7,458.5
+O12480,2025-10-16,C1181,North,Apparel,Wool Sweater,5,62.68,313.4
+O12501,2025-10-16,C1085,South,Apparel,Wool Sweater,4,30.04,120.16
+O12529,2025-10-16,C1179,Central,Electronics,USB-C Hub,6,49.87,299.22
+O12566,2025-10-16,C1147,West,Home,Bedding Bundle,6,102.71,616.26
+O12591,2025-10-16,C1007,Central,Electronics,Headphones Pro,3,52.4,157.2
+O12491,2025-10-17,C1195,East,Sports,Yoga Mat,2,55.07,110.14
+O12593,2025-10-17,C1026,East,Sports,Cycling Helmet,1,110.36,110.36
+O12618,2025-10-17,C1023,South,Home,LED Lamp,1,180.16,180.16
+O12513,2025-10-18,C1213,North,Apparel,Yoga Pants,3,95.17,285.51
+O12581,2025-10-18,C1144,Central,Home,Bedding Bundle,4,210.28,841.12
+O12625,2025-10-18,C1009,East,Electronics,Headphones Pro,6,100.63,603.78
+O12626,2025-10-18,C1022,Central,Beauty,Vitamin C Serum,4,87.28,349.12
+O12647,2025-10-18,C1100,South,Home,LED Lamp,2,215.42,430.84
+O12660,2025-10-18,C1164,East,Electronics,Bluetooth Speaker,4,299.13,1196.52
+O12486,2025-10-19,C1021,Central,Beauty,Hair Dryer,4,87.22,348.88
+O12534,2025-10-19,C1196,North,Sports,Dumbbell Pair,4,141.68,566.72
+O12550,2025-10-19,C1192,West,Apparel,Yoga Pants,6,113.08,678.48
+O12562,2025-10-19,C1116,South,Electronics,Headphones Pro,4,118.35,473.4
+O12567,2025-10-19,C1038,South,Beauty,Hair Dryer,4,36.0,144.0
+O12568,2025-10-19,C1175,West,Beauty,Perfume 50ml,2,63.78,576.88
+O12577,2025-10-19,C1195,Central,Sports,Smart Jump Rope,3,31.56,94.68
+O12666,2025-10-19,C1071,South,Electronics,Smart Watch,1,115.05,115.05
+O12549,2025-10-20,C1009,East,Beauty,Hair Dryer,6,46.32,277.92
+O12602,2025-10-20,C1183,East,Apparel,Running Shoes,3,130.36,391.08
+O12478,2025-10-21,C1170,East,Beauty,Perfume 50ml,1,77.69,77.69
+O12479,2025-10-21,C1091,West,Apparel,Cotton T-Shirt,4,67.18,268.72
+O12481,2025-10-21,C1033,South,Electronics,Headphones Pro,3,199.24,597.72
+O12504,2025-10-21,C1044,East,Electronics,Headphones Pro,4,259.6,1038.4
+O12506,2025-10-21,C1008,East,Electronics,4K Webcam,6,185.57,1113.42
+O12579,2025-10-21,C1139,West,Apparel,Running Shoes,3,74.96,224.88
+O12604,2025-10-21,C1068,South,Electronics,Bluetooth Speaker,4,308.8,1235.2
+O12630,2025-10-21,C1095,North,Sports,Dumbbell Pair,1,112.53,112.53
+O12516,2025-10-22,C1069,West,Home,Bedding Bundle,5,171.99,859.95
+O12538,2025-10-22,C1040,West,Electronics,Headphones Pro,2,228.22,456.44
+O12540,2025-10-22,C1071,East,Home,Cookware Set,3,202.94,608.82
+O12551,2025-10-22,C1141,North,Electronics,Smart Watch,3,76.59,229.77
+O12500,2025-10-23,C1134,West,Sports,Smart Jump Rope,4,127.22,508.88
+O12510,2025-10-23,C1089,West,Apparel,Wool Sweater,6,52.36,314.16
+O12527,2025-10-23,C1072,East,Beauty,Lipstick Trio,3,35.88,107.64
+O12590,2025-10-23,C1162,West,Sports,Dumbbell Pair,2,69.5,139.0
+O12635,2025-10-23,C1027,Central,Apparel,Wool Sweater,6,114.33,685.98
+O12640,2025-10-23,C1112,Central,Apparel,Running Shoes,2,92.31,184.62
+O12653,2025-10-23,C1080,North,Electronics,Headphones Pro,5,217.38,1086.9
+O12526,2025-10-24,C1171,Central,Beauty,Vitamin C Serum,3,59.96,179.88
+O12563,2025-10-24,C1085,West,Electronics,USB-C Hub,2,52.49,104.98
+O12637,2025-10-24,C1170,Central,Home,LED Lamp,3,88.42,265.26
+O12654,2025-10-24,C1012,West,Beauty,Perfume 50ml,6,37.61,225.66
+O12532,2025-10-25,C1054,South,Sports,Smart Jump Rope,4,48.02,192.08
+O12537,2025-10-25,C1109,Central,Apparel,Wool Sweater,5,103.44,517.2
+O12597,2025-10-25,C1048,East,Beauty,Face Mask Pack,2,45.81,91.62
+O12599,2025-10-25,C1069,Central,Home,Ceramic Mug Set,5,186.98,934.9
+O12619,2025-10-25,C1157,West,Home,Air Purifier,3,157.72,473.16
+O12649,2025-10-25,C1146,West,Apparel,Wool Sweater,6,88.4,530.4
+O12499,2025-10-26,C1153,South,Apparel,Cotton T-Shirt,2,40.08,80.16
+O12539,2025-10-26,C1078,West,Electronics,Headphones Pro,5,176.98,884.9
+O12576,2025-10-26,C1067,East,Apparel,Yoga Pants,3,78.23,234.69
+O12612,2025-10-26,C1025,South,Apparel,Running Shoes,2,84.74,169.48
+O12663,2025-10-26,C1192,North,Beauty,Vitamin C Serum,6,12.39,74.34
+O12489,2025-10-27,C1022,North,Apparel,Cotton T-Shirt,2,134.87,269.74
+O12561,2025-10-27,C1118,West,Sports,Trail Backpack,2,88.2,176.4
+O12574,2025-10-27,C1007,West,Electronics,Smart Watch,2,212.7,425.4
+O12587,2025-10-27,C1184,West,Home,Air Purifier,1,156.11,156.11
+O12646,2025-10-27,C1207,East,Sports,Smart Jump Rope,4,114.73,458.92
+O12648,2025-10-27,C1136,North,Electronics,Smart Watch,4,105.72,422.88
+O12650,2025-10-27,C1212,North,Electronics,USB-C Hub,1,46.86,46.86
+O12664,2025-10-27,C1009,West,Beauty,Face Mask Pack,2,56.83,113.66
+O12494,2025-10-28,C1132,West,Sports,Trail Backpack,6,105.51,633.06
+O12519,2025-10-28,C1053,East,Sports,Trail Backpack,5,52.49,262.45
+O12621,2025-10-28,C1171,Central,Sports,Dumbbell Pair,3,80.97,242.91
+O12490,2025-10-29,C1192,Central,Apparel,Yoga Pants,4,49.93,199.72
+O12502,2025-10-29,C1103,West,Home,Bedding Bundle,4,173.5,694.0
+O12651,2025-10-29,C1124,West,Sports,Smart Jump Rope,2,112.67,225.34
+O12482,2025-10-30,C1143,East,Sports,Cycling Helmet,1,123.05,123.05
+O12484,2025-10-30,C1132,West,Electronics,Bluetooth Speaker,6,318.84,1913.04
+O12535,2025-10-30,C1184,South,Home,Bedding Bundle,1,214.68,214.68
+O12556,2025-10-30,C1146,South,Electronics,USB-C Hub,3,165.62,496.86
+O12558,2025-10-30,C1206,Central,Electronics,4K Webcam,3,142.94,428.82
+O12569,2025-10-30,C1166,West,Sports,Trail Backpack,6,112.37,674.22
+O12580,2025-10-30,C1023,Central,Electronics,Smart Watch,1,104.03,104.03
+O12633,2025-10-30,C1128,North,Beauty,Vitamin C Serum,3,24.99,74.97
+O12644,2025-10-30,C1103,West,Sports,Yoga Mat,3,97.15,935.07
+O12657,2025-10-30,C1115,North,Electronics,Smart Watch,2,280.2,560.4
+O12495,2025-10-31,C1169,South,Sports,Cycling Helmet,3,142.08,426.24
+O12553,2025-10-31,C1203,North,Home,Ceramic Mug Set,1,99.59,99.59
+O12609,2025-10-31,C1072,South,Home,Ceramic Mug Set,4,167.51,670.04
+O12616,2025-10-31,C1178,North,Beauty,Vitamin C Serum,3,12.44,37.32
+O12675,2025-11-01,C1075,East,Apparel,Running Shoes,3,65.08,195.24
+O12693,2025-11-01,C1048,East,Beauty,Lipstick Trio,4,87.26,349.04
+O12758,2025-11-01,C1126,North,Sports,Dumbbell Pair,4,32.08,460.36
+O12810,2025-11-01,C1152,East,Home,Bedding Bundle,5,51.93,259.65
+O12811,2025-11-01,C1061,Central,Apparel,Cotton T-Shirt,1,104.8,104.8
+O12824,2025-11-01,C1152,North,Sports,Trail Backpack,1,62.82,62.82
+O12831,2025-11-01,C1055,Central,Beauty,Vitamin C Serum,3,13.67,41.01
+O12838,2025-11-01,C1148,West,Apparel,Denim Jacket,6,18.66,111.96
+O12839,2025-11-01,C1103,East,Electronics,Bluetooth Speaker,6,53.6,321.6
+O12677,2025-11-02,C1159,South,Beauty,Face Mask Pack,6,57.56,345.36
+O12690,2025-11-02,C1006,Central,Beauty,Perfume 50ml,1,72.22,72.22
+O12699,2025-11-02,C1174,Central,Home,Bedding Bundle,2,201.82,403.64
+O12823,2025-11-02,C1072,West,Sports,Yoga Mat,3,109.94,329.82
+O12827,2025-11-02,C1151,East,Apparel,Cotton T-Shirt,2,125.36,250.72
+O12836,2025-11-02,C1118,North,Home,Cookware Set,1,134.67,134.67
+O12695,2025-11-03,C1164,South,Beauty,Perfume 50ml,2,55.47,110.94
+O12740,2025-11-03,C1037,West,Home,Cookware Set,4,130.2,520.8
+O12749,2025-11-03,C1040,Central,Sports,Dumbbell Pair,6,155.67,934.02
+O12759,2025-11-03,C1164,West,Sports,Cycling Helmet,1,145.54,145.54
+O12786,2025-11-03,C1148,South,Beauty,Vitamin C Serum,6,45.2,271.2
+O12800,2025-11-03,C1001,West,Apparel,Denim Jacket,1,129.1,129.1
+O12818,2025-11-03,C1080,North,Apparel,Cotton T-Shirt,4,111.71,446.84
+O12828,2025-11-03,C1173,West,Sports,Yoga Mat,2,100.75,201.5
+O12833,2025-11-03,C1132,West,Apparel,Cotton T-Shirt,2,114.88,229.76
+O12703,2025-11-04,C1176,Central,Home,LED Lamp,1,211.4,211.4
+O12710,2025-11-04,C1001,East,Home,Ceramic Mug Set,5,53.99,269.95
+O12711,2025-11-04,C1041,East,Electronics,4K Webcam,4,212.28,849.12
+O12747,2025-11-04,C1014,South,Electronics,USB-C Hub,6,302.79,1816.74
+O12748,2025-11-04,C1186,North,Sports,Dumbbell Pair,3,39.48,118.44
+O12762,2025-11-04,C1177,Central,Sports,Yoga Mat,5,168.4,842.0
+O12705,2025-11-05,C1163,East,Electronics,Smart Watch,6,223.17,1339.02
+O12737,2025-11-05,C1123,West,Home,Air Purifier,3,138.85,416.55
+O12764,2025-11-05,C1075,West,Apparel,Denim Jacket,4,87.37,349.48
+O12785,2025-11-05,C1148,South,Home,Cookware Set,3,20.85,62.55
+O12794,2025-11-05,C1043,Central,Home,Air Purifier,5,190.9,954.5
+O12817,2025-11-05,C1169,East,Sports,Trail Backpack,3,127.87,383.61
+O12845,2025-11-05,C1058,North,Sports,Cycling Helmet,6,140.81,844.86
+O12688,2025-11-06,C1080,South,Beauty,Perfume 50ml,2,54.55,109.1
+O12702,2025-11-06,C1187,East,Beauty,Lipstick Trio,4,59.6,238.4
+O12721,2025-11-06,C1198,South,Sports,Smart Jump Rope,4,122.76,491.04
+O12809,2025-11-06,C1157,East,Home,LED Lamp,5,25.8,129.0
+O12734,2025-11-07,C1182,Central,Home,Air Purifier,6,126.92,761.52
+O12736,2025-11-07,C1060,East,Apparel,Denim Jacket,1,135.25,135.25
+O12752,2025-11-07,C1177,Central,Beauty,Perfume 50ml,5,84.55,422.75
+O12778,2025-11-07,C1177,Central,Home,Bedding Bundle,4,30.46,121.84
+O12790,2025-11-07,C1172,South,Electronics,USB-C Hub,1,76.77,76.77
+O12847,2025-11-07,C1017,North,Electronics,Bluetooth Speaker,3,263.79,791.37
+O12777,2025-11-08,C1019,South,Home,Cookware Set,6,130.78,784.68
+O12830,2025-11-08,C1160,West,Apparel,Running Shoes,4,105.88,423.52
+O12742,2025-11-09,C1082,East,Electronics,Bluetooth Speaker,4,122.89,491.56
+O12744,2025-11-09,C1105,North,Apparel,Denim Jacket,6,66.24,397.44
+O12782,2025-11-09,C1117,South,Electronics,USB-C Hub,6,193.34,1160.04
+O12700,2025-11-10,C1038,South,Sports,Dumbbell Pair,1,140.1,140.1
+O12719,2025-11-10,C1119,West,Electronics,Headphones Pro,6,92.74,556.44
+O12729,2025-11-10,C1212,East,Sports,Dumbbell Pair,6,121.9,731.4
+O12766,2025-11-10,C1041,South,Beauty,Perfume 50ml,6,11.94,71.64
+O12787,2025-11-10,C1122,Central,Home,Cookware Set,2,50.64,101.28
+O12807,2025-11-10,C1071,Central,Beauty,Face Mask Pack,2,36.15,72.3
+O12819,2025-11-10,C1015,South,Electronics,4K Webcam,6,238.73,1432.38
+O12826,2025-11-10,C1029,North,Sports,Cycling Helmet,6,94.92,569.52
+O12844,2025-11-10,C1204,East,Apparel,Denim Jacket,5,47.26,236.3
+O12671,2025-11-11,C1062,Central,Beauty,Lipstick Trio,2,77.36,154.72
+O12712,2025-11-11,C1140,South,Home,Ceramic Mug Set,6,152.13,912.78
+O12718,2025-11-11,C1153,Central,Home,LED Lamp,5,167.29,836.45
+O12751,2025-11-11,C1143,East,Apparel,Denim Jacket,5,72.91,364.55
+O12784,2025-11-11,C1084,Central,Sports,Smart Jump Rope,5,170.04,850.2
+O12738,2025-11-12,C1115,North,Electronics,Bluetooth Speaker,4,261.82,1047.28
+O12733,2025-11-13,C1175,South,Beauty,Lipstick Trio,1,64.31,64.31
+O12746,2025-11-13,C1197,Central,Electronics,Smart Watch,6,91.45,548.7
+O12761,2025-11-13,C1021,Central,Home,Ceramic Mug Set,5,94.62,473.1
+O12781,2025-11-13,C1063,West,Apparel,Cotton T-Shirt,3,100.39,1061.18
+O12793,2025-11-13,C1110,East,Beauty,Vitamin C Serum,3,49.87,149.61
+O12843,2025-11-13,C1215,South,Sports,Dumbbell Pair,2,94.16,188.32
+O12708,2025-11-14,C1148,West,Apparel,Denim Jacket,1,49.81,49.81
+O12753,2025-11-14,C1148,East,Electronics,Headphones Pro,2,157.99,315.98
+O12754,2025-11-14,C1067,West,Apparel,Running Shoes,4,120.58,482.32
+O12768,2025-11-14,C1191,West,Home,Cookware Set,6,207.41,1244.46
+O12783,2025-11-14,C1214,West,Beauty,Hair Dryer,5,58.96,294.8
+O12788,2025-11-14,C1102,South,Apparel,Wool Sweater,6,58.68,352.08
+O12791,2025-11-14,C1016,North,Beauty,Vitamin C Serum,5,45.44,227.2
+O12842,2025-11-14,C1054,East,Home,LED Lamp,3,62.31,186.93
+O12682,2025-11-15,C1062,West,Apparel,Cotton T-Shirt,1,47.8,47.8
+O12704,2025-11-15,C1061,East,Home,Ceramic Mug Set,2,158.02,316.04
+O12715,2025-11-15,C1150,North,Apparel,Wool Sweater,4,84.02,336.08
+O12722,2025-11-15,C1191,North,Apparel,Wool Sweater,6,112.11,672.66
+O12797,2025-11-15,C1187,South,Apparel,Cotton T-Shirt,6,99.31,595.86
+O12701,2025-11-16,C1172,North,Electronics,USB-C Hub,2,41.84,83.68
+O12707,2025-11-16,C1078,North,Beauty,Face Mask Pack,2,58.2,116.4
+O12743,2025-11-16,C1155,East,Sports,Trail Backpack,1,95.95,95.95
+O12755,2025-11-16,C1137,East,Apparel,Running Shoes,3,72.63,217.89
+O12763,2025-11-16,C1014,East,Beauty,Face Mask Pack,1,16.48,16.48
+O12779,2025-11-16,C1034,North,Electronics,Headphones Pro,2,81.38,162.76
+O12825,2025-11-16,C1054,Central,Electronics,Smart Watch,3,247.48,742.44
+O12685,2025-11-17,C1160,Central,Electronics,Smart Watch,2,155.77,311.54
+O12698,2025-11-17,C1147,South,Apparel,Denim Jacket,1,82.88,82.88
+O12731,2025-11-17,C1115,Central,Home,Bedding Bundle,6,160.81,964.86
+O12757,2025-11-17,C1153,South,Apparel,Yoga Pants,5,71.72,358.6
+O12760,2025-11-17,C1031,South,Beauty,Hair Dryer,4,13.26,53.04
+O12772,2025-11-17,C1127,North,Sports,Cycling Helmet,4,12.81,51.24
+O12773,2025-11-17,C1069,Central,Beauty,Hair Dryer,5,58.46,292.3
+O12789,2025-11-17,C1080,South,Apparel,Denim Jacket,1,116.42,116.42
+O12799,2025-11-17,C1096,North,Sports,Cycling Helmet,2,91.16,182.32
+O12829,2025-11-17,C1171,South,Home,LED Lamp,2,41.54,83.08
+O12835,2025-11-17,C1023,North,Electronics,USB-C Hub,6,98.51,591.06
+O12846,2025-11-17,C1131,North,Beauty,Hair Dryer,3,11.06,33.18
+O12673,2025-11-18,C1122,South,Apparel,Cotton T-Shirt,4,63.81,255.24
+O12683,2025-11-18,C1035,North,Home,LED Lamp,6,45.29,271.74
+O12697,2025-11-18,C1217,South,Beauty,Lipstick Trio,3,16.53,49.59
+O12706,2025-11-18,C1155,North,Apparel,Wool Sweater,3,86.79,260.37
+O12735,2025-11-18,C1196,North,Home,LED Lamp,1,136.33,136.33
+O12792,2025-11-18,C1012,West,Apparel,Cotton T-Shirt,2,16.79,33.58
+O12686,2025-11-19,C1182,Central,Sports,Yoga Mat,4,49.86,199.44
+O12694,2025-11-19,C1119,South,Sports,Trail Backpack,1,116.03,116.03
+O12720,2025-11-19,C1217,East,Apparel,Wool Sweater,3,123.5,370.5
+O12726,2025-11-19,C1178,South,Sports,Smart Jump Rope,5,142.36,711.8
+O12795,2025-11-19,C1155,Central,Sports,Cycling Helmet,4,57.78,231.12
+O12805,2025-11-19,C1117,North,Home,LED Lamp,3,140.73,422.19
+O12806,2025-11-19,C1200,East,Home,Air Purifier,1,127.49,127.49
+O12815,2025-11-19,C1145,East,Sports,Trail Backpack,4,95.1,380.4
+O12822,2025-11-19,C1045,North,Apparel,Yoga Pants,2,69.56,139.12
+O12724,2025-11-20,C1026,East,Electronics,Smart Watch,6,274.39,1646.34
+O12727,2025-11-20,C1186,East,Electronics,4K Webcam,1,220.61,220.61
+O12684,2025-11-21,C1183,South,Beauty,Lipstick Trio,1,17.97,17.97
+O12801,2025-11-21,C1122,South,Apparel,Yoga Pants,2,48.24,96.48
+O12802,2025-11-21,C1009,North,Home,Cookware Set,2,191.76,383.52
+O12816,2025-11-21,C1029,East,Home,Air Purifier,3,157.67,473.01
+O12840,2025-11-21,C1119,East,Sports,Cycling Helmet,3,116.67,350.01
+O12691,2025-11-22,C1177,North,Sports,Yoga Mat,3,70.42,211.26
+O12765,2025-11-22,C1208,North,Electronics,Headphones Pro,3,312.84,938.52
+O12769,2025-11-22,C1014,East,Home,LED Lamp,2,155.64,311.28
+O12837,2025-11-22,C1183,South,Electronics,Bluetooth Speaker,5,210.11,1050.55
+O12670,2025-11-23,C1069,Central,Beauty,Face Mask Pack,2,79.26,158.52
+O12674,2025-11-23,C1142,Central,Home,Cookware Set,5,44.29,221.45
+O12676,2025-11-23,C1025,Central,Home,Cookware Set,1,163.47,163.47
+O12692,2025-11-23,C1182,East,Beauty,Lipstick Trio,4,83.63,334.52
+O12713,2025-11-23,C1103,South,Beauty,Face Mask Pack,6,12.7,76.2
+O12716,2025-11-23,C1120,North,Apparel,Cotton T-Shirt,3,59.84,179.52
+O12808,2025-11-23,C1139,Central,Home,Cookware Set,4,162.34,649.36
+O12841,2025-11-23,C1095,Central,Sports,Yoga Mat,5,103.01,515.05
+O12669,2025-11-24,C1028,Central,Home,Bedding Bundle,6,96.95,581.7
+O12678,2025-11-24,C1209,East,Beauty,Vitamin C Serum,1,75.16,75.16
+O12689,2025-11-24,C1196,Central,Sports,Cycling Helmet,3,146.64,439.92
+O12709,2025-11-24,C1125,West,Electronics,Headphones Pro,6,193.05,1158.3
+O12774,2025-11-24,C1091,West,Sports,Yoga Mat,5,40.71,203.55
+O12820,2025-11-24,C1036,East,Electronics,Smart Watch,4,216.59,866.36
+O12821,2025-11-24,C1073,North,Electronics,Smart Watch,6,141.47,848.82
+O12679,2025-11-25,C1160,Central,Beauty,Vitamin C Serum,4,29.15,116.6
+O12680,2025-11-25,C1218,East,Electronics,Smart Watch,1,279.52,279.52
+O12756,2025-11-25,C1111,North,Electronics,USB-C Hub,1,266.93,266.93
+O12775,2025-11-25,C1037,West,Home,LED Lamp,3,131.57,394.71
+O12803,2025-11-25,C1190,South,Home,LED Lamp,2,136.8,273.6
+O12687,2025-11-26,C1026,South,Apparel,Denim Jacket,3,127.46,382.38
+O12770,2025-11-26,C1093,North,Electronics,USB-C Hub,3,71.64,214.92
+O12771,2025-11-26,C1189,Central,Apparel,Denim Jacket,4,137.91,551.64
+O12776,2025-11-26,C1018,Central,Sports,Yoga Mat,1,99.04,99.04
+O12798,2025-11-26,C1191,West,Apparel,Denim Jacket,1,69.07,69.07
+O12804,2025-11-26,C1195,South,Apparel,Yoga Pants,3,116.26,348.78
+O12813,2025-11-26,C1103,West,Electronics,4K Webcam,6,44.73,268.38
+O12714,2025-11-27,C1129,West,Home,Ceramic Mug Set,5,37.39,186.95
+O12732,2025-11-27,C1078,North,Apparel,Wool Sweater,3,138.28,414.84
+O12745,2025-11-27,C1108,Central,Electronics,4K Webcam,2,234.4,468.8
+O12681,2025-11-28,C1032,South,Beauty,Perfume 50ml,5,82.88,414.4
+O12728,2025-11-28,C1115,West,Home,LED Lamp,4,70.53,282.12
+O12832,2025-11-28,C1061,South,Sports,Yoga Mat,5,65.94,329.7
+O12834,2025-11-28,C1038,South,Beauty,Hair Dryer,1,65.68,65.68
+O12717,2025-11-29,C1179,East,Sports,Cycling Helmet,1,41.92,41.92
+O12725,2025-11-29,C1131,East,Beauty,Vitamin C Serum,2,80.32,160.64
+O12767,2025-11-29,C1154,West,Sports,Dumbbell Pair,1,91.07,91.07
+O12796,2025-11-29,C1039,North,Home,Ceramic Mug Set,5,158.54,792.7
+O12812,2025-11-29,C1198,North,Beauty,Vitamin C Serum,4,53.08,212.32
+O12672,2025-11-30,C1070,Central,Apparel,Wool Sweater,6,84.18,505.08
+O12696,2025-11-30,C1055,Central,Home,Cookware Set,3,115.9,347.7
+O12723,2025-11-30,C1099,North,Apparel,Yoga Pants,6,79.53,477.18
+O12730,2025-11-30,C1156,Central,Sports,Yoga Mat,6,109.4,656.4
+O12739,2025-11-30,C1092,Central,Apparel,Cotton T-Shirt,1,73.78,73.78
+O12741,2025-11-30,C1166,South,Electronics,USB-C Hub,3,48.31,144.93
+O12750,2025-11-30,C1014,Central,Beauty,Perfume 50ml,2,47.39,94.78
+O12780,2025-11-30,C1026,Central,Home,LED Lamp,3,134.89,404.67
+O12814,2025-11-30,C1155,West,Electronics,Smart Watch,6,223.66,1341.96

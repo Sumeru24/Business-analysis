@@ -1,0 +1,18 @@
+flask>=3.0.3
+flask-cors>=4.0.1
+pandas>=2.2.3
+numpy>=2.1.0
+scikit-learn>=1.5.2
+openpyxl>=3.1.5
+python-dateutil>=2.9.0
+
+# Optional dependencies for advanced modeling. The app will work without
+# these but more algorithms become available when they are installed.
+# Install with:  pip install -r requirements-optional.txt
+
+# Time-series forecasting (Prophet) and gradient boosting (XGBoost) and
+# association-rule mining (mlxtend) are exposed as optional upgrades.
+# prophet>=1.1.5
+# xgboost>=2.0.3
+# mlxtend>=0.23.0
+# statsmodels>=0.14.0
