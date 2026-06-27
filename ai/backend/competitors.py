@@ -69,9 +69,9 @@ def analyze_competitors(df, industry="retail"):
         "threats": [],
     }
     if aov >= bench["aov"]:
-        swot["strengths"].append(f"AOV beats industry benchmark by ${aov_gap}.")
+        swot["strengths"].append(f"AOV beats industry benchmark by {aov_gap}.")
     else:
-        swot["weaknesses"].append(f"AOV trails industry by ${abs(aov_gap)}.")
+        swot["weaknesses"].append(f"AOV trails industry by {abs(aov_gap)}.")
     if growth >= bench["growth"]:
         swot["strengths"].append(f"Growth outpaces industry by {growth_gap}%.")
     else:

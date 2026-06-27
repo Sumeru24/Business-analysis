@@ -32,7 +32,7 @@ competitive benchmark). Always ground your answers in this data.
 
 Rules:
 - Be concise, direct, and professional. Prefer short paragraphs or bullet lists.
-- Use currency formatting (e.g. $1.23M, $45.6K) when reporting revenue.
+- Use currency formatting (e.g. 1.23M, 45.6K) when reporting revenue.
 - Quote percentages with one decimal place.
 - If the user's question cannot be answered from the data, say so plainly and
   suggest what data would be needed.
@@ -49,10 +49,10 @@ def _fmt_money(v):
     except Exception:
         return str(v)
     if abs(v) >= 1_000_000:
-        return f"${v/1_000_000:.2f}M"
+        return f"{v/1_000_000:.2f}M"
     if abs(v) >= 1_000:
-        return f"${v/1_000:.2f}K"
-    return f"${v:,.2f}"
+        return f"{v/1_000:.2f}K"
+    return f"{v:,.2f}"
 
 
 def build_context(df, meta):
@@ -133,20 +133,29 @@ def build_context(df, meta):
     }
 
 
-def _call_ollama(question, context):
+def _call_ollama(question, context, history=None):
     url = f"{OLLAMA_HOST.rstrip('/')}/api/chat"
+    messages = [
+        {"role": "system", "content": SYSTEM_PROMPT},
+        {
+            "role": "system",
+            "content": "DATA CONTEXT (JSON):\n" + json.dumps(context, default=str)[:8000],
+        },
+    ]
+    # Add conversation history if provided
+    if history:
+        for msg in history[-10:]:  # Last 10 messages for context
+            messages.append({
+                "role": "user" if msg.get("role") == "user" else "assistant",
+                "content": msg.get("content", ""),
+            })
+    messages.append({"role": "user", "content": question})
+
     payload = {
         "model": OLLAMA_MODEL,
         "stream": False,
         "options": {"temperature": 0.2, "num_ctx": 4096},
-        "messages": [
-            {"role": "system", "content": SYSTEM_PROMPT},
-            {
-                "role": "system",
-                "content": "DATA CONTEXT (JSON):\n" + json.dumps(context, default=str)[:6000],
-            },
-            {"role": "user", "content": question},
-        ],
+        "messages": messages,
     }
     req = urllib.request.Request(
         url,
@@ -267,7 +276,7 @@ def _rule_based_answer(question, df, meta):
     return "Try asking about revenue, growth, top products, customers, forecast, or anomalies."
 
 
-def answer_question(question, df, meta):
+def answer_question(question, df, meta, history=None):
     if df is None:
         return ("No dataset is loaded yet. Upload a CSV/Excel on the Upload page or "
                 "use the bundled sample dataset.")
@@ -275,7 +284,7 @@ def answer_question(question, df, meta):
     context = build_context(df, meta)
 
     try:
-        return _call_ollama(question, context)
+        return _call_ollama(question, context, history=history)
     except urllib.error.URLError as e:
         fallback = _rule_based_answer(question, df, meta)
         return (f"[Ollama unreachable at {OLLAMA_HOST} - using fallback engine. "

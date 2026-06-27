@@ -51,7 +51,7 @@ export default function Competitors() {
         <div className="kpi-card">
           <div className="text-xs text-[var(--text-muted)] uppercase">Your AOV</div>
           <div className="text-xl sm:text-2xl font-bold mt-1">₹{b.your_aov}</div>
-          <div className="text-xs text-[var(--text-muted)]">Industry: ${b.industry_aov}</div>
+          <div className="text-xs text-[var(--text-muted)]">Industry: {b.industry_aov}</div>
         </div>
         <div className="kpi-card">
           <div className="text-xs text-[var(--text-muted)] uppercase">Your Growth</div>

@@ -3,10 +3,10 @@ import {
   ResponsiveContainer, ComposedChart, Line, Area, XAxis, YAxis,
   CartesianGrid, Tooltip, Legend, ReferenceLine, BarChart, Bar,
 } from "recharts";
-import { Sparkles, TrendingUp, TrendingDown, Trophy, Brain } from "lucide-react";
+import { Sparkles, TrendingUp, TrendingDown, Trophy, Brain, Loader2 } from "lucide-react";
 import { api } from "../api.js";
 import Section from "../components/Section.jsx";
-import Loader from "../components/Loader.jsx";
+import { DashboardSkeleton } from "../components/Skeleton.jsx";
 
 const TOOLTIP_STYLE = { background: "var(--card-bg)", border: "1px solid var(--border-color)", borderRadius: 10 };
 
@@ -30,7 +30,7 @@ export default function Forecast() {
   useEffect(() => { load(); }, []);
 
   if (err) return <div className="card text-red-300">Error: {err}</div>;
-  if (!data) return <Loader label="Running forecast model zoo..." />;
+  if (!data) return <DashboardSkeleton />;
 
   if (data.error) {
     return (
@@ -49,6 +49,10 @@ export default function Forecast() {
   const models = data.models || [];
   const trained = models.filter((m) => m.trained);
 
+  // Find the best model for CI display
+  const bestName = data.best_model;
+  const best = models.find((m) => m.name === bestName);
+
   // Merge all series into a single chart dataset
   const allPeriods = [
     ...hist.map((h) => h.period),
@@ -57,6 +61,7 @@ export default function Forecast() {
   const byPeriod = {};
   allPeriods.forEach((p) => { byPeriod[p] = { period: p }; });
   hist.forEach((h) => { if (byPeriod[h.period]) byPeriod[h.period].actual = h.actual; });
+
   trained.forEach((m) => {
     (m.fitted || []).forEach((v, i) => {
       const p = hist[i]?.period; if (!p) return;
@@ -66,12 +71,21 @@ export default function Forecast() {
       const p = fut[i]; if (!p) return;
       byPeriod[p] = { ...byPeriod[p], [`${m.name} (fc)`]: v };
     });
+    // Add confidence interval bounds for the best model
+    if (m.name === bestName && m.lower && m.upper) {
+      m.lower.forEach((v, i) => {
+        const p = fut[i]; if (!p) return;
+        byPeriod[p] = { ...byPeriod[p], [`lower_${m.name}`]: v };
+      });
+      m.upper.forEach((v, i) => {
+        const p = fut[i]; if (!p) return;
+        byPeriod[p] = { ...byPeriod[p], [`upper_${m.name}`]: v };
+      });
+    }
   });
+
   const chartData = Object.values(byPeriod).sort((a, b) => a.period.localeCompare(b.period));
 
-  // Use the best model's forecast to compute trend indicator
-  const bestName = data.best_model;
-  const best = models.find((m) => m.name === bestName);
   const bestFc = best?.forecast || [];
   const lastActual = hist.length ? hist[hist.length - 1].actual : 0;
   const projected = bestFc.length ? bestFc[bestFc.length - 1] : lastActual;
@@ -101,7 +115,7 @@ export default function Forecast() {
             {[3, 6, 9, 12].map((n) => <option key={n} value={n}>{n} months</option>)}
           </select>
           <button className="btn" disabled={busy} onClick={() => load()}>
-            <Sparkles size={16} /> Re-run
+            {busy ? <Loader2 size={16} className="animate-spin" /> : <Sparkles size={16} />} Re-run
           </button>
         </div>
       </header>
@@ -140,15 +154,15 @@ export default function Forecast() {
 
       <Section
         title="Forecast Comparison"
-        subtitle="Actual history + each model's fit + forecast horizon"
+        subtitle="Actual history + each model's fit + forecast horizon with 95% confidence interval"
         action={<Brain size={14} className="dark:text-brand-100 text-brand-600" />}
       >
         <ResponsiveContainer width="100%" height={400}>
           <ComposedChart data={chartData}>
             <defs>
-              <linearGradient id="band" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%"   stopColor="#a855f7" stopOpacity={0.18}/>
-                <stop offset="100%" stopColor="#a855f7" stopOpacity={0}/>
+              <linearGradient id="ciBand" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%"   stopColor="#a855f7" stopOpacity={0.15}/>
+                <stop offset="100%" stopColor="#a855f7" stopOpacity={0.03}/>
               </linearGradient>
             </defs>
             <CartesianGrid stroke="var(--chart-grid)" />
@@ -162,6 +176,26 @@ export default function Forecast() {
               strokeDasharray="3 3"
               label={{ value: "forecast →", position: "insideTopRight", fill: "var(--text-muted)", fontSize: 10 }}
             />
+            {/* Confidence interval band for best model */}
+            {best && best.lower && best.upper && (
+              <>
+                <Area
+                  type="monotone"
+                  dataKey={`upper_${best.name}`}
+                  stroke="none"
+                  fill="transparent"
+                  name="95% CI Upper"
+                  legendType="none"
+                />
+                <Area
+                  type="monotone"
+                  dataKey={`lower_${best.name}`}
+                  stroke="none"
+                  fill="url(#ciBand)"
+                  name="95% Confidence Interval"
+                />
+              </>
+            )}
             <Line type="monotone" dataKey="actual" stroke="#4f6bff" strokeWidth={2.5} dot={{ r: 3 }} name="Actual" />
             {trained.map((m, i) => (
               <Line
@@ -252,22 +286,30 @@ export default function Forecast() {
       </div>
 
       <Section
-        title={`Best Model: ${data.best_model || "—"} — Forecast`}
+        title={`Best Model: ${data.best_model || "—"} — Forecast with 95% Confidence Interval`}
         subtitle={`${data.best_rmse !== null && data.best_rmse !== undefined ? `RMSE ${Number(data.best_rmse).toFixed(2)} · ` : ""}${data.best_mape !== null && data.best_mape !== undefined ? `MAPE ${Number(data.best_mape).toFixed(2)}%` : ""}`}
       >
         <div className="overflow-auto scroll-thin">
           <table className="data">
             <thead>
-              <tr><th>Period</th><th>Forecast</th><th>vs Last Actual</th></tr>
+              <tr><th>Period</th><th>Forecast</th><th>95% CI Low</th><th>95% CI High</th><th>vs Last Actual</th></tr>
             </thead>
             <tbody>
               {(best?.forecast || []).map((v, i) => {
                 const period = fut[i];
+                const lo = best?.lower?.[i];
+                const hi = best?.upper?.[i];
                 const delta = lastActual > 0 ? ((v - lastActual) / lastActual) * 100 : 0;
                 return (
                   <tr key={period}>
                     <td>{period}</td>
                     <td className="font-semibold text-[var(--text-primary)]">₹{Number(v).toLocaleString(undefined, { maximumFractionDigits: 2 })}</td>
+                    <td className="text-[var(--text-muted)] font-mono text-xs">
+                      {lo !== undefined ? `₹${Number(lo).toLocaleString(undefined, { maximumFractionDigits: 2 })}` : "—"}
+                    </td>
+                    <td className="text-[var(--text-muted)] font-mono text-xs">
+                      {hi !== undefined ? `₹${Number(hi).toLocaleString(undefined, { maximumFractionDigits: 2 })}` : "—"}
+                    </td>
                     <td>
                       <span className={`badge ${delta >= 0 ? "badge-up" : "badge-down"}`}>
                         {delta >= 0 ? "+" : ""}{delta.toFixed(1)}%

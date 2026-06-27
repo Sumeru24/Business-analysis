@@ -30,10 +30,10 @@ def _fmt_money(v):
     except Exception:
         return str(v)
     if abs(v) >= 1_000_000:
-        return f"${v/1_000_000:.2f}M"
+        return f"₹{v/1_000_000:.2f}M"
     if abs(v) >= 1_000:
-        return f"${v/1_000:.2f}K"
-    return f"${v:,.0f}"
+        return f"₹{v/1_000:.2f}K"
+    return f"₹{v:,.0f}"
 
 
 def _pct(v):
@@ -328,7 +328,7 @@ def _build_opportunities(df):
                 "icon": "cart",
                 "title": f"AOV is {_fmt_money(aov)} - room to grow with bundles",
                 "detail": (
-                    "AOV is below the $100 line. Add product bundles, "
+                    "AOV is below the ₹100 line. Add product bundles, "
                     "free-shipping thresholds, or 'frequently bought together' prompts."
                 ),
                 "score": round(100 - aov, 2),

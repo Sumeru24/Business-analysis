@@ -5,6 +5,8 @@ numpy>=2.1.0
 scikit-learn>=1.5.2
 openpyxl>=3.1.5
 python-dateutil>=2.9.0
+requests>=2.31.0
+sqlalchemy>=2.0.0
 
 # Optional dependencies for advanced modeling. The app will work without
 # these but more algorithms become available when they are installed.

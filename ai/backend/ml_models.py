@@ -416,13 +416,20 @@ def _linear_trend_forecast(y, periods):
     X = np.arange(len(y)).reshape(-1, 1)
     model = LinearRegression().fit(X, y)
     fitted = model.predict(X)
+    residual_std = float(np.std(y - fitted)) if len(y) > 1 else 0.0
     future_X = np.arange(len(y), len(y) + periods).reshape(-1, 1)
     forecast = model.predict(future_X)
+    # Confidence intervals widen as we go further into the future
+    ci = [1.96 * residual_std * np.sqrt(1 + i / len(y)) for i in range(periods)]
+    lower = np.maximum(forecast - ci, 0)
+    upper = forecast + ci
     return {
         "name": "Linear Trend",
         "trained": True,
         "fitted": fitted,
         "forecast": np.maximum(forecast, 0),
+        "lower": lower.tolist(),
+        "upper": upper.tolist(),
         "metrics": _forecast_metrics(y, fitted),
     }
 
@@ -432,13 +439,22 @@ def _rf_forecast(y, periods):
     model = RandomForestRegressor(n_estimators=120, random_state=42)
     model.fit(X, y)
     fitted = model.predict(X)
+    # Use tree predictions to estimate uncertainty
+    tree_preds = np.array([t.predict(X) for t in model.estimators_])
+    residual_std = float(np.std(y - fitted)) if len(y) > 1 else 0.0
     future_X = np.arange(len(y), len(y) + periods).reshape(-1, 1)
     forecast = model.predict(future_X)
+    # Estimate uncertainty from training residuals
+    ci = [1.96 * residual_std * np.sqrt(1 + i / len(y)) for i in range(periods)]
+    lower = np.maximum(forecast - ci, 0)
+    upper = forecast + ci
     return {
         "name": "Random Forest",
         "trained": True,
         "fitted": fitted,
         "forecast": np.maximum(forecast, 0),
+        "lower": lower.tolist(),
+        "upper": upper.tolist(),
         "metrics": _forecast_metrics(y, fitted),
     }
 
@@ -453,8 +469,11 @@ def _arima_forecast(y, periods):
         model = ARIMA(y, order=order)
         fit = model.fit()
         fitted = np.asarray(fit.fittedvalues)
-        fc = fit.forecast(steps=periods)
-        forecast = np.asarray(fc)
+        fc = fit.get_forecast(steps=periods)
+        forecast_vals = np.asarray(fc.predicted_mean)
+        conf_int = fc.conf_int(alpha=0.05)
+        lower = np.maximum(np.asarray(conf_int.iloc[:, 0]), 0)
+        upper = np.asarray(conf_int.iloc[:, 1])
         aligned = np.concatenate([
             np.array([fitted[0] if len(fitted) else y[0]]),
             fitted[1:] if len(fitted) > 1 else np.array([])
@@ -465,7 +484,9 @@ def _arima_forecast(y, periods):
             "name": "ARIMA",
             "trained": True,
             "fitted": aligned,
-            "forecast": np.maximum(forecast, 0),
+            "forecast": np.maximum(forecast_vals, 0),
+            "lower": lower.tolist(),
+            "upper": upper.tolist(),
             "metrics": _forecast_metrics(y, aligned),
         }
     except Exception as e:
@@ -483,6 +504,8 @@ def _prophet_forecast(periods_ts, y, periods):
         fc = m.predict(future)
         fitted = fc["yhat"].iloc[:-periods].values
         forecast = np.maximum(fc["yhat"].iloc[-periods:].values, 0)
+        lower = np.maximum(fc["yhat_lower"].iloc[-periods:].values, 0)
+        upper = fc["yhat_upper"].iloc[-periods:].values
         if len(fitted) < len(y):
             fitted = np.concatenate([fitted, np.full(len(y) - len(fitted), fitted[-1] if len(fitted) else y[0])])
         return {
@@ -490,6 +513,8 @@ def _prophet_forecast(periods_ts, y, periods):
             "trained": True,
             "fitted": fitted[:len(y)],
             "forecast": forecast,
+            "lower": lower.tolist(),
+            "upper": upper.tolist(),
             "metrics": _forecast_metrics(y, fitted[:len(y)]),
         }
     except Exception as e:
@@ -534,6 +559,8 @@ def forecast_zoo(df, metric="revenue", periods=6):
                 "metrics": r.get("metrics", {}),
                 "fitted": [round(float(v), 2) for v in r.get("fitted", [])] if r.get("fitted") is not None else None,
                 "forecast": [round(float(v), 2) for v in r.get("forecast", [])] if r.get("forecast") is not None else None,
+                "lower": [round(float(v), 2) for v in r.get("lower", [])] if r.get("lower") is not None else None,
+                "upper": [round(float(v), 2) for v in r.get("upper", [])] if r.get("upper") is not None else None,
             }
             for r in results
         ],

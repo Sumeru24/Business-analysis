@@ -3,14 +3,16 @@ import { NavLink, useNavigate } from "react-router-dom";
 import {
   LayoutDashboard, Upload, Bot, LineChart, FileBarChart,
   Target, Sparkles, Database, Users, Lightbulb, Wand2, Gem,
-  Network, Brain, X, LogOut, User,
+  Network, Brain, X, LogOut, User, Link2, Search, Sliders,
 } from "lucide-react";
 import ThemeToggle from "./ThemeToggle.jsx";
 import { useAuth } from "../context/AuthContext.jsx";
 
 const links = [
-  { to: "/upload",         label: "Data Upload",      icon: Upload },
+  { to: "/sources",         label: "Data Sources",     icon: Link2 },
   { to: "/",               label: "Dashboard",        icon: LayoutDashboard },
+  { to: "/explorer",       label: "Data Explorer",    icon: Search },
+  { to: "/whatif",         label: "What-If Simulator", icon: Sliders },
   { to: "/analyze",        label: "Analyze",          icon: Database },
   { to: "/segments",       label: "Segments",         icon: Users },
   { to: "/insights",       label: "Insights",         icon: Lightbulb },
@@ -91,8 +93,8 @@ export default function Sidebar({ open, onClose }) {
         </div>
 
         <div className="mt-3 card text-xs text-[var(--text-muted)]">
-          <div className="font-semibold text-[var(--text-primary)] mb-1">Tip</div>
-          Upload a CSV with columns like <span className="text-[var(--text-secondary)]">date, revenue, product, customer_id</span> for richer analysis.
+          <div className="font-semibold text-[var(--text-primary)] mb-1">Quick Tips</div>
+          Use <span className="text-[var(--text-secondary)]">Data Explorer</span> to ask questions in English, or try the <span className="text-[var(--text-secondary)]">What-If Simulator</span> to model scenarios.
         </div>
 
         {user && (

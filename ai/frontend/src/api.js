@@ -23,7 +23,7 @@ export const api = {
     request(`/forecast?metric=${metric}&periods=${periods}`),
   forecastZoo: (metric = "revenue", periods = 6) =>
     request(`/forecast/zoo?metric=${metric}&periods=${periods}`),
-  chat: (message) => request("/chat", { method: "POST", body: JSON.stringify({ message }) }),
+  chat: (message, history = []) => request("/chat", { method: "POST", body: JSON.stringify({ message, history }) }),
   llmStatus: () => request("/llm/status"),
   report: () => request("/report"),
   reportPeriod: (period = "monthly") => request(`/report/period?period=${period}`),
@@ -72,4 +72,24 @@ export const api = {
   vizGeo: () => request("/viz/geo"),
   vizFunnel: () => request("/viz/funnel"),
   vizWaterfall: () => request("/viz/waterfall"),
+
+  // Data Source Connectors
+  connectPaste: (csv_text, name) =>
+    request("/connect/paste", { method: "POST", body: JSON.stringify({ csv_text, name }) }),
+  connectSheets: (url) =>
+    request("/connect/sheets", { method: "POST", body: JSON.stringify({ url }) }),
+  connectDatabase: (connection_string, query, name) =>
+    request("/connect/database", { method: "POST", body: JSON.stringify({ connection_string, query, name }) }),
+  connectApi: (url, { name, headers, json_path, method, body } = {}) =>
+    request("/connect/api", { method: "POST", body: JSON.stringify({ url, name, headers, json_path, method, body }) }),
+  sources: () => request("/sources"),
+  refreshSource: (id) => request(`/sources/${id}/refresh`, { method: "POST" }),
+  deleteSource: (id) => request(`/sources/${id}`, { method: "DELETE" }),
+  loadSample: () => request("/sources/sample", { method: "POST" }),
+
+  // Natural Language Data Explorer
+  explore: (question) => request("/explore", { method: "POST", body: JSON.stringify({ question }) }),
+
+  // What-If Scenario Simulator
+  whatif: (params) => request("/whatif", { method: "POST", body: JSON.stringify(params) }),
 };
